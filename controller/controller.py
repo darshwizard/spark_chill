@@ -10,6 +10,7 @@ import math
 import os
 from pathlib import Path
 import signal
+import socket
 import subprocess
 import sys
 import time
@@ -63,25 +64,35 @@ def thermal_paths():
     return paths
 
 
-def read_telemetry(paths):
-    """Require every baseline thermal zone plus a fresh NVIDIA reading."""
-    start = time.monotonic()
+def read_zones(paths):
+    """Every ACPI thermal zone found at startup, in C. A missing or invalid zone is an error."""
     zones = {}
     for path in paths:
         value = int(path.read_text().strip()) / 1000
         if not math.isfinite(value) or not -10 <= value <= 130:
             raise RuntimeError('Invalid thermal reading: ' + str(path))
         zones[path.parent.name] = value
+    return zones
+
+
+class GpuTelemetryError(RuntimeError):
+    """nvidia-smi failed or returned something unusable."""
+
+
+def read_telemetry(paths):
+    """Require every baseline thermal zone plus a fresh NVIDIA reading."""
+    start = time.monotonic()
+    zones = read_zones(paths)
     r = command(['nvidia-smi', '--query-gpu=temperature.gpu,utilization.gpu,power.draw,clocks.current.sm',
                  '--format=csv,noheader,nounits'], timeout=4)
     if r.returncode:
-        raise RuntimeError('NVIDIA telemetry failed: ' + r.stderr.strip())
+        raise GpuTelemetryError('NVIDIA telemetry failed: ' + r.stderr.strip())
     fields = r.stdout.strip().split(',')
     if len(fields) != 4 or '\n' in r.stdout.strip():
-        raise RuntimeError('Expected exactly one GPU')
+        raise GpuTelemetryError('Expected exactly one GPU')
     gpu = float(fields[0])
     if not math.isfinite(gpu) or not -10 <= gpu <= 130:
-        raise RuntimeError('Invalid GPU temperature')
+        raise GpuTelemetryError('Invalid GPU temperature')
     elapsed = time.monotonic() - start
     if elapsed > 5:
         raise RuntimeError('Telemetry collection exceeded freshness budget')
@@ -322,6 +333,43 @@ def run(args):
 
 EXIT_UNSUPPORTED = 78
 STATUS_PATH = Path('/run/spark-chill/status.json')
+# nvidia-smi can fail briefly (for example while the GPU driver stops at shutdown). The
+# board's ACPI zones include the GPU (TGPU), so keep controlling on those for up to this
+# many consecutive failed readings (2 s apart) before treating it as a fault.
+GPU_FAILURES_TOLERATED = 15
+
+
+def sd_notify(message):
+    """Tell systemd we're alive (Type=notify + WatchdogSec in the unit). No-op outside systemd."""
+    addr = os.environ.get('NOTIFY_SOCKET')
+    if not addr:
+        return
+    if addr.startswith('@'):
+        addr = '\0' + addr[1:]
+    try:
+        with socket.socket(socket.AF_UNIX, socket.SOCK_DGRAM) as s:
+            s.sendto(message.encode(), addr)
+    except OSError:
+        pass
+
+
+def sample_tolerating_gpu(paths, gpu_failures):
+    """Read telemetry; on a GPU-reading failure fall back to the ACPI zones.
+
+    Returns (sample, consecutive_gpu_failures). Raises once the GPU has been
+    unreadable for more than GPU_FAILURES_TOLERATED readings in a row.
+    """
+    try:
+        return read_telemetry(paths), 0
+    except GpuTelemetryError as error:
+        gpu_failures += 1
+        if gpu_failures > GPU_FAILURES_TOLERATED:
+            raise
+        zones = read_zones(paths)
+        if gpu_failures == 1:
+            print(f'warning: {error}; using ACPI zones only for now', file=sys.stderr, flush=True)
+        return {'zones_c': zones, 'gpu_c': None, 'gpu': {}, 'hottest_c': max(zones.values()),
+                'collection_s': None}, gpu_failures
 
 
 def service_target(curve, driver_status, sample, now):
@@ -368,12 +416,14 @@ def service(interval=2.0):
     signal.signal(signal.SIGINT, stop)
     curve = Curve()
     last = None
+    gpu_failures = 0
     STATUS_PATH.parent.mkdir(parents=True, exist_ok=True)
     print(f'spark-chill fan control started; policy {POLICY}', flush=True)
+    sd_notify('READY=1')
     try:
         while not stopped:
             tick = time.monotonic()
-            sample = read_telemetry(paths)
+            sample, gpu_failures = sample_tolerating_gpu(paths, gpu_failures)
             before = driver.status()
             if before['last_error'] or before['restore_error']:
                 raise RuntimeError(f"driver error last={before['last_error']} restore={before['restore_error']}")
@@ -391,6 +441,7 @@ def service(interval=2.0):
                                        'gpu_c': sample['gpu_c'], 'policy_deci_c': target,
                                        'duty_percent': status.get('duty_percent'), 'rpm': status.get('rpm')}))
             tmp.replace(STATUS_PATH)
+            sd_notify('WATCHDOG=1')
             until = tick + interval
             while not stopped and time.monotonic() < until:
                 time.sleep(min(.2, max(0, until - time.monotonic())))

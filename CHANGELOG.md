@@ -11,6 +11,22 @@ All notable changes to spark_chill. Each release is grouped as:
 
 Format based on [Keep a Changelog](https://keepachangelog.com/). Dates are UTC.
 
+## [0.3.2] - 2026-11-29
+
+### Added
+- `tools/failure-tests.sh`: failure-mode tests for the installed services under load.
+  It freezes, stops and restarts the controller and unloads the driver, then checks that
+  the firmware takes over and the services recover.
+- systemd watchdog for `spark-chill-fan`: a hung controller is restarted within about 40 s.
+
+### Fixed
+- A failed `nvidia-smi` reading, seen once while the GPU driver stopped at shutdown,
+  stopped the controller with a fault. It now keeps controlling on the ACPI zones, which
+  include the GPU, for up to 30 s of failed GPU readings.
+
+### Improved readability
+- [docs/results.md](docs/results.md) gains reboot and failure-mode results in one table.
+
 ## [0.3.1] - 2026-11-29
 
 ### Added
@@ -101,6 +117,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/). Dates are UTC.
 - Supervised test tools and raw results: synthetic full load, and a 30-minute real
   inference soak with Inkling-2-Mini.
 
+[0.3.2]: https://github.com/darshwizard/spark_chill/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/darshwizard/spark_chill/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/darshwizard/spark_chill/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/darshwizard/spark_chill/compare/v0.1.0...v0.2.0

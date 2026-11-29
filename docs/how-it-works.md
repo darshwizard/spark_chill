@@ -73,6 +73,11 @@ Rules:
   temperature has dropped 3 °C and stayed there for 60 seconds, so the fans don't cycle.
 - **Fails safe.** If anything looks wrong (a sensor missing, a driver error, a fan reading
   zero), it requests full speed and exits, and systemd restarts it.
+- **Watchdog.** The controller checks in with systemd every 2 seconds. If it hangs,
+  systemd restarts it within about 40 seconds (30 s watchdog + 10 s to stop the hung process).
+- **Brief GPU-reading gaps are tolerated.** If `nvidia-smi` fails (for example while the
+  GPU driver stops during shutdown), it keeps going on the ACPI zones, which include the
+  GPU, for up to 30 seconds before treating it as a fault.
 - **Lease.** The driver renews the temperature every 0.5 s and drops it 20 s after the
   last update from the controller. If the controller dies, the EC goes back to its own
   curve within 20 seconds. The same happens when the driver is unloaded or the machine

@@ -49,6 +49,22 @@ sudo KO=kernel/dgx_spark_fan.ko MODELS=/path/to/hf-cache tools/inkling-soak.sh O
 - **Prompts:** expects four synthetic `prompt-long-131072-user{0..3}.txt.gz` archives in
   `OUTDIR/../prompts`.
 
+## Failure-mode tests: `tools/failure-tests.sh`
+
+Runs against the **installed** services under full CPU+GPU load. With the fans at 100% it:
+
+1. freezes the controller
+2. stops the fan service
+3. restarts the fan service
+4. unloads the driver
+
+Each time it checks that the firmware takes the fans back within about 20 s, and that the
+services recover.
+
+```sh
+sudo BURN=tools/burn tools/failure-tests.sh OUTDIR
+```
+
 ## Unit tests
 
 ```sh

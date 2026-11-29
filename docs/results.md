@@ -62,11 +62,31 @@ After each run the fans returned to stock about 60–90 s after the load stopped
 
 ## Reliability checks
 
-- **Crash recovery:** after `kill -9` on the fan controller, systemd restarted it within
-  3 seconds and it took over cleanly.
-- **Clean stop:** stopping the services or uninstalling returns the fans to stock and
-  restores full clocks.
-- **Not yet tested:** behavior across a reboot and over days of uptime.
+**Reboot (2026-11-29).** After a normal reboot:
+
+- all three services started on their own, with no restarts
+- the signed driver loaded 8 s after boot
+- fan control was running at 14 s and had stepped to 40% by 16 s
+- clocks were at full speed and the throttle was idle
+
+**Failure modes under full CPU + GPU load** (fans at 100%,
+[`tools/failure-tests.sh`](../tools/failure-tests.sh)):
+
+| What we did | What happened | Peak |
+|---|---|---|
+| Froze the controller (`SIGSTOP`) | The driver dropped the fan input after **20.6 s** and the firmware took over. After unfreezing, control resumed in 0.7 s with no restart. | 82.0 °C |
+| Stopped the fan service | Clean handover to the firmware within 2 s; took control again on start | 84.0 °C |
+| Restarted the fan service at 100% | Clean takeover, no driver errors | — |
+| Unloaded the driver | The fan service stopped with it and the firmware took over. At 85.5 °C the **throttle engaged on its own**. Both recovered on start. | 85.5 °C |
+| `kill -9` on the controller | systemd restarted it within 3 s | — |
+
+**Found and fixed:** at shutdown, `nvidia-smi` can fail just before systemd stops the
+controller, which counted as a fault. The controller now tolerates up to 30 s of failed
+GPU readings, using the ACPI zones (which include the GPU). A systemd watchdog now
+restarts a hung controller within about 40 s.
+
+**Not yet tested:** cold boot (power off and on), days of uptime, and a 2–4 hour soak on
+the installed curve.
 
 ## Measurement notes
 

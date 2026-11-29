@@ -77,6 +77,26 @@ class TelemetryTests(unittest.TestCase):
                 with self.assertRaises(RuntimeError):
                     c.read_telemetry([p])
 
+    def test_brief_gpu_failure_falls_back_to_acpi_zones(self):
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td) / 'thermal_zone5' / 'temp'
+            p.parent.mkdir()
+            p.write_text('71500')
+            failed = subprocess.CompletedProcess([], 9, '', 'driver unloading')
+            with patch.object(c, 'command', return_value=failed):
+                sample, n = c.sample_tolerating_gpu([p], 0)
+                self.assertEqual((sample['hottest_c'], sample['gpu_c'], n), (71.5, None, 1))
+                with self.assertRaises(c.GpuTelemetryError):
+                    c.sample_tolerating_gpu([p], c.GPU_FAILURES_TOLERATED)
+            with patch.object(c, 'command', return_value=self.gpu('60, 90, 50, 2400\n')):
+                self.assertEqual(c.sample_tolerating_gpu([p], 7)[1], 0)
+
+    def test_missing_acpi_zone_is_never_tolerated(self):
+        failed = subprocess.CompletedProcess([], 9, '', 'x')
+        with patch.object(c, 'command', return_value=failed):
+            with self.assertRaises(Exception):
+                c.sample_tolerating_gpu([Path('/nonexistent/thermal_zone0/temp')], 0)
+
     def test_invalid_optional_power_does_not_hide_valid_temperature(self):
         with tempfile.TemporaryDirectory() as td:
             p = Path(td) / 'temp'

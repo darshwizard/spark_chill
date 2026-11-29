@@ -5,8 +5,12 @@ Requires=spark-chill-module.service
 After=spark-chill-module.service nvidia-persistenced.service
 
 [Service]
-Type=simple
+Type=notify
+NotifyAccess=main
 ExecStart=/usr/bin/python3 /opt/spark-chill/controller/controller.py service
+# The controller checks in every 2 s; if it hangs, systemd restarts it after 30 s.
+WatchdogSec=30
+TimeoutAbortSec=10
 # If this process dies the driver's 20 s lease hands the fans back to the EC curve.
 Restart=always
 RestartSec=3
