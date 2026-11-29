@@ -1,0 +1,8 @@
+20:23:00 fans pinned 100%; starting server
+20:27:07 server healthy; phase A (inference only) 1200s
+20:47:08 phase B: + all-core CPU load 600s
+20:57:08 load complete
+20:57:08 requests: 26 done, errors 0
+20:57:11 observing cooldown 150 s
+20:59:41 controller rc=0
+20:59:43 module unloaded rc=0

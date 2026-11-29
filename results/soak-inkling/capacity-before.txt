@@ -1,0 +1,108 @@
+/sys/devices/system/cpu/cpufreq/policy0 gov=performance max=2808000 hwmax=2808000
+/sys/devices/system/cpu/cpufreq/policy1 gov=performance max=2808000 hwmax=2808000
+/sys/devices/system/cpu/cpufreq/policy10 gov=performance max=2808000 hwmax=2808000
+/sys/devices/system/cpu/cpufreq/policy11 gov=performance max=2808000 hwmax=2808000
+/sys/devices/system/cpu/cpufreq/policy12 gov=performance max=2808000 hwmax=2808000
+/sys/devices/system/cpu/cpufreq/policy13 gov=performance max=2808000 hwmax=2808000
+/sys/devices/system/cpu/cpufreq/policy14 gov=performance max=2808000 hwmax=2808000
+/sys/devices/system/cpu/cpufreq/policy15 gov=performance max=3900000 hwmax=3900000
+/sys/devices/system/cpu/cpufreq/policy16 gov=performance max=3900000 hwmax=3900000
+/sys/devices/system/cpu/cpufreq/policy17 gov=performance max=3900000 hwmax=3900000
+/sys/devices/system/cpu/cpufreq/policy18 gov=performance max=3900000 hwmax=3900000
+/sys/devices/system/cpu/cpufreq/policy19 gov=performance max=3900000 hwmax=3900000
+/sys/devices/system/cpu/cpufreq/policy2 gov=performance max=2808000 hwmax=2808000
+/sys/devices/system/cpu/cpufreq/policy3 gov=performance max=2808000 hwmax=2808000
+/sys/devices/system/cpu/cpufreq/policy4 gov=performance max=2808000 hwmax=2808000
+/sys/devices/system/cpu/cpufreq/policy5 gov=performance max=3900000 hwmax=3900000
+/sys/devices/system/cpu/cpufreq/policy6 gov=performance max=3900000 hwmax=3900000
+/sys/devices/system/cpu/cpufreq/policy7 gov=performance max=3900000 hwmax=3900000
+/sys/devices/system/cpu/cpufreq/policy8 gov=performance max=3900000 hwmax=3900000
+/sys/devices/system/cpu/cpufreq/policy9 gov=performance max=3900000 hwmax=3900000
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Sun Nov 29 20:22:54 2026
+Driver Version                                         : 580.178.04
+CUDA Version                                           : 13.0
+
+Attached GPUs                                          : 1
+GPU 0000000F:01:00.0
+    Performance State                                  : P8
+    Clocks Event Reasons
+        Idle                                           : Not Active
+        Applications Clocks Setting                    : Not Active
+        SW Power Cap                                   : Not Active
+        HW Slowdown                                    : Not Active
+            HW Thermal Slowdown                        : Not Active
+            HW Power Brake Slowdown                    : Not Active
+        Sync Boost                                     : Not Active
+        SW Thermal Slowdown                            : Not Active
+        Display Clock Setting                          : Not Active
+    Clocks Event Reasons Counters
+        SW Power Capping                               : 150195448370 us
+        Sync Boost                                     : 0 us
+        SW Thermal Slowdown                            : 0 us
+        HW Thermal Slowdown                            : 0 us
+        HW Power Braking                               : 0 us
+    Sparse Operation Mode                              : N/A
+    GPU Power Readings
+        Average Power Draw                             : 3.77 W
+        Instantaneous Power Draw                       : 3.77 W
+        Current Power Limit                            : N/A
+        Requested Power Limit                          : N/A
+        Default Power Limit                            : N/A
+        Min Power Limit                                : N/A
+        Max Power Limit                                : N/A
+    Power Samples
+        Duration                                       : Not Found
+        Number of Samples                              : Not Found
+        Max                                            : Not Found
+        Min                                            : Not Found
+        Avg                                            : Not Found
+    GPU Memory Power Readings 
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+    Module Power Readings
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+        Current Power Limit                            : N/A
+        Requested Power Limit                          : N/A
+        Default Power Limit                            : N/A
+        Min Power Limit                                : N/A
+        Max Power Limit                                : N/A
+    Clocks
+        Graphics                                       : 208 MHz
+        SM                                             : 208 MHz
+        Memory                                         : N/A
+        Video                                          : 598 MHz
+    Applications Clocks
+        Graphics                                       : 2418 MHz
+        Memory                                         : N/A
+    Default Applications Clocks
+        Graphics                                       : 2418 MHz
+        Memory                                         : N/A
+    Deferred Clocks
+        Memory                                         : N/A
+    Max Clocks
+        Graphics                                       : 3003 MHz
+        SM                                             : 3003 MHz
+        Memory                                         : N/A
+        Video                                          : 3003 MHz
+    Max Customer Boost Clocks
+        Graphics                                       : N/A
+    SM Clock Samples
+        Duration                                       : N/A
+        Number of Samples                              : N/A
+        Max                                            : N/A
+        Min                                            : N/A
+        Avg                                            : N/A
+    Memory Clock Samples
+        Duration                                       : N/A
+        Number of Samples                              : N/A
+        Max                                            : N/A
+        Min                                            : N/A
+        Avg                                            : N/A
+    Clock Policy
+        Auto Boost                                     : N/A
+        Auto Boost Default                             : N/A
+

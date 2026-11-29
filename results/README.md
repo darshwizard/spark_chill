@@ -7,6 +7,7 @@
 | `policy-input-idle.log`, `policy-input-sweep.log` | Idle sweeps of the policy input (60–101 °C) → duty/RPM step table |
 | `runs/gpu-*` | spark_chill controller + throttle backstop, GPU-only burn 360 s + 150 s cooldown |
 | `runs/full-*` | Same, full CPU+GPU load 600 s + 150 s cooldown |
+| `soak-inkling/` | 30-min real inference soak (Inkling-2-Mini, 4 x 131K clients), fans 100%; phase A inference only, phase B + all-core CPU. `samples.csv` here uses °C (not deci-°C) and per-zone columns. |
 | `runs/backstop-*` | Same, full load 300 s with throttle engage lowered to 78 °C to prove the backstop |
 
 `runs/*-samples.csv` columns: `t` (s), `phase`, `hottest` (**deci-°C**, max of all ACPI
