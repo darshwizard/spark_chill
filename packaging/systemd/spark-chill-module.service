@@ -1,0 +1,17 @@
+[Unit]
+Description=spark_chill: load the GPL dgx_spark_fan EC driver (inactive)
+Documentation=https://github.com/darshwizard/spark_chill
+After=systemd-modules-load.service
+Conflicts=spark-fand.service dgx-spark-fan-full.service dgx-spark-fan-guard.service dgx-spark-fan-agent.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+# Sets ACPI cooling state 0 (required by the driver's guard; no fan effect on EC 3.13.7),
+# then modprobes with this machine's DMI identity. Writes no fan policy.
+ExecStart=/usr/bin/python3 /opt/spark-chill/controller/load_driver.py
+# Unloading clears any policy input and returns the fans to the EC's own curve.
+ExecStop=-/usr/sbin/rmmod dgx_spark_fan
+
+[Install]
+WantedBy=multi-user.target

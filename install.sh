@@ -1,0 +1,99 @@
+#!/bin/bash
+# spark_chill installer: DKMS-builds the GPL fan driver, installs the fan controller and the
+# CPU/GPU throttle backstop as systemd services. Run from a clone of the repo as root.
+#
+#   sudo ./install.sh                         # Secure Boot: sign with DKMS's own MOK
+#   sudo ./install.sh --sign-key K --sign-cert C.der   # sign with a key already enrolled in MOK
+#   sudo ./install.sh --force                 # skip the firmware check (untested firmware!)
+set -euo pipefail
+cd "$(dirname "$0")"
+SRC=$PWD; VER=$(cat VERSION); PREFIX=/opt/spark-chill; ETC=/etc/spark-chill; STATE=/var/lib/spark-chill
+SIGN_KEY=""; SIGN_CERT=""; FORCE=0
+while [ $# -gt 0 ]; do case $1 in
+  --sign-key) SIGN_KEY=$2; shift 2 ;; --sign-cert) SIGN_CERT=$2; shift 2 ;;
+  --force) FORCE=1; shift ;; -h|--help) sed -n 2,8p "$0"; exit 0 ;;
+  *) echo "unknown option $1" >&2; exit 2 ;; esac; done
+say(){ printf '\n==> %s\n' "$*"; }
+die(){ echo "ERROR: $*" >&2; exit 1; }
+[ "$(id -u)" = 0 ] || die "run as root (sudo ./install.sh)"
+
+say "Checking hardware and firmware"
+[ "$(cat /sys/class/dmi/id/board_name 2>/dev/null)" = P4242 ] || die "not a DGX Spark (board P4242)"
+EC=""; for e in /sys/firmware/efi/esrt/entries/*; do
+  [ "$(cat $e/fw_class)" = 3d13c989-e6a8-4ead-95ee-921f09868f65 ] && EC=$(cat $e/fw_version); done
+printf '    EC firmware: %s\n' "${EC:-unknown}"
+if [ "$((EC))" != "$((0x03000d07))" ]; then
+  [ $FORCE = 1 ] || die "spark_chill is verified only on EC 3.13.7 (0x03000d07). On EC 3.5.8 ACPI fan control already works; use spark-fand instead. --force to override."
+  echo "    WARNING: untested firmware, continuing because of --force (the controller itself will still refuse)"
+fi
+python3 -c 'import sys, tomllib; assert sys.version_info >= (3, 11)' 2>/dev/null || die "python3 >= 3.11 required"
+for u in spark-fand dgx-spark-fan-full dgx-spark-fan-guard dgx-spark-fan-agent dgx-fan-control; do
+  systemctl is-active --quiet $u 2>/dev/null && die "conflicting fan service active: $u (stop/remove it first)"; done
+dpkg -s dgx-spark-fan-control >/dev/null 2>&1 && die "the pandamask dgx-spark-fan-control package is installed; remove it first"
+
+say "Installing build dependencies"
+NEED=(); dpkg -s dkms >/dev/null 2>&1 || NEED+=(dkms)
+dpkg -s linux-headers-$(uname -r) >/dev/null 2>&1 || NEED+=(linux-headers-$(uname -r))
+if [ ${#NEED[@]} -gt 0 ]; then apt-get update -q && apt-get install -y "${NEED[@]}"; else echo "    dkms and kernel headers present"; fi
+
+say "Module signing"
+if mokutil --sb-state 2>/dev/null | grep -q enabled; then
+  if [ -n "$SIGN_KEY" ]; then
+    [ -f "$SIGN_KEY" ] && [ -f "$SIGN_CERT" ] || die "--sign-key and --sign-cert must both exist"
+    mokutil --test-key "$SIGN_CERT" 2>&1 | grep -q 'already enrolled' || die "$SIGN_CERT is not enrolled in MOK"
+    install -d -m 0700 $STATE/mok
+    install -m 0600 "$SIGN_KEY" $STATE/mok/MOK.priv; install -m 0644 "$SIGN_CERT" $STATE/mok/MOK.der
+    install -d /etc/dkms/framework.conf.d
+    printf '# spark_chill: sign DKMS modules with this MOK-enrolled key\nmok_signing_key=%s\nmok_certificate=%s\n' \
+      $STATE/mok/MOK.priv $STATE/mok/MOK.der > /etc/dkms/framework.conf.d/spark-chill.conf
+    echo "    DKMS will sign with $(openssl x509 -inform der -in $STATE/mok/MOK.der -noout -subject 2>/dev/null)"
+    echo "    (note: this applies to all DKMS modules on this machine)"
+  else
+    CERT=/var/lib/shim-signed/mok/MOK.der
+    [ -f $CERT ] || { dkms generate_mok 2>/dev/null || true; }
+    [ -f $CERT ] || die "no DKMS signing key at $CERT"
+    if ! mokutil --test-key $CERT 2>&1 | grep -q 'already enrolled'; then
+      echo "    Secure Boot is on and DKMS's key ($CERT) is not enrolled yet."
+      echo "    You will be asked for a one-time password. Then REBOOT, choose 'Enroll MOK' on the"
+      echo "    blue MokManager screen (needs a monitor+keyboard), enter that password, and re-run ./install.sh."
+      mokutil --import $CERT
+      exit 3
+    fi
+    echo "    DKMS key enrolled: $CERT"
+  fi
+else
+  echo "    Secure Boot off: no signing needed"
+fi
+
+say "Building the driver with DKMS (spark-chill/$VER)"
+for old in $(dkms status spark-chill 2>/dev/null | sed -n 's#^spark-chill/\([^,:]*\).*#\1#p' | sort -u); do
+  dkms remove -q spark-chill/$old --all || true; done
+rm -rf /usr/src/spark-chill-$VER; install -d /usr/src/spark-chill-$VER
+install -m 0644 kernel/dgx_spark_fan.c kernel/dgx_spark_fan_probe.c kernel/Makefile kernel/COPYING /usr/src/spark-chill-$VER/
+sed "s/@VERSION@/$VER/" packaging/dkms.conf > /usr/src/spark-chill-$VER/dkms.conf
+dkms add -q spark-chill/$VER
+dkms build -q spark-chill/$VER || die "DKMS build failed (see /var/lib/dkms/spark-chill/$VER/build/make.log)"
+dkms install -q --force spark-chill/$VER
+modinfo -F signer dgx_spark_fan 2>/dev/null | sed 's/^/    signed by: /'
+
+say "Installing controller and throttle to $PREFIX"
+systemctl stop spark-chill-fan spark-chill-throttle spark-chill-module 2>/dev/null || true
+rm -rf $PREFIX; install -d $PREFIX/controller $PREFIX/throttle
+install -m 0644 controller/controller.py controller/load_driver.py controller/LICENSE $PREFIX/controller/
+install -m 0755 throttle/spark-fand $PREFIX/throttle/
+install -m 0644 VERSION README.md $PREFIX/
+install -d $ETC
+if [ -f $ETC/throttle.toml ]; then echo "    keeping existing $ETC/throttle.toml"
+else install -m 0644 throttle/spark-fand-b.toml $ETC/throttle.toml; fi
+install -m 0644 packaging/systemd/spark-chill-*.service /etc/systemd/system/
+systemctl daemon-reload
+
+say "Starting services"
+systemctl enable --now spark-chill-module.service spark-chill-fan.service spark-chill-throttle.service
+sleep 6
+FAIL=0
+for u in spark-chill-module spark-chill-fan spark-chill-throttle; do
+  s=$(systemctl is-active $u); printf '    %-24s %s\n' $u "$s"; [ "$s" = active ] || FAIL=1; done
+[ -f /run/spark-chill/status.json ] && echo "    fan status: $(cat /run/spark-chill/status.json)"
+[ $FAIL = 0 ] || die "a service failed to start: journalctl -u spark-chill-module -u spark-chill-fan -u spark-chill-throttle"
+say "spark_chill $VER installed. Logs: journalctl -fu spark-chill-fan -u spark-chill-throttle. Remove: sudo ./uninstall.sh"

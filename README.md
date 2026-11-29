@@ -18,6 +18,43 @@ Status: tested in supervised runs on one unit (2026-11-29), including a 30-minut
 real inference soak (below). Not yet run as an unattended service.
 **Experimental — you are writing to your EC's fan policy input.**
 
+## Install
+
+Requirements: DGX Spark (board P4242) on EC 3.13.7, Ubuntu/DGX OS with Python ≥ 3.11.
+The installer pulls in `dkms` and kernel headers if missing.
+
+```sh
+git clone https://github.com/darshwizard/spark_chill.git
+cd spark_chill
+sudo ./install.sh
+```
+
+What it does: builds the GPL driver with DKMS (rebuilt automatically on kernel updates),
+copies the controller and throttle to `/opt/spark-chill`, writes `/etc/spark-chill/throttle.toml`,
+and enables three services:
+
+| Service | Role |
+|---|---|
+| `spark-chill-module` | Sets ACPI cooling state 0, loads `dgx_spark_fan` with this machine's DMI identity (inactive). Stopping it unloads the driver → fans back to the EC curve. |
+| `spark-chill-fan` | `controller.py service`: the step curve above, every 2 s. Restarts on failure; if it dies the driver's 20 s lease hands control back to the EC. |
+| `spark-chill-throttle` | spark-fand throttle-only: caps CPU/GPU clocks from 85 °C, releases below 82 °C. |
+
+**Secure Boot.** The module must be signed by a key enrolled in MOK. By default the installer
+uses DKMS's key (`/var/lib/shim-signed/mok/MOK.der`); if it isn't enrolled yet, the installer
+runs `mokutil --import`, you reboot, enroll it on the blue MokManager screen (monitor and
+keyboard required) and run `./install.sh` again. If you already have an enrolled key:
+
+```sh
+sudo ./install.sh --sign-key /path/MOK.priv --sign-cert /path/MOK.der
+```
+
+(This copies the key to `/var/lib/spark-chill/mok` and points DKMS at it via
+`/etc/dkms/framework.conf.d/spark-chill.conf`, which applies to all DKMS modules.)
+
+Check it: `systemctl status spark-chill-fan`, `cat /run/spark-chill/status.json`,
+`journalctl -fu spark-chill-fan -u spark-chill-throttle`. Remove: `sudo ./uninstall.sh`
+(`--purge` also removes config and the copied key).
+
 ## Real-workload soak: does it creep at 100% fans?
 
 Inkling-2-Mini on vLLM (262K context, 4 sequences, DSpark-7 speculative decoding), four
@@ -97,6 +134,7 @@ expiry, unload or reboot.
 | [`controller/`](controller/) | `controller.py`: reads every thermal zone + GPU temp every 2 s and picks a fan step. Never sends a value below the real hottest reading; steps up immediately, steps down only after a 3 °C drop held for 60 s. | GPL-2.0-only |
 | [`kernel/`](kernel/) | Unmodified GPL source of pandamask's `dgx_spark_fan` v0.3.0 module (SHA256 in `SHA256SUMS`, upstream headers kept). | GPL-2.0-only |
 | [`throttle/`](throttle/) | `spark-fand` with a new throttle-only mode (`[fan] control = false`): caps CPU `scaling_max_freq` and GPU locked clocks from 85 °C, releases below 82 °C. `spark-fand-b.toml` is the EC 3.13.7 config. | — |
+| [`install.sh`](install.sh), [`packaging/`](packaging/) | DKMS config and systemd units used by the installer. | — |
 | [`tools/`](tools/) | `run-ctl.sh` supervised test harness (controller + backstop + load + independent 87 °C guard), `pm-sweep.sh` policy-input sweep, `burn.cu` GPU load. | — |
 | [`results/`](results/) | Raw CSV/JSONL from every run in the tables above. | — |
 
@@ -115,7 +153,7 @@ it to 78 °C under full load: it capped clocks and held ~76.7 °C, and restored 
 With ~4 °C headroom at 25.6 °C room temperature, expect light throttling in rooms
 above ~30 °C (86 °F) at sustained full load.
 
-## Usage (supervised test)
+## Supervised testing
 
 Requirements: DGX Spark P4242 on the firmware above, kernel headers, and — with Secure
 Boot on — a Machine Owner Key enrolled in shim so you can sign the module.
@@ -142,9 +180,11 @@ restores clocks and unloads the module. Results land in `runs-local/NAME/`.
 - **Module probe fails with -116 (ESTALE)** if the ACPI fan slot isn't 975/975. Write `0`
   to both `cooling_device*/cur_state` before loading. Nothing else writes these on a stock
   kernel (no cooling devices are bound to thermal zones), but don't run another tool that does.
-- The controller refuses to start above 45 °C or if another override is active, and requires
-  an external supervisor (`--abort-file` / `--load-stopped-file`). A service mode for
-  unattended use is still to be written.
+- `controller.py run` (testing) refuses to start above 45 °C or if another override is
+  active, and requires an external supervisor (`--abort-file` / `--load-stopped-file`).
+  `controller.py service` is the unattended mode used by the installer.
+- Don't run the original `spark-fand.service` alongside: it writes the ACPI fan slot, which
+  trips the driver's guard. The installed throttle unit never writes it.
 - The 20 s lease is host-side. A hard hang or SIGKILL leaves the last input in place
   until the module's lease worker clears it — keep the host thermal watchdog.
 

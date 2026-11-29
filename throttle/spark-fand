@@ -584,7 +584,7 @@ def main():
             log(f"CRIT: untested firmware {info}: {'; '.join(probs)}. Refusing to control fans "
                 f"(left at 100%). Re-verify the control path on this firmware, then add it to "
                 f"[firmware] in {CONFIG_PATH} (or set enforce = false).")
-            if not dry:
+            if not dry and cfg["fan"]["control"]:
                 fans_full_failsafe()
             return EXIT_FIRMWARE
         log(f"WARN: firmware check not enforced; untested firmware {info}: {'; '.join(probs)}")
@@ -601,7 +601,7 @@ def main():
         d.run()
     except Exception as e:
         log(f"FATAL: {e!r}")
-        if not dry:
+        if not dry and cfg["fan"]["control"]:
             fans_full_failsafe()
         raise
     finally:

@@ -320,6 +320,92 @@ def run(args):
     return exit_code
 
 
+EXIT_UNSUPPORTED = 78
+STATUS_PATH = Path('/run/spark-chill/status.json')
+
+
+def service_target(curve, driver_status, sample, now):
+    """One service decision: curve target, forced to maximum on bad fan feedback."""
+    target = curve.target(sample['hottest_c'], now)
+    if driver_status.get('tach_error'):
+        target = max(1010, target, math.ceil(sample['hottest_c'] * 10))
+    return target
+
+
+def service(interval=2.0):
+    """Unattended mode for systemd. Runs until SIGTERM, then releases to the EC.
+
+    Any fault requests maximum cooling, then exits non-zero so systemd restarts us.
+    If the process dies, the kernel module's 20 s lease returns the EC to its own
+    curve. CPU/GPU throttling is a separate service (spark-chill-throttle).
+    """
+    if os.geteuid() != 0:
+        raise RuntimeError('Run as root')
+    try:
+        check_platform()
+    except RuntimeError as error:
+        print(f'unsupported platform, not controlling fans: {error}', file=sys.stderr, flush=True)
+        return EXIT_UNSUPPORTED
+    lock = open('/run/spark-fan-independent.lock', 'a')
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    driver = None
+    for _ in range(30):
+        try:
+            driver = Driver.discover()
+            break
+        except RuntimeError:
+            time.sleep(2)
+    if driver is None:
+        raise RuntimeError('GPL fan driver not bound (is spark-chill-module.service running?)')
+    paths = thermal_paths()
+    stopped = False
+
+    def stop(signum, frame):
+        nonlocal stopped
+        stopped = True
+
+    signal.signal(signal.SIGTERM, stop)
+    signal.signal(signal.SIGINT, stop)
+    curve = Curve()
+    last = None
+    STATUS_PATH.parent.mkdir(parents=True, exist_ok=True)
+    print(f'spark-chill fan control started; policy {POLICY}', flush=True)
+    try:
+        while not stopped:
+            tick = time.monotonic()
+            sample = read_telemetry(paths)
+            before = driver.status()
+            if before['last_error'] or before['restore_error']:
+                raise RuntimeError(f"driver error last={before['last_error']} restore={before['restore_error']}")
+            target = service_target(curve, before, sample, tick)
+            driver.write(target)
+            status = driver.status()
+            if status['policy_deci_c'] != target:
+                raise RuntimeError('policy acknowledgement mismatch')
+            if target != last:
+                print(f"hottest={sample['hottest_c']:.1f}C policy={target / 10:.1f}C "
+                      f"duty={status.get('duty_percent')} rpm={status.get('rpm')}", flush=True)
+                last = target
+            tmp = STATUS_PATH.with_suffix('.tmp')
+            tmp.write_text(json.dumps({'epoch': time.time(), 'hottest_c': sample['hottest_c'],
+                                       'gpu_c': sample['gpu_c'], 'policy_deci_c': target,
+                                       'duty_percent': status.get('duty_percent'), 'rpm': status.get('rpm')}))
+            tmp.replace(STATUS_PATH)
+            until = tick + interval
+            while not stopped and time.monotonic() < until:
+                time.sleep(min(.2, max(0, until - time.monotonic())))
+    except Exception as error:
+        print(f'fault: {error}; requesting maximum cooling and exiting', file=sys.stderr, flush=True)
+        try:
+            driver.write(1010)
+        except Exception:
+            pass
+        return 1
+    driver.release()
+    print('stopped; fan control returned to the EC', flush=True)
+    return 0
+
+
 def doctor():
     check_platform()
     sample = read_telemetry(thermal_paths())
@@ -336,6 +422,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='action', required=True)
     sub.add_parser('doctor')
+    sub.add_parser('service', help='unattended curve control for systemd')
     r = sub.add_parser('run')
     r.add_argument('--mode', choices=('observe', 'full', 'curve'), default='observe')
     r.add_argument('--duration', type=float, default=1200)
@@ -345,6 +432,8 @@ def main():
     r.add_argument('--load-stopped-file', type=Path)
     args = parser.parse_args()
     try:
+        if args.action == 'service':
+            return service()
         if args.action == 'doctor':
             print(json.dumps(doctor(), indent=2))
             return 0

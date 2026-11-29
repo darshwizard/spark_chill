@@ -1,0 +1,18 @@
+[Unit]
+Description=spark_chill: temperature-driven fan control via the EC policy input
+Documentation=https://github.com/darshwizard/spark_chill
+Requires=spark-chill-module.service
+After=spark-chill-module.service nvidia-persistenced.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/spark-chill/controller/controller.py service
+# If this process dies the driver's 20 s lease hands the fans back to the EC curve.
+Restart=always
+RestartSec=3
+# 78 = unsupported firmware/hardware: do not restart-loop.
+RestartPreventExitStatus=78
+Nice=-5
+
+[Install]
+WantedBy=multi-user.target

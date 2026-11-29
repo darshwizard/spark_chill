@@ -8,6 +8,17 @@ import subprocess
 import controller as c
 
 
+class ServiceTests(unittest.TestCase):
+    def test_bad_fan_feedback_forces_maximum(self):
+        curve = c.Curve()
+        self.assertEqual(c.service_target(curve, {'tach_error': 0}, {'hottest_c': 40}, 0), 0)
+        self.assertEqual(c.service_target(curve, {'tach_error': -5}, {'hottest_c': 40}, 1), 1010)
+
+    def test_curve_drives_service(self):
+        curve = c.Curve()
+        self.assertEqual(c.service_target(curve, {'tach_error': 0}, {'hottest_c': 70.2}, 0), 970)
+
+
 class PolicyTests(unittest.TestCase):
     def test_idle_auto_and_immediate_ramp(self):
         curve = c.Curve()
