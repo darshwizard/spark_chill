@@ -85,6 +85,20 @@ controller, which counted as a fault. The controller now tolerates up to 30 s of
 GPU readings, using the ACPI zones (which include the GPU). A systemd watchdog now
 restarts a hung controller within about 40 s.
 
+**Throttle under real heat (2026-11-29).** Inkling-2-Mini inference with 4 long-context
+clients plus an all-core CPU load for 40 minutes, then inference only for 10 minutes. The
+installed services were in charge ([`tools/throttle-soak.sh`](../tools/throttle-soak.sh)).
+
+| | Inference + full CPU, 40 min | Inference only, 10 min |
+|---|---|---|
+| Hottest | peak **85.0 °C**, steady ~83.5 °C, never above 85.5 °C | settled ~71 °C |
+| Throttle | engaged 91% of the time at its lightest level (performance cores 3.9 → 3.8 GHz) | off; full clocks restored |
+| Throughput | 2,071 prompt tokens/s, no measurable loss | — |
+| Requests | 45 completed, 0 errors | |
+
+The same combined load without the throttle was still climbing past 84.7 °C. A trim of
+about 100 MHz on the performance cores was enough to stop it.
+
 **Not yet tested:** cold boot (power off and on), days of uptime, and a 2–4 hour soak on
 the installed curve.
 

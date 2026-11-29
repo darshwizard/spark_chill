@@ -65,6 +65,17 @@ services recover.
 sudo BURN=tools/burn tools/failure-tests.sh OUTDIR
 ```
 
+## Throttle and long soaks: `tools/throttle-soak.sh`
+
+Adds load while the **installed** services stay in charge. Phase 1 runs Inkling inference
+plus an all-core CPU load. Phase 2 runs inference only. Set the phase 1 length to 0 for an
+inference-only soak.
+
+```sh
+sudo MODELS=/path/to/hf-cache tools/throttle-soak.sh OUTDIR 2400 600   # throttle test
+sudo MODELS=/path/to/hf-cache tools/throttle-soak.sh OUTDIR 0 10800    # 3-hour soak
+```
+
 ## Unit tests
 
 ```sh

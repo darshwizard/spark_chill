@@ -29,7 +29,8 @@ def metric(text, name):
 
 cols = ['epoch', 't', 'phase', 'hottest_c'] + [f'z{i}_c' for i in range(len(zones))] + [
     'gpu_c', 'gpu_util', 'gpu_w', 'gpu_sm_mhz', 'gpu_throttle', 'cpu_util', 'cpu_max_mhz_avg', 'cpu_cap_ok',
-    'policy_deci_c', 'duty', 'rpm0', 'rpm1', 'vllm_running', 'vllm_waiting', 'prompt_tok_total', 'gen_tok_total']
+    'policy_deci_c', 'duty', 'rpm0', 'rpm1', 'vllm_running', 'vllm_waiting', 'prompt_tok_total', 'gen_tok_total',
+    'throttle', 'cap_pcore_mhz', 'cap_gpu_mhz']
 with CSV.open('w') as f:
     f.write(','.join(cols) + '\n')
 t0 = time.time(); prev = cpu_times()
@@ -59,6 +60,12 @@ while not KILL_FILE.exists():
         st.get('duty_percent', '').split(',')[0], rpm[0], rpm[-1],
         metric(m, 'vllm:num_requests_running'), metric(m, 'vllm:num_requests_waiting'),
         metric(m, 'vllm:prompt_tokens_total'), metric(m, 'vllm:generation_tokens_total')]
+    try:   # spark_chill throttle state, if the service is running
+        thr = json.loads(Path('/run/spark-chill/throttle.json').read_text())
+        caps = thr.get('caps') or {}
+        row += [thr.get('throttle', ''), caps.get('pcore_mhz', ''), caps.get('gpu_mhz', '')]
+    except (OSError, ValueError):
+        row += ['', '', '']
     with CSV.open('a') as f:
         f.write(','.join(str(x) for x in row) + '\n')
     if hot >= GUARD_C and not GUARD_FILE.exists():

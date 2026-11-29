@@ -11,6 +11,14 @@ All notable changes to spark_chill. Each release is grouped as:
 
 Format based on [Keep a Changelog](https://keepachangelog.com/). Dates are UTC.
 
+## [Unreleased]
+
+### Added
+- `tools/throttle-soak.sh`: real-workload throttle test and long soak on the installed
+  services. The soak sampler also records the throttle level and clock caps.
+- Throttle-under-real-heat results in [docs/results.md](docs/results.md). Peak 85.0 °C
+  with the lightest throttle level, and no throughput loss.
+
 ## [0.3.2] - 2026-11-29
 
 ### Added
