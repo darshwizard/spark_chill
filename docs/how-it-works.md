@@ -7,8 +7,15 @@
 The DGX Spark's fans are run by its **embedded controller (EC)**, a small microcontroller
 separate from the main CPU. On EC firmware 3.13.7 its fan policy is very relaxed:
 
-- about 30% fan speed (~2080 RPM) until the hottest sensor passes **~81 °C**
-- then a step to only ~40% (~2560 RPM)
+- about 30% fan speed (~2080 RPM) until the hottest sensor reaches **80 °C**
+- 40% at 80 °C, 54% at 90 °C, 75% at 95 °C, and **full speed only at 101 °C**
+- after stepping up, it only steps back down once the temperature falls 20–30 °C
+
+This is the EC's built-in "Profile A" table, documented by
+[Z841973620/dgx-spark-fan-override](https://github.com/Z841973620/dgx-spark-fan-override)
+and matching our measurements on EC 3.13.7. The firmware also has a faster "Profile B"
+table (45% at 40 °C, 70% at 70 °C, 100% at 85 °C). Some units reportedly use it, but there is no known way to switch to it.
+Owners report hard power-offs at 95–98 °C, before the stock table ever reaches full speed.
 
 Under heavy load the chip heats faster than this curve reacts. With a full CPU + GPU load
 our machine went from 62 °C to 84.6 °C in 44 seconds. The fans can spin at more than twice
