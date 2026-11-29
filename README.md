@@ -174,6 +174,7 @@ The fans go straight back to the firmware's own control.
 - [Troubleshooting](docs/troubleshooting.md)
 - [Testing tools](docs/testing.md): the scripts used to measure all of this
 - [AGENTS.md](AGENTS.md): instructions for AI agents helping a user install
+- [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md): readability is a project goal
 
 ## Status and safety
 

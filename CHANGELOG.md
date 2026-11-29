@@ -1,0 +1,101 @@
+# Changelog
+
+All notable changes to spark_chill. Each release is grouped as:
+
+- **Added**: new features, tools or docs
+- **Changed**: behavior changes
+- **Fixed**: bugs
+- **Removed**: things taken out
+- **Improved readability**: changes made specifically so people and AI agents can
+  understand the project more easily, with no change in behavior
+
+Format based on [Keep a Changelog](https://keepachangelog.com/). Dates are UTC.
+
+## [0.3.1] - 2026-11-29
+
+### Added
+- `make-signing-key.sh`: creates a root-only Secure Boot signing key in
+  `/var/lib/spark-chill/mok/` and queues it for enrollment. Options: `--no-import`,
+  `--rotate` (keeps the old key) and `--dir`.
+- [docs/key-management.md](docs/key-management.md): what the signing key can do, where it
+  lives, rules for handling it, how to check it, how to rotate it and how to remove it.
+- README chart of **measured** fan speed vs temperature: about 34,000 stock-firmware
+  readings from earlier runs, other owners' forum reports and spark_chill under load.
+  The data is in `results/stock-fan-observations.csv` and `results/forum-reports.csv`,
+  with sources.
+
+### Changed
+- `install.sh` finds a key in `/var/lib/spark-chill/mok/` automatically. If there's no key
+  at all, it points the user to `make-signing-key.sh`.
+- `uninstall.sh --purge` keeps a copy of an enrolled certificate and prints the
+  `mokutil --delete` command. Firmware trust outlives the key files.
+- The fan policy chart now covers 40–105 °C. It shows the full stock curve (full fan speed
+  only at 101 °C), where the CPU/GPU throttle starts (85 °C) and goes full (98 °C), and
+  the 95–98 °C range where owners report power-offs.
+
+### Removed
+- The full-load fan-speed timeline chart. The measured fan vs temperature chart shows the
+  same thing more clearly.
+
+### Improved readability
+- README: new "What it does and how it works" section in plain language, with charts.
+  The fan policy table now has a column for the throttle.
+- [docs/secure-boot.md](docs/secure-boot.md) rewritten around a single script, one step
+  per section.
+- [docs/how-it-works.md](docs/how-it-works.md) explains the stock fan table ("Profile A")
+  and links its source.
+
+## [0.3.0] - 2026-11-29
+
+### Added
+- [AGENTS.md](AGENTS.md): a step-by-step guide for an AI agent walking a user through
+  the install. It marks the steps that need the user's approval and lists safety rules,
+  for example never handling private key contents.
+- Docs: [how it works](docs/how-it-works.md), [test results](docs/results.md),
+  [Secure Boot](docs/secure-boot.md), [troubleshooting](docs/troubleshooting.md) and
+  [testing tools](docs/testing.md).
+- [kernel/README.md](kernel/README.md): where the GPL driver comes from and its license.
+
+### Changed
+- New standalone thermal throttle, `throttle/throttle.py`. It uses the same algorithm and
+  thresholds as before (starts at 85 °C, releases below 82 °C) without the old daemon's
+  fan-control code, and comes with its own tests and config file.
+
+### Improved readability
+- The README is now a short overview: what the problem is, whether you need this,
+  install, check, uninstall, and links to everything else.
+- Detailed material moved out of the README into topic pages under `docs/`.
+
+## [0.2.0] - 2026-11-29
+
+### Added
+- `install.sh` and `uninstall.sh`. They:
+  - check the hardware and firmware
+  - build the driver with DKMS, so it's rebuilt on kernel updates
+  - sign it for Secure Boot
+  - install three systemd services: `spark-chill-module`, `spark-chill-fan` and
+    `spark-chill-throttle`
+- `controller.py service`: unattended mode for systemd. A fault requests maximum cooling,
+  then the controller exits so systemd restarts it.
+
+### Fixed
+- `install.sh` wrongly reported enrolled keys as not enrolled, because `mokutil` exits
+  non-zero even for an enrolled key.
+- The throttle no longer writes the ACPI fan setting when it fails. That write tripped
+  the fan driver's safety check.
+
+## [0.1.0] - 2026-11-29
+
+### Added
+- First release:
+  - a fan controller for DGX Spark on EC 3.13.7, using the EC's temperature input through
+    the GPL `dgx_spark_fan` driver
+  - a fan policy calibrated to the EC's measured fan steps
+  - a CPU/GPU throttle backstop at 85 °C
+- Supervised test tools and raw results: synthetic full load, and a 30-minute real
+  inference soak with Inkling-2-Mini.
+
+[0.3.1]: https://github.com/darshwizard/spark_chill/compare/45477f5...e58a726
+[0.3.0]: https://github.com/darshwizard/spark_chill/compare/516d8e4...45477f5
+[0.2.0]: https://github.com/darshwizard/spark_chill/compare/e49040a...516d8e4
+[0.1.0]: https://github.com/darshwizard/spark_chill/commit/8f075fa

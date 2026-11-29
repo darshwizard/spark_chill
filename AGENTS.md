@@ -122,3 +122,9 @@ Tell the user:
   `controller/controller.py` (`POLICY`).
 - **Firmware updates:** after an EC firmware update, re-check step 1. The services refuse
   to run on untested firmware (exit status 78).
+
+## If you're changing spark_chill itself
+
+Follow [CONTRIBUTING.md](CONTRIBUTING.md). Keep docs and code readable for the next
+person or agent, and record every change in [CHANGELOG.md](CHANGELOG.md). Use
+**Improved readability** for changes that only make things clearer.
