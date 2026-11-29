@@ -14,6 +14,10 @@ Format based on [Keep a Changelog](https://keepachangelog.com/). Dates are UTC.
 ## [0.3.1] - 2026-11-29
 
 ### Added
+- [CHANGELOG.md](CHANGELOG.md), with an **Improved readability** category, and
+  [CONTRIBUTING.md](CONTRIBUTING.md), with readability guidelines for docs, code and
+  commit messages.
+- Git tags `v0.1.0` to `v0.3.1`. The changelog links compare tags, so they stay valid.
 - `make-signing-key.sh`: creates a root-only Secure Boot signing key in
   `/var/lib/spark-chill/mok/` and queues it for enrollment. Options: `--no-import`,
   `--rotate` (keeps the old key) and `--dir`.
@@ -44,6 +48,8 @@ Format based on [Keep a Changelog](https://keepachangelog.com/). Dates are UTC.
   per section.
 - [docs/how-it-works.md](docs/how-it-works.md) explains the stock fan table ("Profile A")
   and links its source.
+- Commit messages for all earlier commits reworded to be neutral and specific. Changes
+  made only for clarity are now labelled "Improve ... readability". No files changed.
 
 ## [0.3.0] - 2026-11-29
 
@@ -95,7 +101,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/). Dates are UTC.
 - Supervised test tools and raw results: synthetic full load, and a 30-minute real
   inference soak with Inkling-2-Mini.
 
-[0.3.1]: https://github.com/darshwizard/spark_chill/compare/45477f5...e58a726
-[0.3.0]: https://github.com/darshwizard/spark_chill/compare/516d8e4...45477f5
-[0.2.0]: https://github.com/darshwizard/spark_chill/compare/e49040a...516d8e4
-[0.1.0]: https://github.com/darshwizard/spark_chill/commit/8f075fa
+[0.3.1]: https://github.com/darshwizard/spark_chill/compare/v0.3.0...v0.3.1
+[0.3.0]: https://github.com/darshwizard/spark_chill/compare/v0.2.0...v0.3.0
+[0.2.0]: https://github.com/darshwizard/spark_chill/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/darshwizard/spark_chill/tree/v0.1.0
