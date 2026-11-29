@@ -13,6 +13,7 @@ while [ $# -gt 0 ]; do case $1 in
   --sign-key) SIGN_KEY=$2; shift 2 ;; --sign-cert) SIGN_CERT=$2; shift 2 ;;
   --force) FORCE=1; shift ;; -h|--help) sed -n 2,8p "$0"; exit 0 ;;
   *) echo "unknown option $1" >&2; exit 2 ;; esac; done
+enrolled(){ local out; out=$(mokutil --test-key "$1" 2>&1 || true); [[ $out == *"already enrolled"* ]]; }
 say(){ printf '\n==> %s\n' "$*"; }
 die(){ echo "ERROR: $*" >&2; exit 1; }
 [ "$(id -u)" = 0 ] || die "run as root (sudo ./install.sh)"
@@ -21,7 +22,7 @@ say "Checking hardware and firmware"
 [ "$(cat /sys/class/dmi/id/board_name 2>/dev/null)" = P4242 ] || die "not a DGX Spark (board P4242)"
 EC=""; for e in /sys/firmware/efi/esrt/entries/*; do
   [ "$(cat $e/fw_class)" = 3d13c989-e6a8-4ead-95ee-921f09868f65 ] && EC=$(cat $e/fw_version); done
-printf '    EC firmware: %s\n' "${EC:-unknown}"
+printf '    EC firmware: 0x%08x\n' "$((EC))"
 if [ "$((EC))" != "$((0x03000d07))" ]; then
   [ $FORCE = 1 ] || die "spark_chill is verified only on EC 3.13.7 (0x03000d07). On EC 3.5.8 ACPI fan control already works; use spark-fand instead. --force to override."
   echo "    WARNING: untested firmware, continuing because of --force (the controller itself will still refuse)"
@@ -37,10 +38,11 @@ dpkg -s linux-headers-$(uname -r) >/dev/null 2>&1 || NEED+=(linux-headers-$(unam
 if [ ${#NEED[@]} -gt 0 ]; then apt-get update -q && apt-get install -y "${NEED[@]}"; else echo "    dkms and kernel headers present"; fi
 
 say "Module signing"
-if mokutil --sb-state 2>/dev/null | grep -q enabled; then
+SB=$(mokutil --sb-state 2>/dev/null || true)
+if [[ $SB == *enabled* ]]; then
   if [ -n "$SIGN_KEY" ]; then
     [ -f "$SIGN_KEY" ] && [ -f "$SIGN_CERT" ] || die "--sign-key and --sign-cert must both exist"
-    mokutil --test-key "$SIGN_CERT" 2>&1 | grep -q 'already enrolled' || die "$SIGN_CERT is not enrolled in MOK"
+    enrolled "$SIGN_CERT" || die "$SIGN_CERT is not enrolled in MOK"
     install -d -m 0700 $STATE/mok
     install -m 0600 "$SIGN_KEY" $STATE/mok/MOK.priv; install -m 0644 "$SIGN_CERT" $STATE/mok/MOK.der
     install -d /etc/dkms/framework.conf.d
@@ -52,7 +54,7 @@ if mokutil --sb-state 2>/dev/null | grep -q enabled; then
     CERT=/var/lib/shim-signed/mok/MOK.der
     [ -f $CERT ] || { dkms generate_mok 2>/dev/null || true; }
     [ -f $CERT ] || die "no DKMS signing key at $CERT"
-    if ! mokutil --test-key $CERT 2>&1 | grep -q 'already enrolled'; then
+    if ! enrolled $CERT; then
       echo "    Secure Boot is on and DKMS's key ($CERT) is not enrolled yet."
       echo "    You will be asked for a one-time password. Then REBOOT, choose 'Enroll MOK' on the"
       echo "    blue MokManager screen (needs a monitor+keyboard), enter that password, and re-run ./install.sh."
