@@ -1,0 +1,9 @@
+runs-local/
+*.ko
+*.o
+*.mod*
+.*.cmd
+Module.symvers
+modules.order
+tools/burn
+__pycache__/

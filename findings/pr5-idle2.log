@@ -1,0 +1,81 @@
+[352262.801146] dgx-ec-fan-control arm-ffa-18: packet service partition=0x8003 properties=0x109 FF-A=1.2
+[352262.801201] dgx-ec-fan-control arm-ffa-18: operation=0x1 preflight saw cached EC-error completion; treating relay as idle
+[352262.801608] dgx-ec-fan-control arm-ffa-18: raw caps rev=1 unit=0 f0min=975 f0max=4350 f1min=975 f1max=4350
+[352262.801613] dgx-ec-fan-control arm-ffa-18: pinned RPM capabilities fan0=975..4350 fan1=975..4350 (EC 0x03000d07)
+[352262.802527] dgx-ec-fan-control arm-ffa-18: baseline fan1=2071 fan2=2073 RPM
+[352262.803406] dgx-ec-fan-control arm-ffa-18: automatic fan policy active for module load
+[352262.803413] dgx-ec-fan-control arm-ffa-18: additive fan-floor cooling device registered in automatic state
+CD=/sys/class/thermal/cooling_device28 HW=/sys/class/hwmon/hwmon9 max_state=12
+base t=2 st=0 ec=2069,2092 acpi=2069,2092 tmax=44800
+base t=4 st=0 ec=2066,2081 acpi=2066,2081 tmax=44800
+base t=6 st=0 ec=2071,2080 acpi=2071,2080 tmax=44800
+base t=8 st=0 ec=2069,2079 acpi=2069,2079 tmax=44800
+base t=10 st=0 ec=2067,2076 acpi=2067,2076 tmax=44800
+./pr5-idle.sh: line 15: echo: write error: Remote I/O error
+WRITE_FAIL 1
+L=1 t=2 st=0 ec=2071,2078 acpi=2071,2078 tmax=44800
+L=1 t=5 st=0 ec=2066,2077 acpi=2066,2077 tmax=44800
+L=1 t=7 st=0 ec=2072,2078 acpi=2072,2078 tmax=44800
+L=1 t=10 st=0 ec=2077,2076 acpi=2077,2076 tmax=44800
+L=1 t=12 st=0 ec=2063,2076 acpi=2063,2076 tmax=44800
+L=1 t=15 st=0 ec=2073,2071 acpi=2073,2071 tmax=44800
+L=1 t=17 st=0 ec=2073,2080 acpi=2073,2080 tmax=44800
+L=1 t=20 st=0 ec=2067,2079 acpi=2067,2079 tmax=44800
+L=1 t=22 st=0 ec=2073,2088 acpi=2073,2088 tmax=44800
+L=1 t=25 st=0 ec=2070,2073 acpi=2070,2073 tmax=44800
+L=1 t=27 st=0 ec=2069,2073 acpi=2069,2073 tmax=44800
+L=1 t=30 st=0 ec=2071,2084 acpi=2071,2084 tmax=44800
+./pr5-idle.sh: line 15: echo: write error: Remote I/O error
+WRITE_FAIL 2
+L=2 t=2 st=0 ec=2066,2079 acpi=2066,2079 tmax=44800
+L=2 t=5 st=0 ec=2075,2080 acpi=2075,2080 tmax=44800
+L=2 t=7 st=0 ec=2069,2077 acpi=2069,2077 tmax=44800
+L=2 t=10 st=0 ec=2066,2089 acpi=2066,2089 tmax=44800
+L=2 t=12 st=0 ec=2073,2082 acpi=2073,2082 tmax=44800
+L=2 t=15 st=0 ec=2073,2086 acpi=2073,2086 tmax=44800
+L=2 t=17 st=0 ec=2066,2072 acpi=2066,2072 tmax=44800
+L=2 t=20 st=0 ec=2073,2082 acpi=2073,2082 tmax=44800
+L=2 t=22 st=0 ec=2078,2084 acpi=2078,2084 tmax=44800
+L=2 t=25 st=0 ec=2068,2079 acpi=2068,2079 tmax=44800
+L=2 t=27 st=0 ec=2073,2078 acpi=2073,2078 tmax=44800
+L=2 t=30 st=0 ec=2071,2074 acpi=2071,2074 tmax=45200
+./pr5-idle.sh: line 15: echo: write error: Remote I/O error
+WRITE_FAIL 3
+L=3 t=2 st=0 ec=2069,2079 acpi=2069,2079 tmax=44800
+L=3 t=5 st=0 ec=2073,2082 acpi=2073,2082 tmax=44800
+L=3 t=7 st=0 ec=2066,2081 acpi=2066,2081 tmax=44800
+L=3 t=10 st=0 ec=2079,2073 acpi=2079,2073 tmax=44800
+L=3 t=12 st=0 ec=2067,2087 acpi=2067,2087 tmax=44800
+L=3 t=15 st=0 ec=2073,2078 acpi=2073,2078 tmax=44800
+L=3 t=17 st=0 ec=2079,2072 acpi=2079,2072 tmax=44800
+L=3 t=20 st=0 ec=2065,2086 acpi=2065,2086 tmax=44800
+L=3 t=22 st=0 ec=2066,2086 acpi=2066,2086 tmax=44800
+L=3 t=25 st=0 ec=2068,2077 acpi=2068,2077 tmax=44800
+L=3 t=27 st=0 ec=2071,2084 acpi=2071,2084 tmax=44800
+L=3 t=30 st=0 ec=2066,2074 acpi=2066,2074 tmax=44800
+L=0 t=2 st=0 ec=2076,2076 acpi=2076,2076 tmax=44800
+L=0 t=5 st=0 ec=2072,2081 acpi=2072,2081 tmax=44800
+L=0 t=7 st=0 ec=2068,2076 acpi=2068,2076 tmax=44800
+L=0 t=10 st=0 ec=2066,2081 acpi=2066,2081 tmax=44800
+L=0 t=12 st=0 ec=2068,2068 acpi=2068,2068 tmax=44800
+L=0 t=15 st=0 ec=2066,2081 acpi=2066,2081 tmax=44800
+L=0 t=17 st=0 ec=2080,2086 acpi=2080,2086 tmax=44800
+L=0 t=20 st=0 ec=2071,2076 acpi=2071,2076 tmax=44800
+L=0 t=22 st=0 ec=2071,2076 acpi=2071,2076 tmax=44800
+L=0 t=25 st=0 ec=2075,2084 acpi=2075,2084 tmax=44800
+L=0 t=27 st=0 ec=2065,2074 acpi=2065,2074 tmax=44800
+L=0 t=30 st=0 ec=2065,2079 acpi=2065,2079 tmax=44800
+L=0 t=32 st=0 ec=2073,2086 acpi=2073,2086 tmax=44800
+L=0 t=35 st=0 ec=2067,2081 acpi=2067,2081 tmax=44800
+L=0 t=37 st=0 ec=2068,2077 acpi=2068,2077 tmax=44800
+L=0 t=40 st=0 ec=2073,2079 acpi=2073,2079 tmax=44800
+L=0 t=42 st=0 ec=2073,2088 acpi=2073,2088 tmax=44800
+L=0 t=45 st=0 ec=2075,2073 acpi=2075,2073 tmax=44800
+L=0 t=47 st=0 ec=2068,2079 acpi=2068,2079 tmax=44800
+L=0 t=50 st=0 ec=2078,2079 acpi=2078,2079 tmax=44800
+L=0 t=52 st=0 ec=2071,2082 acpi=2071,2082 tmax=44800
+L=0 t=55 st=0 ec=2076,2077 acpi=2076,2077 tmax=44800
+L=0 t=57 st=0 ec=2061,2088 acpi=2061,2088 tmax=44800
+L=0 t=60 st=0 ec=2070,2080 acpi=2070,2080 tmax=44800
+restore: state=0
+unloaded rc=0

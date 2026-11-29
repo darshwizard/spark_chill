@@ -1,0 +1,142 @@
+[352024.026802] dgx-ec-fan-control arm-ffa-18: packet service partition=0x8003 properties=0x109 FF-A=1.2
+[352024.027242] dgx-ec-fan-control arm-ffa-18: raw caps rev=1 unit=0 f0min=975 f0max=4350 f1min=975 f1max=4350
+[352024.027247] dgx-ec-fan-control arm-ffa-18: pinned RPM capabilities fan0=975..4350 fan1=975..4350 (EC 0x03000d07)
+[352024.028169] dgx-ec-fan-control arm-ffa-18: baseline fan1=2073 fan2=2085 RPM
+[352024.029037] dgx-ec-fan-control arm-ffa-18: automatic fan policy active for module load
+[352024.029041] dgx-ec-fan-control arm-ffa-18: additive fan-floor cooling device registered in automatic state
+CD=/sys/class/thermal/cooling_device28 HW=/sys/class/hwmon/hwmon9 max_state=12
+base t=2 st=0 ec=2069,2081 acpi=2069,2081 tmax=44800
+base t=4 st=0 ec=2063,2086 acpi=2063,2086 tmax=44800
+base t=6 st=0 ec=2068,2078 acpi=2068,2078 tmax=44800
+base t=8 st=0 ec=2073,2076 acpi=2073,2076 tmax=44800
+base t=10 st=0 ec=2072,2076 acpi=2072,2076 tmax=44800
+./pr5-idle.sh: line 15: echo: write error: Remote I/O error
+WRITE_FAIL 1
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=1 t=2 st= ec=, acpi=2073,2081 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=1 t=5 st= ec=, acpi=2068,2082 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=1 t=7 st= ec=, acpi=2073,2079 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=1 t=10 st= ec=, acpi=2068,2084 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=1 t=12 st= ec=, acpi=2071,2081 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=1 t=15 st= ec=, acpi=2078,2081 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=1 t=17 st= ec=, acpi=2071,2081 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=1 t=20 st= ec=, acpi=2066,2082 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=1 t=22 st= ec=, acpi=2070,2081 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=1 t=25 st= ec=, acpi=2070,2086 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=1 t=27 st= ec=, acpi=2066,2068 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=1 t=30 st= ec=, acpi=2071,2083 tmax=44800
+./pr5-idle.sh: line 15: echo: write error: Remote I/O error
+WRITE_FAIL 2
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=2 t=2 st= ec=, acpi=2073,2080 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=2 t=5 st= ec=, acpi=2072,2086 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=2 t=7 st= ec=, acpi=2062,2079 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=2 t=10 st= ec=, acpi=2067,2078 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=2 t=12 st= ec=, acpi=2065,2079 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=2 t=15 st= ec=, acpi=2072,2084 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=2 t=17 st= ec=, acpi=2071,2079 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=2 t=20 st= ec=, acpi=2073,2079 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=2 t=22 st= ec=, acpi=2073,2079 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=2 t=25 st= ec=, acpi=2071,2078 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=2 t=27 st= ec=, acpi=2064,2078 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=2 t=30 st= ec=, acpi=2071,2076 tmax=44800
+./pr5-idle.sh: line 15: echo: write error: Remote I/O error
+WRITE_FAIL 3
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=3 t=2 st= ec=, acpi=2072,2073 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=3 t=5 st= ec=, acpi=2066,2075 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=3 t=7 st= ec=, acpi=2081,2076 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=3 t=10 st= ec=, acpi=2079,2079 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=3 t=12 st= ec=, acpi=2074,2081 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=3 t=15 st= ec=, acpi=2068,2079 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=3 t=17 st= ec=, acpi=2066,2088 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=3 t=20 st= ec=, acpi=2068,2081 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=3 t=22 st= ec=, acpi=2068,2079 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=3 t=25 st= ec=, acpi=2066,2072 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=3 t=27 st= ec=, acpi=2071,2087 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=3 t=30 st= ec=, acpi=2073,2073 tmax=44800
+./pr5-idle.sh: line 17: echo: write error: Remote I/O error
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=2 st= ec=, acpi=2064,2081 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=5 st= ec=, acpi=2063,2083 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=7 st= ec=, acpi=2069,2075 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=10 st= ec=, acpi=2067,2084 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=12 st= ec=, acpi=2076,2077 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=15 st= ec=, acpi=2068,2076 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=17 st= ec=, acpi=2075,2083 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=20 st= ec=, acpi=2074,2081 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=22 st= ec=, acpi=2072,2072 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=25 st= ec=, acpi=2070,2074 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=27 st= ec=, acpi=2063,2078 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=30 st= ec=, acpi=2071,2081 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=32 st= ec=, acpi=2069,2084 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=35 st= ec=, acpi=2073,2089 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=37 st= ec=, acpi=2068,2076 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=40 st= ec=, acpi=2073,2085 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=42 st= ec=, acpi=2070,2074 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=45 st= ec=, acpi=2068,2073 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=47 st= ec=, acpi=2076,2084 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=50 st= ec=, acpi=2073,2081 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=52 st= ec=, acpi=2072,2075 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=55 st= ec=, acpi=2067,2079 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=57 st= ec=, acpi=2068,2072 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+L=0 t=60 st= ec=, acpi=2074,2078 tmax=44800
+cat: /sys/class/thermal/cooling_device28/cur_state: Remote I/O error
+restore: state=
+unloaded rc=0

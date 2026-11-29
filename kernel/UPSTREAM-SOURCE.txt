@@ -1,0 +1,1 @@
+GPL-2.0-only corresponding source for release 0.3.0. Unchanged kernel module 0.4.1, read-only probe 0.1.0, DKMS 0.1.3. Build with matching Linux headers using the supplied Makefile/dkms.conf. Proprietary user-space licensing, website, signing material and private performance companion are not included; GPL rights for the kernel component are unaffected.

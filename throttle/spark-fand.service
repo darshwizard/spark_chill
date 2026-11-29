@@ -1,0 +1,22 @@
+[Unit]
+Description=DGX Spark custom fan curve and thermal power throttling
+After=nvidia-persistenced.service
+Wants=nvidia-persistenced.service
+
+[Service]
+Type=notify
+ExecStartPre=/bin/sh -c 'echo 100 > /sys/class/thermal/cooling_device0/cur_state; echo 100 > /sys/class/thermal/cooling_device1/cur_state'
+ExecStart=/usr/local/sbin/spark-fand
+# Runs even after crash/SIGKILL: there is no firmware fan loop, so never leave fans low.
+ExecStopPost=/bin/sh -c 'echo 100 > /sys/class/thermal/cooling_device0/cur_state; echo 100 > /sys/class/thermal/cooling_device1/cur_state'
+Restart=always
+RestartSec=2
+# Exit 78 = untested firmware: do not restart-loop (fans already left at 100%).
+RestartPreventExitStatus=78
+WatchdogSec=10
+Nice=-10
+CPUSchedulingPolicy=fifo
+CPUSchedulingPriority=10
+
+[Install]
+WantedBy=multi-user.target
