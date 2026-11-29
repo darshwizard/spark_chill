@@ -2,7 +2,8 @@
 # spark_chill installer: DKMS-builds the GPL fan driver, installs the fan controller and the
 # CPU/GPU throttle backstop as systemd services. Run from a clone of the repo as root.
 #
-#   sudo ./install.sh                         # Secure Boot: sign with DKMS's own MOK
+#   sudo ./install.sh                         # Secure Boot: uses /var/lib/spark-chill/mok (from
+#                                             # ./make-signing-key.sh) or else the system DKMS key
 #   sudo ./install.sh --sign-key K --sign-cert C.der   # sign with a key already enrolled in MOK
 #   sudo ./install.sh --force                 # skip the firmware check (untested firmware!)
 set -euo pipefail
@@ -11,7 +12,7 @@ SRC=$PWD; VER=$(cat VERSION); PREFIX=/opt/spark-chill; ETC=/etc/spark-chill; STA
 SIGN_KEY=""; SIGN_CERT=""; FORCE=0
 while [ $# -gt 0 ]; do case $1 in
   --sign-key) SIGN_KEY=$2; shift 2 ;; --sign-cert) SIGN_CERT=$2; shift 2 ;;
-  --force) FORCE=1; shift ;; -h|--help) sed -n 2,8p "$0"; exit 0 ;;
+  --force) FORCE=1; shift ;; -h|--help) sed -n 2,9p "$0"; exit 0 ;;
   *) echo "unknown option $1" >&2; exit 2 ;; esac; done
 enrolled(){ local out; out=$(mokutil --test-key "$1" 2>&1 || true); [[ $out == *"already enrolled"* ]]; }
 say(){ printf '\n==> %s\n' "$*"; }
@@ -40,22 +41,40 @@ if [ ${#NEED[@]} -gt 0 ]; then apt-get update -q && apt-get install -y "${NEED[@
 say "Module signing"
 SB=$(mokutil --sb-state 2>/dev/null || true)
 if [[ $SB == *enabled* ]]; then
-  if [ -n "$SIGN_KEY" ]; then
-    [ -f "$SIGN_KEY" ] && [ -f "$SIGN_CERT" ] || die "--sign-key and --sign-cert must both exist"
-    enrolled "$SIGN_CERT" || die "$SIGN_CERT is not enrolled in MOK"
-    install -d -m 0700 $STATE/mok
-    install -m 0600 "$SIGN_KEY" $STATE/mok/MOK.priv; install -m 0644 "$SIGN_CERT" $STATE/mok/MOK.der
+  use_key(){  # point DKMS at the spark_chill key in $STATE/mok
     install -d /etc/dkms/framework.conf.d
     printf '# spark_chill: sign DKMS modules with this MOK-enrolled key\nmok_signing_key=%s\nmok_certificate=%s\n' \
       $STATE/mok/MOK.priv $STATE/mok/MOK.der > /etc/dkms/framework.conf.d/spark-chill.conf
     echo "    DKMS will sign with $(openssl x509 -inform der -in $STATE/mok/MOK.der -noout -subject 2>/dev/null)"
-    echo "    (note: this applies to all DKMS modules on this machine)"
+    echo "    (this applies to all DKMS modules on this machine; see docs/key-management.md)"
+  }
+  not_enrolled(){
+    echo "    $1 is not enrolled yet. If you haven't already, run: sudo mokutil --import $1"
+    echo "    Then REBOOT with a monitor+keyboard attached, choose 'Enroll MOK' on the blue MokManager"
+    echo "    screen, enter the one-time password, and re-run ./install.sh. Guide: docs/secure-boot.md"
+    exit 3
+  }
+  if [ -n "$SIGN_KEY" ]; then
+    [ -f "$SIGN_KEY" ] && [ -f "$SIGN_CERT" ] || die "--sign-key and --sign-cert must both exist"
+    enrolled "$SIGN_CERT" || die "$SIGN_CERT is not enrolled in MOK"
+    install -d -m 0700 $STATE/mok
+    if [ "$(realpath "$SIGN_KEY")" != "$(realpath -m $STATE/mok/MOK.priv)" ]; then
+      install -m 0600 "$SIGN_KEY" $STATE/mok/MOK.priv; install -m 0644 "$SIGN_CERT" $STATE/mok/MOK.der
+      echo "    copied the key to $STATE/mok (root-only)"
+    fi
+    use_key
+  elif [ -f $STATE/mok/MOK.der ] && [ -f $STATE/mok/MOK.priv ]; then
+    # Key created by ./make-signing-key.sh (or kept from a previous install).
+    enrolled $STATE/mok/MOK.der || not_enrolled $STATE/mok/MOK.der
+    use_key
   else
     CERT=/var/lib/shim-signed/mok/MOK.der
-    [ -f $CERT ] || { dkms generate_mok 2>/dev/null || true; }
-    [ -f $CERT ] || die "no DKMS signing key at $CERT"
+    if [ ! -f $CERT ]; then
+      echo "    No signing key found. Create one with: sudo ./make-signing-key.sh  (guide: docs/secure-boot.md)"
+      exit 3
+    fi
     if ! enrolled $CERT; then
-      echo "    Secure Boot is on and DKMS's key ($CERT) is not enrolled yet."
+      echo "    Using the system DKMS key $CERT."
       echo "    You will be asked for a one-time password. Then REBOOT, choose 'Enroll MOK' on the"
       echo "    blue MokManager screen (needs a monitor+keyboard), enter that password, and re-run ./install.sh."
       mokutil --import $CERT

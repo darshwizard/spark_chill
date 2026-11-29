@@ -109,6 +109,7 @@ write it while spark_chill is running.
 | [`kernel/`](../kernel/README.md) | The GPL kernel driver (third-party, unmodified) |
 | [`packaging/`](../packaging/) | DKMS config and systemd units |
 | [`install.sh`](../install.sh), [`uninstall.sh`](../uninstall.sh) | Installer and uninstaller |
+| [`make-signing-key.sh`](../make-signing-key.sh) | Creates your Secure Boot signing key ([guide](secure-boot.md), [management](key-management.md)) |
 | [`tools/`](../tools/) | Test harnesses ([testing](testing.md)) |
 | [`results/`](../results/README.md) | Raw data behind [results](results.md) |
 | [`findings/`](../findings/README.md) | Notes on approaches that didn't work |

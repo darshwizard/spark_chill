@@ -44,33 +44,38 @@ git clone https://github.com/darshwizard/spark_chill.git && cd spark_chill
 
 ## Step 3: Secure Boot key (only if Secure Boot is enabled)
 
-Full guide for you and the user: [docs/secure-boot.md](docs/secure-boot.md).
+Full guide for you and the user: [docs/secure-boot.md](docs/secure-boot.md). Before
+creating a key, explain to the user what it is: a key on their machine that the firmware
+will trust to sign kernel drivers. Point them to [docs/key-management.md](docs/key-management.md).
 
-1. Check for an enrolled key (read-only):
+1. Check for an existing key (read-only):
    ```sh
-   ls /var/lib/shim-signed/mok/
+   sudo ls -la /var/lib/spark-chill/mok/ /var/lib/shim-signed/mok/ 2>/dev/null
+   sudo mokutil --test-key /var/lib/spark-chill/mok/MOK.der
    sudo mokutil --test-key /var/lib/shim-signed/mok/MOK.der
-   mokutil --list-enrolled | grep -i 'CN='
+   mokutil --list-enrolled | grep 'Subject:'
    ```
-   - "already enrolled": go to step 4.
-   - The user has a different enrolled key they'd like to use: note its paths and use
+   - Either key "is already enrolled": go to step 4. The installer finds it by itself.
+   - The user has a different enrolled key they want to use: note its paths and use
      `--sign-key/--sign-cert` in step 4.
-2. ⚠ If there's no key, create one: `sudo update-secureboot-policy --new-key`.
-3. ⚠ **Enrollment needs the user in person.** Before you continue, confirm that they have
-   a monitor and USB keyboard connected to the Spark and can reboot it now.
-   Then run `sudo ./install.sh`. It runs `mokutil --import` and the user picks a one-time
-   password. Explain the blue MokManager screen before they reboot:
+2. ⚠ No key yet: `sudo ./make-signing-key.sh`. It creates a root-only key in
+   `/var/lib/spark-chill/mok/` and runs `mokutil --import`, and the user picks a one-time
+   password. If it says `a key already exists`, don't use `--rotate` unless the user asks.
+   Enroll the existing key instead.
+3. ⚠ **Enrollment needs the user in person.** Before the reboot, confirm that they have a
+   monitor and USB keyboard connected to the Spark. Explain the blue MokManager screen:
    - It appears early in boot and **only waits about 10 seconds**. Press any key.
    - Choose **Enroll MOK**, then **Continue**, then **Yes**.
    - Type the one-time password. Nothing shows while typing.
    - Choose **Reboot**.
 
-   You'll lose the session during the reboot. Afterwards, re-check with `mokutil --test-key`.
+   You'll lose the session during the reboot. Afterwards, re-check with
+   `sudo mokutil --test-key /var/lib/spark-chill/mok/MOK.der`.
 
 ## Step 4: ⚠ Install
 
 ```sh
-sudo ./install.sh                     # uses the enrolled DKMS key
+sudo ./install.sh                     # uses the enrolled key from step 3
 # or, with the user's own enrolled key:
 sudo ./install.sh --sign-key /path/MOK.priv --sign-cert /path/MOK.der
 ```
@@ -110,6 +115,8 @@ Tell the user:
 - **Remove:** `sudo ./uninstall.sh` from the clone. Add `--purge` to also remove the config
   and any copied signing key.
 - **Kernel updates:** DKMS rebuilds and re-signs the driver automatically.
+- **Signing key:** it lives in `/var/lib/spark-chill/mok/` (root only). It must never leave
+  the machine. Rotation and removal are in [docs/key-management.md](docs/key-management.md).
 - **Settings:** throttle settings are in `/etc/spark-chill/throttle.toml`, and the
   installer keeps them on reinstall. The fan steps are fixed in
   `controller/controller.py` (`POLICY`).

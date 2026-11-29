@@ -111,6 +111,9 @@ installs `dkms` and kernel headers if they're missing.
 **If Secure Boot is on** (the default on DGX OS), the driver has to be signed with a key
 your machine trusts. The first run sets that up and asks you to reboot once, with a
 monitor and keyboard attached. **[Step-by-step Secure Boot guide](docs/secure-boot.md)**.
+In short: `sudo ./make-signing-key.sh`, reboot and approve the key on the blue screen, then
+`sudo ./install.sh`. The key is created on your machine and stays there.
+[How to look after it](docs/key-management.md).
 
 Want an AI coding agent to walk you through it? Point it at [AGENTS.md](AGENTS.md).
 
@@ -136,7 +139,8 @@ The fans go straight back to the firmware's own control.
 
 - [How it works](docs/how-it-works.md): what's wrong with the stock fan control, what we tried, and how spark_chill drives the fans
 - [Test results](docs/results.md): before/after measurements, the 30-minute inference soak, and raw data
-- [Secure Boot guide](docs/secure-boot.md): creating and enrolling a signing key
+- [Secure Boot guide](docs/secure-boot.md): creating and enrolling your signing key
+- [Key management](docs/key-management.md): where the key lives, what it can do, rotating and removing it
 - [Troubleshooting](docs/troubleshooting.md)
 - [Testing tools](docs/testing.md): the scripts used to measure all of this
 - [AGENTS.md](AGENTS.md): instructions for AI agents helping a user install
