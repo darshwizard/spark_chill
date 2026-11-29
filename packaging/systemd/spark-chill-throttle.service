@@ -1,15 +1,14 @@
 [Unit]
-Description=spark_chill: CPU/GPU clock restriction above 85 C (throttle-only spark-fand)
+Description=spark_chill: CPU/GPU clock restriction above 85 C
 Documentation=https://github.com/darshwizard/spark_chill
 After=nvidia-persistenced.service
 Wants=nvidia-persistenced.service
-Conflicts=spark-fand.service
 
 [Service]
 Type=notify
-Environment=SPARK_FAND_CONFIG=/etc/spark-chill/throttle.toml
-ExecStart=/usr/bin/python3 /opt/spark-chill/throttle/spark-fand
-# Throttle-only: never writes the ACPI fan slot (that would trip the fan driver's guard).
+Environment=SPARK_CHILL_THROTTLE_CONFIG=/etc/spark-chill/throttle.toml
+ExecStart=/usr/bin/python3 /opt/spark-chill/throttle/throttle.py
+# Never touches the fans; restores clocks on exit.
 Restart=always
 RestartSec=2
 RestartPreventExitStatus=78

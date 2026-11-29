@@ -24,13 +24,13 @@ EC=""; for e in /sys/firmware/efi/esrt/entries/*; do
   [ "$(cat $e/fw_class)" = 3d13c989-e6a8-4ead-95ee-921f09868f65 ] && EC=$(cat $e/fw_version); done
 printf '    EC firmware: 0x%08x\n' "$((EC))"
 if [ "$((EC))" != "$((0x03000d07))" ]; then
-  [ $FORCE = 1 ] || die "spark_chill is verified only on EC 3.13.7 (0x03000d07). On EC 3.5.8 ACPI fan control already works; use spark-fand instead. --force to override."
+  [ $FORCE = 1 ] || die "spark_chill is verified only on EC 3.13.7 (0x03000d07). On EC 3.5.8 the stock ACPI fan control works and this is not needed. --force to override."
   echo "    WARNING: untested firmware, continuing because of --force (the controller itself will still refuse)"
 fi
 python3 -c 'import sys, tomllib; assert sys.version_info >= (3, 11)' 2>/dev/null || die "python3 >= 3.11 required"
-for u in spark-fand dgx-spark-fan-full dgx-spark-fan-guard dgx-spark-fan-agent dgx-fan-control; do
+for u in dgx-spark-fan-full dgx-spark-fan-guard dgx-spark-fan-agent dgx-fan-control; do
   systemctl is-active --quiet $u 2>/dev/null && die "conflicting fan service active: $u (stop/remove it first)"; done
-dpkg -s dgx-spark-fan-control >/dev/null 2>&1 && die "the pandamask dgx-spark-fan-control package is installed; remove it first"
+dpkg -s dgx-spark-fan-control >/dev/null 2>&1 && die "another fan-control package (dgx-spark-fan-control) is installed; remove it first"
 
 say "Installing build dependencies"
 NEED=(); dpkg -s dkms >/dev/null 2>&1 || NEED+=(dkms)
@@ -82,11 +82,11 @@ say "Installing controller and throttle to $PREFIX"
 systemctl stop spark-chill-fan spark-chill-throttle spark-chill-module 2>/dev/null || true
 rm -rf $PREFIX; install -d $PREFIX/controller $PREFIX/throttle
 install -m 0644 controller/controller.py controller/load_driver.py controller/LICENSE $PREFIX/controller/
-install -m 0755 throttle/spark-fand $PREFIX/throttle/
+install -m 0755 throttle/throttle.py $PREFIX/throttle/
 install -m 0644 VERSION README.md $PREFIX/
 install -d $ETC
 if [ -f $ETC/throttle.toml ]; then echo "    keeping existing $ETC/throttle.toml"
-else install -m 0644 throttle/spark-fand-b.toml $ETC/throttle.toml; fi
+else install -m 0644 throttle/throttle.toml $ETC/throttle.toml; fi
 install -m 0644 packaging/systemd/spark-chill-*.service /etc/systemd/system/
 systemctl daemon-reload
 
@@ -97,5 +97,6 @@ FAIL=0
 for u in spark-chill-module spark-chill-fan spark-chill-throttle; do
   s=$(systemctl is-active $u); printf '    %-24s %s\n' $u "$s"; [ "$s" = active ] || FAIL=1; done
 [ -f /run/spark-chill/status.json ] && echo "    fan status: $(cat /run/spark-chill/status.json)"
+[ -f /run/spark-chill/throttle.json ] && echo "    throttle status: $(cat /run/spark-chill/throttle.json)"
 [ $FAIL = 0 ] || die "a service failed to start: journalctl -u spark-chill-module -u spark-chill-fan -u spark-chill-throttle"
 say "spark_chill $VER installed. Logs: journalctl -fu spark-chill-fan -u spark-chill-throttle. Remove: sudo ./uninstall.sh"

@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Independent Spark fan-policy controller. GPL-2.0-only.
 
-Uses the published GPL dgx_spark_fan kernel interface. No Pandamask
-userspace code, licensing implementation, or private policy is used.
+Drives the GPL dgx_spark_fan kernel driver (kernel/) through its sysfs interface.
 """
 import argparse
 import fcntl
@@ -25,6 +24,7 @@ MODULE = "dgx_spark_fan"
 # 90-93C 54% (~3080), 96-99C 75% (~3730), 101C 100% (~4390). Requested inputs sit
 # one notch inside each step for margin.
 POLICY = ((50, 83), (60, 91), (68, 97), (75, 101))
+# Other fan-control services that would fight over the same EC input.
 CONFLICTS = (
     "dgx-spark-fan-full", "dgx-spark-fan-api", "dgx-spark-fan-web",
     "dgx-spark-fan-cloud", "dgx-spark-fan-guard", "dgx-spark-fan-agent",

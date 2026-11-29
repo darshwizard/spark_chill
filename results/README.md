@@ -12,5 +12,5 @@
 
 `runs/*-samples.csv` columns: `t` (s), `phase`, `hottest` (**deci-°C**, max of all ACPI
 thermal zones), `gpuC`, `policy` (deci-°C sent to the EC, 0 = released), `duty` (%),
-`rpm0`/`rpm1`, `throttle` (spark-fand level 0–1), `gpuMHz`, `gpuW`, `cpu0MHz`.
+`rpm0`/`rpm1`, `throttle` (throttle level 0–1), `gpuMHz`, `gpuW`, `cpu0MHz`.
 `runs/*-controller.jsonl` is the controller's own log (driver status with serial omitted).

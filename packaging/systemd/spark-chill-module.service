@@ -2,7 +2,7 @@
 Description=spark_chill: load the GPL dgx_spark_fan EC driver (inactive)
 Documentation=https://github.com/darshwizard/spark_chill
 After=systemd-modules-load.service
-Conflicts=spark-fand.service dgx-spark-fan-full.service dgx-spark-fan-guard.service dgx-spark-fan-agent.service
+Conflicts=dgx-spark-fan-full.service dgx-spark-fan-guard.service dgx-spark-fan-agent.service
 
 [Service]
 Type=oneshot

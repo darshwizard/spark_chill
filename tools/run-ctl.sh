@@ -1,19 +1,19 @@
 #!/bin/bash
-# Supervised live test: spark-fan-controller (curve) + spark-fand throttle-only backstop + load.
+# Supervised live test: fan controller (curve) + thermal throttle + load.
 # usage: run-ctl.sh NAME LOAD(full|gpu|cpuhalf|none) LOAD_S [COOL_S] [BACKSTOP_TOML]
 # Independent guard: kills the load at >= GUARD_C (default 87) regardless of the controller.
 set -u
-NAME=$1; LOAD=$2; DUR=$3; COOL=${4:-150}; BTOML=${5:-$(cd "$(dirname "$0")/.." && pwd)/throttle/spark-fand-b.toml}
+NAME=$1; LOAD=$2; DUR=$3; COOL=${4:-150}; BTOML=${5:-$(cd "$(dirname "$0")/.." && pwd)/throttle/throttle.toml}
 GUARD_C=${GUARD_C:-87}
 HERE=$(cd "$(dirname "$0")/.." && pwd)
 KO=${KO:-$HERE/kernel/dgx_spark_fan.ko}          # build + sign first (see README)
 BURN=${BURN:-$HERE/tools/burn}                     # nvcc -O2 -o tools/burn tools/burn.cu
 CTL=$HERE/controller/controller.py
-FAND=$HERE/throttle/spark-fand
+THR=$HERE/throttle/throttle.py
 RUN=${RUN_ROOT:-$HERE/runs-local}/$NAME
 mkdir -p "$RUN"; rm -f "$RUN"/*
 DEV=/sys/bus/arm_ffa/devices/arm-ffa-17
-LOADP=(); CTLP=""; FANDP=""
+LOADP=(); CTLP=""; THRP=""
 kill_load(){ [ ${#LOADP[@]} -gt 0 ] && { kill "${LOADP[@]}" 2>/dev/null; wait "${LOADP[@]}" 2>/dev/null; LOADP=(); }
   pgrep -f "sha256sum /dev/zero" >/dev/null && pkill -f "sha256sum /dev/zero"; pgrep -x burn >/dev/null && pkill -x burn
   touch "$RUN/load-stopped.ack"; }
@@ -21,7 +21,7 @@ cleanup(){
   kill_load
   [ -n "$CTLP" ] && kill -0 $CTLP 2>/dev/null && { kill -TERM $CTLP; wait $CTLP; }
   echo "controller rc=$? (0 ok)"
-  [ -n "$FANDP" ] && kill -0 $FANDP 2>/dev/null && { kill -TERM $FANDP; wait $FANDP; }
+  [ -n "$THRP" ] && kill -0 $THRP 2>/dev/null && { kill -TERM $THRP; wait $THRP; }
   [ -f $DEV/policy_deci_c ] && echo 0 > $DEV/policy_deci_c 2>/dev/null
   sleep 1; [ -f $DEV/status ] && echo "final driver: $(grep -oE 'active=[0-9]+|restore_error=-?[0-9]+|last_error=-?[0-9]+' $DEV/status | tr '\n' ' ')"
   rmmod dgx_spark_fan 2>/dev/null; echo "unloaded rc=$?"
@@ -35,7 +35,7 @@ lsmod | grep -q dgx_spark_fan || insmod $KO expected_serial="$(cat /sys/class/dm
 for i in 1 2 3 4 5; do [ -f $DEV/status ] && break; sleep 1; done
 [ -f $DEV/status ] || { echo NOT_BOUND; exit 1; }
 if [ "$BTOML" != none ]; then
-  SPARK_FAND_CONFIG=$BTOML $FAND > "$RUN/fand.log" 2>&1 & FANDP=$!
+  SPARK_CHILL_THROTTLE_CONFIG=$BTOML $THR > "$RUN/throttle.log" 2>&1 & THRP=$!
 fi
 python3 $CTL run --mode curve --duration $((DUR+COOL+10)) --limit 88 --log "$RUN/controller.jsonl" \
   --abort-file "$RUN/abort.request" --load-stopped-file "$RUN/load-stopped.ack" > "$RUN/controller.out" 2>&1 & CTLP=$!
@@ -53,7 +53,7 @@ while [ $t -lt $END ]; do
   M=$(cat /sys/class/thermal/thermal_zone*/temp | sort -n | tail -1)
   st=$(cat $DEV/status 2>/dev/null); P=$(echo "$st" | grep -oE 'policy_deci_c=[0-9]+' | cut -d= -f2)
   D=$(echo "$st" | grep -oE 'duty_percent=[0-9]+' | cut -d= -f2); R=$(echo "$st" | grep -oE ' rpm=[0-9,]+' | cut -d= -f2)
-  TH=$(python3 -c 'import json;print(json.load(open("/run/spark-fand/status.json"))["throttle"])' 2>/dev/null || echo -)
+  TH=$(python3 -c 'import json;print(json.load(open("/run/spark-chill/throttle.json"))["throttle"])' 2>/dev/null || echo -)
   G=$(nvidia-smi --query-gpu=temperature.gpu,clocks.gr,power.draw --format=csv,noheader,nounits | tr -d ' ')
   GC=${G%%,*}; GR=${G#*,}
   echo "$t,$phase,$((M/100)),$GC,$P,$D,$R,$TH,$GR,$(( $(cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq)/1000 ))" >> $CSV

@@ -1,0 +1,75 @@
+# Test results
+
+[← back to README](../README.md)
+
+All tests ran on one DGX Spark (EC 3.13.7, SoC 2.158.15, BIOS 5.36_0ACUM028) in a room at
+25.6 °C / 78 °F, on 2026-11-29. "Hottest" means the hottest of the seven ACPI thermal zones.
+The raw data is in [`results/`](../results/README.md).
+
+## Summary
+
+| Test | Stock firmware | spark_chill |
+|---|---|---|
+| Full CPU + GPU load | **84.6 °C after 44 s** (stopped) | levels off **~81 °C**, peak 82.7 °C (10 min) |
+| GPU-only load | — | steady **69.7 °C**, fans at 75% |
+| AI inference, 4 long-context requests (20 min) | — | steady **~70.5 °C**, fans at 100% |
+| AI inference + full CPU load (10 min) | — | **~84 °C** and still creeping slowly. The throttle is needed here. |
+
+Clocks stayed at full speed in every test, and the throttle never had to act below 85 °C.
+
+## Fan control under synthetic load
+
+GPU load from a CUDA kernel ([`tools/burn.cu`](../tools/burn.cu)) plus `sha256sum` on all
+20 CPU cores. The fan controller and throttle ran as they would in normal use.
+
+| Load | Fans | Hottest | Throttle |
+|---|---|---|---|
+| GPU only, 6 min | stepped to 75% (~3750 RPM) | steady 69.7 °C | not needed |
+| Full CPU + GPU, 10 min | 75% at 30 s, 100% by 60 s | ~80.8 °C, peaks 82.7 °C | not needed |
+| Full CPU + GPU, throttle start lowered to 78 °C as a test | 100% | held ~76.7 °C | engaged and capped clocks, as designed |
+
+After each run the fans returned to stock about 60–90 s after the load stopped.
+
+## Real AI inference soak: does it keep heating up at full fan speed?
+
+**Setup:**
+
+- **Model and server:** Inkling-2-Mini on vLLM, 262K context, 4 concurrent sequences.
+- **Requests:** four clients, each re-sending a fresh ~131K-token prompt as soon as the
+  last one finished, so every request did a full prefill.
+- **Machine settings:** fans fixed at 100%, stock clocks, throttle off.
+- **Phases:** phase A ran 20 minutes of inference only. Phase B continued the inference
+  for 10 minutes and added a full load on all CPU cores.
+
+| | A: inference only | B: inference + full CPU |
+|---|---|---|
+| Hottest, steady | **~70.5 °C** (max 73.5) | **~83.5–84.5 °C** (max 84.7) |
+| Trend | +0.4 °C per 10 min, effectively flat | still rising slowly at the end |
+| GPU temperature / power / clock | 65 °C / 66 W / 2482 MHz | 71 °C / 58 W / 2390 MHz |
+| CPU use | ~6% | ~100% |
+| Throughput | 1967 prompt tokens/s, 4.8 generated tokens/s | 1972 prompt tokens/s, 4.7 generated tokens/s |
+| Requests | 26 completed, 0 errors, all answers correct | |
+
+**What this shows:**
+
+- **AI inference alone is comfortable.** It's GPU-bound, barely uses the CPU, and settles
+  around 70 °C with ~15 °C to spare.
+- **Everything at once is borderline.** With the CPU also saturated it reached ~83 °C
+  within two minutes and kept creeping up to 84.7 °C. A longer run would cross 85 °C,
+  which is why the thermal throttle is part of the install.
+- **The CPU and GPU share a power budget.** With the CPU busy, the GPU clocked about 4%
+  lower, with no thermal throttling reported. Inference speed didn't change.
+
+## Reliability checks
+
+- **Crash recovery:** after `kill -9` on the fan controller, systemd restarted it within
+  3 seconds and it took over cleanly.
+- **Clean stop:** stopping the services or uninstalling returns the fans to stock and
+  restores full clocks.
+- **Not yet tested:** behavior across a reboot and over days of uptime.
+
+## Measurement notes
+
+On GB10, `nvidia-smi`'s GPU utilization stayed at 96% even when the GPU was idle after
+the run. Use power draw and clocks instead. `scaling_cur_freq` reports the CPU frequency
+ceiling, not the actual clock.

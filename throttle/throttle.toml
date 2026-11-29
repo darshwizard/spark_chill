@@ -1,0 +1,21 @@
+# spark_chill thermal throttle. Temperatures in C; "hottest" = max of the ACPI thermal zones.
+# Below engage_c nothing happens. Fans are handled separately by the fan controller.
+interval_s = 1.0
+
+[throttle]
+engage_c = 85.0         # start lowering CPU/GPU clock ceilings
+release_c = 82.0        # lift them again below this
+up_mid_c = 87.0         # ramp faster above these
+up_fast_c = 89.0
+step_slow = 0.01        # throttle level change per second (0 = none, 1 = max)
+step_mid = 0.03
+step_fast = 0.08
+step_down = 0.02
+emergency_c = 95.0      # jump to at least emergency_level
+emergency_level = 0.8
+critical_c = 98.0       # full throttle
+pcore_min_mhz = 1400    # clocks at throttle level 1.0
+ecore_min_mhz = 1000
+gpu_min_mhz = 600
+gpu_lock_floor_mhz = 300
+quantum_mhz = 100
