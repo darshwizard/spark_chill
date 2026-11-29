@@ -21,6 +21,69 @@ spark_chill fixes this with two layers:
 
 More numbers, including a 30-minute real inference test: [test results](docs/results.md).
 
+## What it does and how it works
+
+The Spark's fans are run by a small controller chip (the "EC") with its own temperature
+rules. Linux can't set the fan speed directly on this firmware. The EC does accept a
+temperature reading, though, and sets the fans to match it. spark_chill uses that:
+
+1. **Every 2 seconds** it reads every temperature sensor in the machine and takes the hottest one.
+2. **It picks a fan speed** from the policy below. To get that speed, it hands the EC the
+   temperature that triggers it. That's never cooler than the real one, so the fans can
+   only ever run faster than stock, not slower.
+3. **The EC sets the fans.** Linux, `nvidia-smi` and the firmware's own protections still see
+   the real temperatures. Only the fan speed changes.
+4. **It speeds up immediately and slows down cautiously.** It steps down only after the
+   machine has been 3 °C cooler for a full minute, so the fans don't keep revving up and down.
+5. **If spark_chill stops or crashes**, the EC goes back to its own fan rules within
+   20 seconds.
+
+A separate **thermal throttle** watches the same sensors. If the fans alone can't hold the
+machine below 85 °C (for example, every CPU core and the GPU maxed out for a long time), it
+gradually lowers CPU and GPU clock speeds, then restores them below 82 °C. In our tests it
+never had to act during AI inference.
+
+### The fan policy
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/fan-policy-dark.svg">
+  <img alt="Step chart of fan duty versus hottest sensor temperature. Stock firmware holds 30% until 81 °C, then 40%. spark_chill steps to 40% at 50 °C, 54% at 60 °C, 75% at 68 °C and 100% at 75 °C." src="docs/img/fan-policy-light.svg">
+</picture>
+
+| Hottest sensor | Stock firmware | spark_chill |
+|---|---|---|
+| below 50 °C | 30% (~2,050 RPM) | 30%: stock behavior, quiet at idle |
+| 50–60 °C | 30% | **40%** (~2,525 RPM) |
+| 60–68 °C | 30% | **54%** (~3,075 RPM) |
+| 68–75 °C | 30% | **75%** (~3,730 RPM) |
+| 75–81 °C | 30% | **100%** (~4,390 RPM) |
+| above 81 °C | 40% | **100%** |
+
+The EC only offers these five fan speeds, so the policy is a staircase rather than a
+smooth curve.
+
+### What that looks like under full load
+
+The same full CPU + GPU load on both: stock firmware vs spark_chill.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/full-load-temp-dark.svg">
+  <img alt="Line chart of hottest sensor temperature under full load. Stock firmware climbs from 62 °C to 84.6 °C in 44 seconds and the test was stopped. spark_chill climbs more slowly and levels off around 81 °C for ten minutes, below the 85 °C throttle line." src="docs/img/full-load-temp-light.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/full-load-rpm-dark.svg">
+  <img alt="Line chart of fan speed under full load. Stock firmware stays near 2,100 RPM and only reaches about 2,580 RPM by 44 seconds. spark_chill steps up to about 3,100, 3,750 and then 4,380 RPM within the first minute." src="docs/img/full-load-rpm-light.svg">
+</picture>
+
+Stock firmware keeps the fans near idle speed while the temperature shoots up. spark_chill
+ramps them to full within a minute, and the machine levels off about 4 °C below the
+throttle point. (The stock run started ~7 °C warmer and was stopped at 84.6 °C. Raw data
+is in [`results/`](results/README.md); charts come from
+[`tools/make_charts.py`](tools/make_charts.py).)
+
+More detail: [how it works](docs/how-it-works.md).
+
 ## Is this for my Spark?
 
 Yes, if you have a **DGX Spark (board P4242) on EC firmware 3.13.7**. Check with:
