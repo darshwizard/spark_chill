@@ -22,19 +22,22 @@ in person.
 
 ```sh
 cat /sys/class/dmi/id/board_name                         # must be P4242 (DGX Spark)
-fwupdmgr get-devices | grep -A3 'Embedded Controller'    # want: Current version 0x03000d07 (= EC 3.13.7)
+fwupdmgr get-devices | grep -A3 'Embedded Controller'    # 0x03000d07 = EC 3.13.7, 0x03000508 = EC 3.5.8
 python3 --version                                        # needs 3.11+
 mokutil --sb-state                                       # Secure Boot on/off
 ```
 
-- If the EC version isn't `0x03000d07`, **stop**. On EC 3.5.8 the stock ACPI fan control
-  works and spark_chill isn't needed. Other versions are untested.
+- **EC 3.13.7** (`0x03000d07`): the full install, fan control plus throttle. Follow every step.
+- **EC 3.5.8** (`0x03000508`): the installer sets up only the CPU/GPU throttle; NVIDIA's fan
+  curve stays in charge ([why](docs/ec-3.5.8.md)). There's no driver, so **skip step 3**
+  (no Secure Boot key needed). In step 5 only `spark-chill-throttle` exists.
+- Any other version: **stop**. It's untested, and the installer will refuse.
 - Check for other fan-control software: `systemctl list-units --all | grep -iE 'fan'` and
   `dpkg -l | grep -i fan`. If you find another DGX Spark fan controller, the user should
   remove it first. Ask them; don't remove it yourself.
 
-Tell the user what you found and that the install builds a kernel driver and adds three
-background services.
+Tell the user what you found. On EC 3.13.7 the install builds a kernel driver and adds three
+background services; on EC 3.5.8 it adds one background service and no driver.
 
 ## Step 2: Get the code (read-only)
 
@@ -42,7 +45,7 @@ background services.
 git clone https://github.com/darshwizard/spark_chill.git && cd spark_chill
 ```
 
-## Step 3: Secure Boot key (only if Secure Boot is enabled)
+## Step 3: Secure Boot key (EC 3.13.7 with Secure Boot enabled only)
 
 Full guide for you and the user: [docs/secure-boot.md](docs/secure-boot.md). Before
 creating a key, explain to the user what it is: a key on their machine that the firmware
@@ -120,8 +123,9 @@ Tell the user:
 - **Settings:** throttle settings are in `/etc/spark-chill/throttle.toml`, and the
   installer keeps them on reinstall. The fan steps are fixed in
   `controller/controller.py` (`POLICY`).
-- **Firmware updates:** after an EC firmware update, re-check step 1. The services refuse
-  to run on untested firmware (exit status 78).
+- **Firmware updates:** after an EC firmware update, re-check step 1 and run
+  `./install.sh` again; it picks what fits the new firmware. The services refuse to run on
+  untested firmware (exit status 78).
 
 ## If you're changing spark_chill itself
 

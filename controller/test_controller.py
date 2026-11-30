@@ -172,3 +172,21 @@ class DriverTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class FirmwareTests(unittest.TestCase):
+    def test_method_follows_ec_firmware(self):
+        self.assertEqual(c.method_for({c.EC: 0x03000D07, c.SOC: c.SOC_VERSION}), 'policy')
+        self.assertEqual(c.method_for({c.EC: 0x03000508, c.SOC: c.SOC_VERSION}), 'throttle-only')
+
+    def test_unknown_firmware_refused(self):
+        with self.assertRaisesRegex(RuntimeError, 'Unsupported EC'):
+            c.method_for({c.EC: 0x03000D08, c.SOC: c.SOC_VERSION})
+        with self.assertRaisesRegex(RuntimeError, 'SoC'):
+            c.method_for({c.EC: 0x03000508, c.SOC: 0x02009E10})
+
+    def test_fan_control_refused_on_ec_358(self):
+        # load_driver.py relies on this: its ACPI level-0 write stops the fans on EC 3.5.8.
+        with patch.object(c, 'control_method', return_value='throttle-only'):
+            with self.assertRaisesRegex(RuntimeError, '3.13.7'):
+                c.check_platform()

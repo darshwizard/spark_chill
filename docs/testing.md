@@ -76,6 +76,16 @@ sudo MODELS=/path/to/hf-cache tools/throttle-soak.sh OUTDIR 2400 600   # throttl
 sudo MODELS=/path/to/hf-cache tools/throttle-soak.sh OUTDIR 0 10800    # 3-hour soak
 ```
 
+## Quick CPU heat test: `tools/cpu-load-test.py`
+
+Loads every CPU core and samples temperatures, the ACPI fan readings and the throttle state
+every 0.5 s. It stops at a temperature cutoff. It needs no GPU, model or root, so it works
+on any firmware; the [EC 3.5.8](ec-3.5.8.md) numbers come from it.
+
+```sh
+python3 tools/cpu-load-test.py OUTDIR LABEL 300 92   # 300 s of load, stop at 92 °C
+```
+
 ## Unit tests
 
 ```sh

@@ -12,7 +12,8 @@ cat /run/spark-chill/status.json /run/spark-chill/throttle.json
 
 | Symptom | Likely cause and fix |
 |---|---|
-| Installer says the EC isn't 3.13.7 | spark_chill only runs on tested firmware. On EC 3.5.8 the stock ACPI fan control works and you don't need this. |
+| Installer says `untested firmware` | spark_chill runs only on EC 3.13.7 and EC 3.5.8 with SoC 2.158.15. |
+| On EC 3.5.8 only `spark-chill-throttle` is installed | Expected. On that firmware the fans stay on NVIDIA's curve. See [EC 3.5.8](ec-3.5.8.md). |
 | Installer says `No signing key found` | Secure Boot is on and there's no key yet. Run `sudo ./make-signing-key.sh` and follow the [Secure Boot guide](secure-boot.md). |
 | Installer stops after `mokutil --import` | Expected on first install with Secure Boot on. Follow the [Secure Boot guide](secure-boot.md), reboot and enroll, then run `./install.sh` again. |
 | `Key was rejected by service` | The driver's signing key isn't enrolled. See the [Secure Boot guide](secure-boot.md). |

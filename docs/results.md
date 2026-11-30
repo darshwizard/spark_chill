@@ -99,8 +99,31 @@ installed services were in charge ([`tools/throttle-soak.sh`](../tools/throttle-
 The same combined load without the throttle was still climbing past 84.7 °C. A trim of
 about 100 MHz on the performance cores was enough to stop it.
 
-**Not yet tested:** cold boot (power off and on), days of uptime, and a 2–4 hour soak on
-the installed curve.
+**3-hour inference soak (2026-11-29/30).** Inkling-2-Mini with 4 long-context clients for
+3 hours, inference only, on the installed services
+([`tools/throttle-soak.sh`](../tools/throttle-soak.sh) with phase 1 set to 0).
+
+| | Hour 1 | Hour 2 | Hour 3 |
+|---|---|---|---|
+| Hottest, mean | 71.3 °C | 72.2 °C | 71.7 °C |
+| Hottest, max | 75.4 °C | 75.9 °C | 75.9 °C |
+
+- **No creep:** temperatures were flat from the first hour to the last.
+- **Fans:** at 100% for 98% of the run. The fan setting changed only 3 times in 3 hours, so
+  no cycling.
+- **Throttle:** never engaged. Clocks stayed at full speed.
+- **Requests:** 168 completed, 0 errors. 2,051 prompt tokens/s and 5.0 generated tokens/s.
+- **Faults:** no fan-service restarts, faults or driver errors.
+
+Raw data: [`results/soak-3h/`](../results/README.md).
+
+**Not yet tested:** cold boot (power off and on) and days of uptime.
+
+## EC 3.5.8 (a second Spark)
+
+On EC 3.5.8 spark_chill installs only the throttle. A 20-core CPU load that reached
+90 °C in about 35 s on NVIDIA's fan curve held at about 84 °C with the throttle, peaking at
+87.2 °C. Details, and why the fans are left alone there: [EC 3.5.8](ec-3.5.8.md).
 
 ## Measurement notes
 

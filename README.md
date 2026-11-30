@@ -116,16 +116,18 @@ More detail: [how it works](docs/how-it-works.md).
 
 ## Is this for my Spark?
 
-Yes, if you have a **DGX Spark (board P4242) on EC firmware 3.13.7**. Check with:
+Yes, if you have a **DGX Spark (board P4242)**. Check your EC firmware with:
 
 ```sh
 fwupdmgr get-devices | grep -A3 'Embedded Controller'
 ```
 
-`Current version: 0x03000d07` means EC 3.13.7.
+| `Current version` | Firmware | What the installer sets up |
+|---|---|---|
+| `0x03000d07` | EC 3.13.7 | Fan control and the CPU/GPU throttle (everything on this page) |
+| `0x03000508` | EC 3.5.8 | The CPU/GPU throttle only. NVIDIA's fan curve stays; no driver or signing key needed. [Why](docs/ec-3.5.8.md) |
 
-On older EC firmware (3.5.8), the standard ACPI fan control still works and you don't need this.
-The installer checks the firmware and refuses to run on anything it hasn't been tested on.
+The installer detects the firmware itself, and refuses to run on anything else.
 
 ## Install
 
@@ -168,7 +170,8 @@ The fans go straight back to the firmware's own control.
 ## Learn more
 
 - [How it works](docs/how-it-works.md): what's wrong with the stock fan control, what we tried, and how spark_chill drives the fans
-- [Test results](docs/results.md): before/after measurements, the 30-minute inference soak, and raw data
+- [Test results](docs/results.md): before/after measurements, the 3-hour inference soak, and raw data
+- [EC 3.5.8](docs/ec-3.5.8.md): what's different on the older firmware, and why it gets the throttle only
 - [Secure Boot guide](docs/secure-boot.md): creating and enrolling your signing key
 - [Key management](docs/key-management.md): where the key lives, what it can do, rotating and removing it
 - [Troubleshooting](docs/troubleshooting.md)

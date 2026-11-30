@@ -11,13 +11,42 @@ All notable changes to spark_chill. Each release is grouped as:
 
 Format based on [Keep a Changelog](https://keepachangelog.com/). Dates are UTC.
 
-## [Unreleased]
+## [0.4.0] - 2026-11-30
 
 ### Added
+- Support for EC firmware 3.5.8. The installer detects the firmware and picks what fits:
+  - **EC 3.13.7:** fan control plus throttle, as before.
+  - **EC 3.5.8:** the CPU/GPU throttle only, with NVIDIA's fan curve left in charge. No
+    kernel driver and no Secure Boot key are needed.
+  - Any other firmware: the installer refuses.
+- [docs/ec-3.5.8.md](docs/ec-3.5.8.md): why the fans are left alone on EC 3.5.8 (its ACPI
+  fan maximum is only about 1.5 °C better than stock under load), and the throttle results.
+  On that firmware the throttle held a 20-core load at about 84 °C, where the stock curve
+  reached 90 °C in 35 s.
+- `controller.py method`: prints what spark_chill does on this firmware (`policy` or
+  `throttle-only`). The installer uses it, so the list of tested firmware lives in one place.
+- `tools/cpu-load-test.py`: quick all-core CPU heat test with a temperature cutoff.
 - `tools/throttle-soak.sh`: real-workload throttle test and long soak on the installed
   services. The soak sampler also records the throttle level and clock caps.
-- Throttle-under-real-heat results in [docs/results.md](docs/results.md). Peak 85.0 °C
-  with the lightest throttle level, and no throughput loss.
+- Results in [docs/results.md](docs/results.md):
+  - throttle under real heat: peak 85.0 °C with the lightest throttle level and no
+    throughput loss
+  - 3-hour inference soak: hottest 71.7 °C on average, flat for 3 hours, 0 errors
+  - raw data in `results/soak-3h/` and `results/ec-3.5.8/`
+
+### Fixed
+- The driver tools (`load_driver.py`, supervised runs) now refuse to run on EC 3.5.8.
+  `load_driver.py` sets the ACPI fan level to 0 for the driver's safety check. That's
+  harmless on EC 3.13.7 but would stop the fans on EC 3.5.8.
+
+### Removed
+- `install.sh --force`. It skipped only the installer's firmware check; the services
+  refused untested firmware anyway.
+
+### Improved readability
+- README: a table of what the installer sets up on each firmware.
+- AGENTS.md: separate paths for EC 3.13.7 and EC 3.5.8, including skipping the Secure Boot
+  step on 3.5.8.
 
 ## [0.3.2] - 2026-11-29
 
@@ -125,6 +154,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/). Dates are UTC.
 - Supervised test tools and raw results: synthetic full load, and a 30-minute real
   inference soak with Inkling-2-Mini.
 
+[0.4.0]: https://github.com/darshwizard/spark_chill/compare/v0.3.2...v0.4.0
 [0.3.2]: https://github.com/darshwizard/spark_chill/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/darshwizard/spark_chill/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/darshwizard/spark_chill/compare/v0.2.0...v0.3.0

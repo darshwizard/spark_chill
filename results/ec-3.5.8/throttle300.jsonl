@@ -1,0 +1,739 @@
+{"s": 0.0, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 0.5, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 1.01, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 1.51, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 2.01, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 2.51, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 3.01, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 3.52, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 4.02, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 4.52, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 5.02, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 5.52, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 6.02, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 6.53, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 7.03, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 7.53, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 8.03, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 8.53, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 9.04, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 9.54, "phase": "idle", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 10.05, "phase": "cpu20", "hottest": 44.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 10.55, "phase": "cpu20", "hottest": 53.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 11.05, "phase": "cpu20", "hottest": 62.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 11.55, "phase": "cpu20", "hottest": 67.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 12.05, "phase": "cpu20", "hottest": 71.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 12.55, "phase": "cpu20", "hottest": 73.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 13.05, "phase": "cpu20", "hottest": 75.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 13.55, "phase": "cpu20", "hottest": 76.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 14.05, "phase": "cpu20", "hottest": 76.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 14.56, "phase": "cpu20", "hottest": 77.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 15.06, "phase": "cpu20", "hottest": 78.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 15.56, "phase": "cpu20", "hottest": 78.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 16.06, "phase": "cpu20", "hottest": 79.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 16.56, "phase": "cpu20", "hottest": 79.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 17.06, "phase": "cpu20", "hottest": 79.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 17.56, "phase": "cpu20", "hottest": 80.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 18.06, "phase": "cpu20", "hottest": 80.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 18.56, "phase": "cpu20", "hottest": 80.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 19.06, "phase": "cpu20", "hottest": 81.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 19.56, "phase": "cpu20", "hottest": 81.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 20.06, "phase": "cpu20", "hottest": 81.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 20.56, "phase": "cpu20", "hottest": 82.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 21.07, "phase": "cpu20", "hottest": 82.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 21.57, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 22.07, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 22.57, "phase": "cpu20", "hottest": 83.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 23.07, "phase": "cpu20", "hottest": 83.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 23.57, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 24.07, "phase": "cpu20", "hottest": 83.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 24.57, "phase": "cpu20", "hottest": 84.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 25.07, "phase": "cpu20", "hottest": 84.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 25.57, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 26.07, "phase": "cpu20", "hottest": 85.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 26.57, "phase": "cpu20", "hottest": 85.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 27.07, "phase": "cpu20", "hottest": 85.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 27.58, "phase": "cpu20", "hottest": 84.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 28.08, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 28.58, "phase": "cpu20", "hottest": 82.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 29.08, "phase": "cpu20", "hottest": 81.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 29.58, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 30.08, "phase": "cpu20", "hottest": 84.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 30.58, "phase": "cpu20", "hottest": 85.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 31.08, "phase": "cpu20", "hottest": 86.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 31.58, "phase": "cpu20", "hottest": 86.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 32.08, "phase": "cpu20", "hottest": 87.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 32.58, "phase": "cpu20", "hottest": 86.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 33.09, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 33.59, "phase": "cpu20", "hottest": 84.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 34.09, "phase": "cpu20", "hottest": 83.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 34.59, "phase": "cpu20", "hottest": 83.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 35.09, "phase": "cpu20", "hottest": 83.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 35.59, "phase": "cpu20", "hottest": 83.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 36.09, "phase": "cpu20", "hottest": 83.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 36.59, "phase": "cpu20", "hottest": 83.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 37.09, "phase": "cpu20", "hottest": 83.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 37.59, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 38.09, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 38.6, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 39.1, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 39.6, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 40.1, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 40.6, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 41.1, "phase": "cpu20", "hottest": 83.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 41.6, "phase": "cpu20", "hottest": 84.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 42.1, "phase": "cpu20", "hottest": 84.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 42.6, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 43.1, "phase": "cpu20", "hottest": 84.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 43.6, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 44.1, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 44.6, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 45.1, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 45.61, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 46.11, "phase": "cpu20", "hottest": 85.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 46.61, "phase": "cpu20", "hottest": 85.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.05, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 47.11, "phase": "cpu20", "hottest": 85.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.05, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 47.61, "phase": "cpu20", "hottest": 84.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 48.11, "phase": "cpu20", "hottest": 83.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 48.61, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 49.11, "phase": "cpu20", "hottest": 82.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 49.61, "phase": "cpu20", "hottest": 82.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 50.11, "phase": "cpu20", "hottest": 82.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 50.61, "phase": "cpu20", "hottest": 83.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 51.11, "phase": "cpu20", "hottest": 84.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 51.61, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 52.12, "phase": "cpu20", "hottest": 85.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 52.62, "phase": "cpu20", "hottest": 85.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.05, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 53.12, "phase": "cpu20", "hottest": 85.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.05, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 53.62, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 54.12, "phase": "cpu20", "hottest": 83.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 54.62, "phase": "cpu20", "hottest": 83.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 55.12, "phase": "cpu20", "hottest": 83.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 55.62, "phase": "cpu20", "hottest": 83.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 56.12, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 56.62, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 57.12, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 57.62, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 58.12, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 58.62, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 59.12, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 59.63, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 60.13, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 60.63, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 61.13, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 61.63, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 62.13, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 62.63, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 63.13, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 63.63, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 64.13, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 64.63, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 65.13, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 65.63, "phase": "cpu20", "hottest": 83.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 66.14, "phase": "cpu20", "hottest": 83.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 66.64, "phase": "cpu20", "hottest": 83.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 67.14, "phase": "cpu20", "hottest": 83.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 67.64, "phase": "cpu20", "hottest": 83.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 68.14, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 68.64, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 69.14, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 69.64, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 70.14, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 70.64, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 71.14, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 71.64, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 72.14, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 72.65, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 73.15, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 73.65, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 74.15, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 74.65, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 75.15, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 75.65, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 76.15, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 76.65, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 77.15, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 77.65, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 78.15, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 78.65, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 79.16, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 79.66, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 80.16, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 80.66, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 81.16, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 81.66, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 82.16, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 82.66, "phase": "cpu20", "hottest": 83.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 83.16, "phase": "cpu20", "hottest": 84.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 83.66, "phase": "cpu20", "hottest": 84.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 84.16, "phase": "cpu20", "hottest": 84.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 84.66, "phase": "cpu20", "hottest": 84.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 85.16, "phase": "cpu20", "hottest": 84.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 85.66, "phase": "cpu20", "hottest": 84.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 86.17, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 86.67, "phase": "cpu20", "hottest": 84.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 87.17, "phase": "cpu20", "hottest": 84.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 87.67, "phase": "cpu20", "hottest": 84.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 88.17, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 88.67, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 89.17, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 89.67, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 90.17, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 90.67, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 91.17, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 91.67, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 92.17, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 92.67, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 93.18, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 93.68, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 94.18, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 94.68, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 95.18, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 95.68, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 96.18, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 96.68, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 97.18, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 97.68, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 98.18, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 98.68, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 99.18, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 99.69, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 100.19, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 100.69, "phase": "cpu20", "hottest": 84.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 101.19, "phase": "cpu20", "hottest": 85.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 101.69, "phase": "cpu20", "hottest": 84.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.07, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 102.19, "phase": "cpu20", "hottest": 84.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.07, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 102.69, "phase": "cpu20", "hottest": 84.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.07, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 103.19, "phase": "cpu20", "hottest": 84.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.07, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 103.69, "phase": "cpu20", "hottest": 85.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.07, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 104.19, "phase": "cpu20", "hottest": 85.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.07, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 104.69, "phase": "cpu20", "hottest": 85.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.08, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 105.19, "phase": "cpu20", "hottest": 85.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.08, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 105.69, "phase": "cpu20", "hottest": 85.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.09, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 106.2, "phase": "cpu20", "hottest": 85.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.09, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 106.7, "phase": "cpu20", "hottest": 84.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 107.2, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 107.7, "phase": "cpu20", "hottest": 83.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 108.2, "phase": "cpu20", "hottest": 83.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 108.7, "phase": "cpu20", "hottest": 83.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 109.2, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 109.7, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 110.2, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 110.7, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 111.2, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 111.7, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 112.2, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 112.71, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 113.21, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 113.71, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 114.21, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 114.71, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 115.21, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 115.71, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 116.21, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 116.71, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 117.21, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 117.71, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 118.21, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 118.72, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 119.22, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 119.72, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 120.22, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 120.72, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 121.22, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 121.72, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 122.22, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 122.72, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 123.22, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 123.72, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 124.22, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 124.72, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 125.23, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 125.73, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 126.23, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 126.73, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 127.23, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 127.74, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 128.24, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 128.74, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 129.24, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 129.74, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 130.25, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 130.75, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 131.25, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 131.75, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 132.25, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 132.75, "phase": "cpu20", "hottest": 82.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 133.25, "phase": "cpu20", "hottest": 81.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.08, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 133.75, "phase": "cpu20", "hottest": 83.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.08, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 134.25, "phase": "cpu20", "hottest": 84.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.08, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 134.75, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.08, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 135.26, "phase": "cpu20", "hottest": 85.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.09, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 135.76, "phase": "cpu20", "hottest": 85.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.09, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 136.26, "phase": "cpu20", "hottest": 85.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 136.76, "phase": "cpu20", "hottest": 84.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 137.26, "phase": "cpu20", "hottest": 83.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 137.76, "phase": "cpu20", "hottest": 83.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 138.26, "phase": "cpu20", "hottest": 83.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 138.77, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 139.27, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 139.77, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 140.27, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 140.77, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 141.27, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 141.77, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 142.27, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 142.77, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 143.28, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 143.78, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 144.28, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 144.78, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 145.28, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 145.78, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 146.28, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 146.79, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 147.29, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 147.79, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 148.29, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 148.79, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 149.29, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 149.79, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 150.29, "phase": "cpu20", "hottest": 83.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 150.8, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 151.3, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 151.8, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 152.3, "phase": "cpu20", "hottest": 82.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 152.8, "phase": "cpu20", "hottest": 83.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 153.31, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 153.81, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 154.31, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 154.81, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 155.31, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 155.81, "phase": "cpu20", "hottest": 83.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 156.32, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 156.83, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 157.33, "phase": "cpu20", "hottest": 83.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 157.83, "phase": "cpu20", "hottest": 82.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 158.33, "phase": "cpu20", "hottest": 82.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 158.84, "phase": "cpu20", "hottest": 81.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 159.34, "phase": "cpu20", "hottest": 81.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.08, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 159.84, "phase": "cpu20", "hottest": 83.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.08, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 160.34, "phase": "cpu20", "hottest": 84.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.08, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 160.84, "phase": "cpu20", "hottest": 84.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.08, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 161.34, "phase": "cpu20", "hottest": 85.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.09, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 161.85, "phase": "cpu20", "hottest": 85.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.09, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 162.35, "phase": "cpu20", "hottest": 85.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 162.85, "phase": "cpu20", "hottest": 82.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 163.35, "phase": "cpu20", "hottest": 82.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 163.85, "phase": "cpu20", "hottest": 83.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 164.35, "phase": "cpu20", "hottest": 83.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 164.86, "phase": "cpu20", "hottest": 83.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 165.36, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 165.86, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 166.36, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 166.86, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 167.37, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 167.87, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 168.37, "phase": "cpu20", "hottest": 83.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 168.87, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 169.37, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 169.87, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 170.38, "phase": "cpu20", "hottest": 81.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.08, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 170.88, "phase": "cpu20", "hottest": 83.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.08, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 171.38, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.08, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 171.88, "phase": "cpu20", "hottest": 85.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.08, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 172.38, "phase": "cpu20", "hottest": 85.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.09, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 172.88, "phase": "cpu20", "hottest": 86.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.09, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 173.39, "phase": "cpu20", "hottest": 86.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 173.89, "phase": "cpu20", "hottest": 85.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 174.39, "phase": "cpu20", "hottest": 84.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 174.89, "phase": "cpu20", "hottest": 84.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 175.39, "phase": "cpu20", "hottest": 83.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 175.9, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 176.4, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 176.9, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 177.4, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 177.9, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 178.41, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 178.91, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 179.41, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 179.91, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 180.42, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 180.92, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 181.42, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 181.92, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 182.42, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 182.92, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 183.43, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 183.93, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 184.43, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 184.93, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 185.44, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 185.94, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 186.44, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 186.94, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 187.44, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 187.95, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 188.45, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 188.95, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 189.45, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 189.95, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 190.45, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 190.96, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 191.46, "phase": "cpu20", "hottest": 82.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 191.96, "phase": "cpu20", "hottest": 83.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 192.46, "phase": "cpu20", "hottest": 83.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 192.97, "phase": "cpu20", "hottest": 83.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 193.47, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 193.97, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 194.47, "phase": "cpu20", "hottest": 83.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 194.97, "phase": "cpu20", "hottest": 83.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 195.48, "phase": "cpu20", "hottest": 83.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 195.98, "phase": "cpu20", "hottest": 83.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 196.48, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 196.98, "phase": "cpu20", "hottest": 84.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 197.48, "phase": "cpu20", "hottest": 84.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 197.99, "phase": "cpu20", "hottest": 84.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 198.49, "phase": "cpu20", "hottest": 84.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 198.99, "phase": "cpu20", "hottest": 84.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 199.49, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 199.99, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 200.5, "phase": "cpu20", "hottest": 83.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 201.0, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 201.5, "phase": "cpu20", "hottest": 83.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 202.0, "phase": "cpu20", "hottest": 83.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 202.5, "phase": "cpu20", "hottest": 83.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 203.01, "phase": "cpu20", "hottest": 83.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 203.51, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 204.01, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 204.51, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 205.02, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 205.52, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 206.02, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 206.52, "phase": "cpu20", "hottest": 83.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 207.02, "phase": "cpu20", "hottest": 83.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 207.53, "phase": "cpu20", "hottest": 83.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 208.03, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 208.53, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 209.03, "phase": "cpu20", "hottest": 83.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 209.54, "phase": "cpu20", "hottest": 83.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 210.04, "phase": "cpu20", "hottest": 84.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 210.54, "phase": "cpu20", "hottest": 84.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 211.04, "phase": "cpu20", "hottest": 83.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 211.54, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 212.05, "phase": "cpu20", "hottest": 84.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 212.55, "phase": "cpu20", "hottest": 84.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 213.05, "phase": "cpu20", "hottest": 84.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 213.55, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 214.05, "phase": "cpu20", "hottest": 84.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 214.55, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 215.05, "phase": "cpu20", "hottest": 84.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 215.55, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 216.06, "phase": "cpu20", "hottest": 84.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 216.56, "phase": "cpu20", "hottest": 84.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 217.06, "phase": "cpu20", "hottest": 84.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 217.56, "phase": "cpu20", "hottest": 84.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 218.06, "phase": "cpu20", "hottest": 84.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 218.56, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 219.06, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 219.56, "phase": "cpu20", "hottest": 84.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 220.07, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 220.57, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 221.07, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 221.57, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 222.07, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 222.57, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 223.07, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 223.58, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 224.08, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 224.58, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 225.08, "phase": "cpu20", "hottest": 84.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 225.58, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 226.08, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 226.58, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 227.08, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 227.59, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 228.09, "phase": "cpu20", "hottest": 84.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 228.59, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 229.09, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 229.59, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 230.09, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 230.59, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 231.1, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 231.6, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 232.1, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 232.6, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 233.1, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 233.6, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 234.1, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 234.6, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 235.1, "phase": "cpu20", "hottest": 83.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 235.61, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 236.11, "phase": "cpu20", "hottest": 84.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 236.61, "phase": "cpu20", "hottest": 84.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 237.11, "phase": "cpu20", "hottest": 84.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 237.62, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 238.12, "phase": "cpu20", "hottest": 84.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 238.62, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 239.12, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 239.62, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 240.13, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 240.63, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 241.13, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 241.63, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 242.13, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 242.63, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 243.14, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 243.64, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 244.14, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 244.64, "phase": "cpu20", "hottest": 84.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 245.15, "phase": "cpu20", "hottest": 83.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 245.65, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 246.15, "phase": "cpu20", "hottest": 84.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 246.65, "phase": "cpu20", "hottest": 84.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 247.15, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 247.65, "phase": "cpu20", "hottest": 84.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 248.16, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 248.66, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 249.16, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 249.66, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 250.16, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 250.67, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 251.17, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 251.67, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 252.17, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 252.68, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 253.18, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 253.68, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 254.18, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 254.68, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 255.19, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 255.69, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 256.19, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 256.69, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 257.19, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 257.69, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 258.19, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 258.69, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 259.2, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 259.7, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 260.2, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 260.7, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 261.2, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 261.7, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 262.2, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 262.7, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 263.2, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 263.71, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 264.21, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 264.71, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 265.21, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 265.73, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 266.23, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 266.73, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 267.25, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 267.75, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 268.25, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 268.75, "phase": "cpu20", "hottest": 83.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 269.25, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 269.76, "phase": "cpu20", "hottest": 83.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 270.26, "phase": "cpu20", "hottest": 83.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 270.76, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 271.26, "phase": "cpu20", "hottest": 84.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 271.76, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 272.26, "phase": "cpu20", "hottest": 84.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 272.76, "phase": "cpu20", "hottest": 84.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 273.26, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 273.77, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 274.27, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 274.77, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 275.27, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 275.77, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 276.28, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 276.78, "phase": "cpu20", "hottest": 84.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 277.28, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 277.78, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 278.28, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 278.79, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 279.29, "phase": "cpu20", "hottest": 84.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 279.79, "phase": "cpu20", "hottest": 85.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 280.29, "phase": "cpu20", "hottest": 85.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.11, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 280.79, "phase": "cpu20", "hottest": 85.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.11, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 281.3, "phase": "cpu20", "hottest": 85.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.11, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 281.8, "phase": "cpu20", "hottest": 85.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.11, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 282.3, "phase": "cpu20", "hottest": 85.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.12, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 282.8, "phase": "cpu20", "hottest": 85.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.12, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 283.3, "phase": "cpu20", "hottest": 85.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.13, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 283.81, "phase": "cpu20", "hottest": 85.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.13, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 284.31, "phase": "cpu20", "hottest": 85.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 284.81, "phase": "cpu20", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 285.31, "phase": "cpu20", "hottest": 84.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 285.82, "phase": "cpu20", "hottest": 84.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 286.32, "phase": "cpu20", "hottest": 83.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 286.82, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 287.32, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 287.82, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 288.33, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 288.83, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 289.33, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 289.83, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 290.33, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 290.83, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 291.34, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 291.84, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 292.34, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 292.84, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 293.35, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 293.85, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 294.35, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 294.85, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 295.35, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 295.86, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 296.36, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 296.86, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 297.36, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 297.86, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 298.37, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 298.87, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 299.37, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 299.87, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 300.37, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 300.87, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 301.37, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 301.87, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 302.37, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 302.87, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 303.38, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 303.88, "phase": "cpu20", "hottest": 83.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 304.38, "phase": "cpu20", "hottest": 83.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 304.88, "phase": "cpu20", "hottest": 82.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 305.38, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 305.88, "phase": "cpu20", "hottest": 82.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.14, "caps": {"pcore_mhz": 3500, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 306.38, "phase": "cpu20", "hottest": 81.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.12, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 306.88, "phase": "cpu20", "hottest": 82.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.12, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 307.39, "phase": "cpu20", "hottest": 82.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.12, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 307.89, "phase": "cpu20", "hottest": 81.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.12, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 308.39, "phase": "cpu20", "hottest": 82.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.12, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 308.89, "phase": "cpu20", "hottest": 83.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.12, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 309.39, "phase": "cpu20", "hottest": 84.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.12, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 309.89, "phase": "cpu20", "hottest": 84.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.12, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 310.39, "phase": "cool", "hottest": 84.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.12, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 310.89, "phase": "cool", "hottest": 75.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.12, "caps": {"pcore_mhz": 3600, "ecore_mhz": 2600, "gpu_mhz": 2700}}
+{"s": 311.39, "phase": "cool", "hottest": 69.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 311.89, "phase": "cool", "hottest": 65.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.1, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2600, "gpu_mhz": 2800}}
+{"s": 312.4, "phase": "cool", "hottest": 63.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.08, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 312.9, "phase": "cool", "hottest": 62.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.08, "caps": {"pcore_mhz": 3700, "ecore_mhz": 2700, "gpu_mhz": 2800}}
+{"s": 313.4, "phase": "cool", "hottest": 62.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 313.9, "phase": "cool", "hottest": 62.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.06, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 314.4, "phase": "cool", "hottest": 61.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 314.9, "phase": "cool", "hottest": 61.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.04, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2700, "gpu_mhz": 2900}}
+{"s": 315.4, "phase": "cool", "hottest": 61.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.02, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 315.9, "phase": "cool", "hottest": 61.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.02, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 316.41, "phase": "cool", "hottest": 60.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 316.91, "phase": "cool", "hottest": 60.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 317.41, "phase": "cool", "hottest": 60.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 317.91, "phase": "cool", "hottest": 60.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 318.41, "phase": "cool", "hottest": 60.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 318.91, "phase": "cool", "hottest": 59.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 319.41, "phase": "cool", "hottest": 59.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 319.91, "phase": "cool", "hottest": 59.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 320.42, "phase": "cool", "hottest": 59.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 320.92, "phase": "cool", "hottest": 59.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 321.42, "phase": "cool", "hottest": 58.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 321.92, "phase": "cool", "hottest": 58.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 322.42, "phase": "cool", "hottest": 58.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 322.92, "phase": "cool", "hottest": 58.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 323.42, "phase": "cool", "hottest": 58.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 323.93, "phase": "cool", "hottest": 58.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 324.43, "phase": "cool", "hottest": 58.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 324.93, "phase": "cool", "hottest": 57.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 325.43, "phase": "cool", "hottest": 57.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 325.93, "phase": "cool", "hottest": 57.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 326.43, "phase": "cool", "hottest": 57.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 326.93, "phase": "cool", "hottest": 57.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 327.44, "phase": "cool", "hottest": 57.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 327.94, "phase": "cool", "hottest": 57.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 328.44, "phase": "cool", "hottest": 57.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 328.94, "phase": "cool", "hottest": 56.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 329.44, "phase": "cool", "hottest": 56.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 329.94, "phase": "cool", "hottest": 56.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 330.44, "phase": "cool", "hottest": 56.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 330.95, "phase": "cool", "hottest": 56.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 331.45, "phase": "cool", "hottest": 56.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 331.95, "phase": "cool", "hottest": 56.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 332.45, "phase": "cool", "hottest": 56.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 332.95, "phase": "cool", "hottest": 56.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 333.45, "phase": "cool", "hottest": 55.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 333.95, "phase": "cool", "hottest": 55.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 334.45, "phase": "cool", "hottest": 55.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 334.96, "phase": "cool", "hottest": 55.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 335.46, "phase": "cool", "hottest": 55.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 335.96, "phase": "cool", "hottest": 55.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 336.46, "phase": "cool", "hottest": 55.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 336.96, "phase": "cool", "hottest": 55.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 337.46, "phase": "cool", "hottest": 55.3, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 337.96, "phase": "cool", "hottest": 55.1, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 338.47, "phase": "cool", "hottest": 54.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 338.97, "phase": "cool", "hottest": 54.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 339.47, "phase": "cool", "hottest": 54.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 339.97, "phase": "cool", "hottest": 54.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 340.47, "phase": "cool", "hottest": 54.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 340.97, "phase": "cool", "hottest": 54.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 341.47, "phase": "cool", "hottest": 54.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 341.98, "phase": "cool", "hottest": 54.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 342.48, "phase": "cool", "hottest": 54.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 342.98, "phase": "cool", "hottest": 54.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 343.48, "phase": "cool", "hottest": 54.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 343.98, "phase": "cool", "hottest": 54.5, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 344.48, "phase": "cool", "hottest": 54.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 344.98, "phase": "cool", "hottest": 54.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 345.49, "phase": "cool", "hottest": 53.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 345.99, "phase": "cool", "hottest": 53.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 346.49, "phase": "cool", "hottest": 53.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 346.99, "phase": "cool", "hottest": 53.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 347.49, "phase": "cool", "hottest": 53.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 347.99, "phase": "cool", "hottest": 53.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 348.49, "phase": "cool", "hottest": 53.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 349.0, "phase": "cool", "hottest": 53.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 349.5, "phase": "cool", "hottest": 53.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 350.0, "phase": "cool", "hottest": 53.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 350.5, "phase": "cool", "hottest": 53.7, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 351.0, "phase": "cool", "hottest": 53.4, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 351.5, "phase": "cool", "hottest": 53.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 352.0, "phase": "cool", "hottest": 53.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 352.5, "phase": "cool", "hottest": 52.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 353.01, "phase": "cool", "hottest": 52.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 353.51, "phase": "cool", "hottest": 52.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 354.01, "phase": "cool", "hottest": 52.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 354.51, "phase": "cool", "hottest": 52.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 355.01, "phase": "cool", "hottest": 52.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 355.51, "phase": "cool", "hottest": 52.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 356.02, "phase": "cool", "hottest": 52.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 356.52, "phase": "cool", "hottest": 52.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 357.02, "phase": "cool", "hottest": 52.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 357.52, "phase": "cool", "hottest": 52.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 358.02, "phase": "cool", "hottest": 52.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 358.52, "phase": "cool", "hottest": 52.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 359.02, "phase": "cool", "hottest": 52.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 359.52, "phase": "cool", "hottest": 52.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 360.03, "phase": "cool", "hottest": 52.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 360.53, "phase": "cool", "hottest": 52.2, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 361.03, "phase": "cool", "hottest": 52.0, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 361.53, "phase": "cool", "hottest": 51.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 362.03, "phase": "cool", "hottest": 51.9, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 362.53, "phase": "cool", "hottest": 51.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 363.03, "phase": "cool", "hottest": 51.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 363.54, "phase": "cool", "hottest": 51.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 364.04, "phase": "cool", "hottest": 51.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 364.54, "phase": "cool", "hottest": 51.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 365.04, "phase": "cool", "hottest": 51.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 365.54, "phase": "cool", "hottest": 51.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 366.04, "phase": "cool", "hottest": 51.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 366.54, "phase": "cool", "hottest": 51.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 367.05, "phase": "cool", "hottest": 51.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 367.55, "phase": "cool", "hottest": 51.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 368.05, "phase": "cool", "hottest": 51.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 368.55, "phase": "cool", "hottest": 51.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 369.05, "phase": "cool", "hottest": 51.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 369.55, "phase": "cool", "hottest": 51.8, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}
+{"s": 370.05, "phase": "cool", "hottest": 51.6, "rpm": [4320, 4320], "state": [100, 100], "throttle": 0.0, "caps": null}

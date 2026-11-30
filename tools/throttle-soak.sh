@@ -41,10 +41,10 @@ docker run -d --name $NAME --gpus all --shm-size 16g --memory 110g --memory-swap
 for i in $(seq 1 300); do curl -sf $URL/health >/dev/null && break
   docker ps --format '{{.Names}}' | grep -qx $NAME || { log "server exited"; exit 1; }; sleep 4; done
 curl -sf $URL/health >/dev/null || { log "server not healthy after 20 min"; exit 1; }
-log "phase 1: inference + all-core CPU load for ${P1}s"
 echo 1 > phase; START=$(date +%s)
 python3 $HERE/tools/inkling_client.py $URL inkling2-mini "$PROMPTS" requests.jsonl $((P1+P2)) stop.flag > client.log 2>&1 & CLIENT=$!
 if [ "$P1" -gt 0 ]; then
+  log "phase 1: inference + all-core CPU load for ${P1}s"
   for i in $(seq 1 "$(nproc)"); do timeout $P1 nice -n 5 sha256sum /dev/zero & CPUP+=($!); done
 else echo 2 > phase; log "PHASE1_S=0: inference only for ${P2}s"; fi
 while :; do sleep 2; EL=$(( $(date +%s) - START ))

@@ -25,7 +25,7 @@ that speed. The firmware just never asks for it.
 
 | Approach | Result on EC 3.13.7 |
 |---|---|
-| Standard Linux/ACPI fan control (`/sys/class/thermal/cooling_device*/cur_state`) | **Ignored.** The value is accepted but the fans never change. It does work on the older EC 3.5.8. |
+| Standard Linux/ACPI fan control (`/sys/class/thermal/cooling_device*/cur_state`) | **Ignored.** The value is accepted but the fans never change. (On the older EC 3.5.8 it works but can't go much faster than stock; see [EC 3.5.8](ec-3.5.8.md).) |
 | Minimum-RPM "floors" through the firmware's fan service ([christopherowen/dgx-spark-fan-control](https://github.com/christopherowen/dgx-spark-fan-control) PR #5) | **Rejected.** The EC answers every floor request with an error. Details in [findings/](../findings/README.md). |
 | Feeding the EC's fan policy a temperature (the [`kernel/`](../kernel/README.md) driver) | **Works.** This is what spark_chill uses. |
 
@@ -109,8 +109,9 @@ Settings are in `/etc/spark-chill/throttle.toml` ([defaults](../throttle/throttl
 
 The driver also has a safety check: it refuses to load unless the standard ACPI fan
 setting is at its lowest value (state 0). The `spark-chill-module` service sets that
-first. That setting has no effect on the fans on EC 3.13.7. Don't run other tools that
-write it while spark_chill is running.
+first. That setting has no effect on the fans on EC 3.13.7. On EC 3.5.8 it would stop the
+fans, which is one reason the driver is never installed or loaded there. Don't run other
+tools that write it while spark_chill is running.
 
 ## Repository layout
 

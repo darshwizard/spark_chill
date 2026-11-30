@@ -17,7 +17,13 @@ import time
 
 EC = "3d13c989-e6a8-4ead-95ee-921f09868f65"
 SOC = "b488217b-3895-4fc0-b1bf-ab7005a2d45a"
-EXPECTED = {EC: 0x03000D07, SOC: 0x02009E0F}
+SOC_VERSION = 0x02009E0F
+# What spark_chill does depends on the EC firmware (both need SoC 2.158.15):
+#   EC 3.13.7 "policy": feed the EC's fan policy a temperature through the GPL driver.
+#   EC 3.5.8 "throttle-only": keep NVIDIA's fan curve and run only the CPU/GPU throttle.
+#     Its ACPI fan control tops out near the stock curve's own load speed (measured
+#     2026-11-30, see docs/ec-3.5.8.md), so taking over the fans gains nothing.
+METHODS = {0x03000D07: 'policy', 0x03000508: 'throttle-only'}
 OEM = "884a63a0-3285-4120-83aa-eec008a0a546"
 MODULE = "dgx_spark_fan"
 # Measured on a DGX Spark with EC 3.13.7, 2026-11-29: the EC fan policy is a step table
@@ -45,16 +51,36 @@ def firmware():
     return found
 
 
-def check_platform():
+def control_method():
+    """'policy' (EC 3.13.7) or 'throttle-only' (EC 3.5.8). Anything else raises."""
     dmi = Path('/sys/class/dmi/id')
     for name, expected in [('sys_vendor', 'NVIDIA'),
                            ('product_name', 'NVIDIA_DGX_Spark'),
                            ('board_name', 'P4242')]:
         if (dmi / name).read_text().strip() != expected:
             raise RuntimeError('Unsupported hardware: ' + name)
-    actual = firmware()
-    if any(actual.get(k) != v for k, v in EXPECTED.items()):
-        raise RuntimeError('Requires EC 3.13.7 and SoC 2.158.15')
+    return method_for(firmware())
+
+
+def method_for(found):
+    if found.get(SOC) != SOC_VERSION:
+        raise RuntimeError('Requires SoC firmware 2.158.15')
+    ec = found.get(EC)
+    if ec not in METHODS:
+        raise RuntimeError('Unsupported EC firmware ' + (f'0x{ec:08x}' if ec else '(not found)')
+                           + '; tested: EC 3.13.7 (0x03000d07) and EC 3.5.8 (0x03000508)')
+    return METHODS[ec]
+
+
+def check_platform():
+    """Fan control (and loading the driver) needs EC 3.13.7.
+
+    On EC 3.5.8 this must refuse: load_driver.py writes ACPI fan level 0 for the
+    driver's guard, which has no effect on 3.13.7 but STOPS the fans on 3.5.8.
+    """
+    method = control_method()
+    if method != 'policy':
+        raise RuntimeError(f'Fan control requires EC 3.13.7; this machine is {method}')
 
 
 def thermal_paths():
@@ -474,6 +500,7 @@ def main():
     sub = parser.add_subparsers(dest='action', required=True)
     sub.add_parser('doctor')
     sub.add_parser('service', help='unattended curve control for systemd')
+    sub.add_parser('method', help='print what spark_chill does on this firmware: policy or throttle-only')
     r = sub.add_parser('run')
     r.add_argument('--mode', choices=('observe', 'full', 'curve'), default='observe')
     r.add_argument('--duration', type=float, default=1200)
@@ -485,6 +512,13 @@ def main():
     try:
         if args.action == 'service':
             return service()
+        if args.action == 'method':
+            try:
+                print(control_method())
+                return 0
+            except RuntimeError as error:
+                print(error, file=sys.stderr)
+                return EXIT_UNSUPPORTED
         if args.action == 'doctor':
             print(json.dumps(doctor(), indent=2))
             return 0
