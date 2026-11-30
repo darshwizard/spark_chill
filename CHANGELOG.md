@@ -11,6 +11,18 @@ All notable changes to spark_chill. Each release is grouped as:
 
 Format based on [Keep a Changelog](https://keepachangelog.com/). Dates are UTC.
 
+## [Unreleased]
+
+### Added
+- The fan controller also takes the NVMe drive and the ConnectX-7 network card into
+  account (EC 3.13.7). Each has its own thresholds for the four fan steps (NVMe from
+  60 °C, network card from 70 °C), and whichever part needs the most airflow sets the step.
+  `status.json` now has `nvme_c`, `nic_c` and `demand_c`.
+- The throttle reports the drive and network card temperatures in `throttle.json` and
+  logs a warning at 80 °C (drive) or 95 °C (network card), on both firmware versions. They
+  don't trigger the throttle, because lower clocks do little for them. New settings:
+  `warn_nvme_c`, `warn_nic_c`.
+
 ## [0.4.0] - 2026-11-30
 
 ### Added

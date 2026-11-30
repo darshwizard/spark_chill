@@ -31,6 +31,12 @@ MODULE = "dgx_spark_fan"
 # 90-93C 54% (~3080), 96-99C 75% (~3730), 101C 100% (~4390). Requested inputs sit
 # one notch inside each step for margin.
 POLICY = ((50, 83), (60, 91), (68, 97), (75, 101))
+# The NVMe drive and the ConnectX-7 network card also need airflow but aren't in the ACPI
+# zones. Their temperature is translated onto the same scale, so each POLICY step starts at:
+#   NVMe (warns at 82.85 C, critical 84.85 C):  60 / 65 / 70 / 75 C
+#   ConnectX-7 (critical 105 C):                70 / 80 / 87 / 95 C
+# The highest of the SoC, NVMe and NIC demands picks the step.
+COMPONENTS = {'nvme': (60, 65, 70, 75), 'mlx5': (70, 80, 87, 95)}
 # Other fan-control services that would fight over the same EC input.
 CONFLICTS = (
     "dgx-spark-fan-full", "dgx-spark-fan-api", "dgx-spark-fan-web",
@@ -99,6 +105,58 @@ def read_zones(paths):
             raise RuntimeError('Invalid thermal reading: ' + str(path))
         zones[path.parent.name] = value
     return zones
+
+
+def component_paths(root=Path('/sys/class/hwmon')):
+    """{'nvme': [temp1_input, ...], 'mlx5': [...]} for the sensors present at startup."""
+    found = {name: [] for name in COMPONENTS}
+    for hwmon in sorted(root.glob('hwmon*')):
+        try:
+            name = (hwmon / 'name').read_text().strip()
+        except OSError:
+            continue
+        if name in found and (hwmon / 'temp1_input').exists():
+            found[name].append(hwmon / 'temp1_input')
+    return found
+
+
+def read_components(paths):
+    """Hottest reading per component in C, or None. These are extra inputs, so an
+    unreadable one is skipped; the ACPI zones still have to be complete."""
+    result = {}
+    for name, files in paths.items():
+        values = []
+        for path in files:
+            try:
+                value = int(path.read_text().strip()) / 1000
+            except (OSError, ValueError):
+                continue
+            if math.isfinite(value) and -10 <= value <= 130:
+                values.append(value)
+        result[name] = max(values) if values else None
+    return result
+
+
+def equivalent_temp(name, value):
+    """Map a component temperature onto the SoC scale used by POLICY (piecewise linear,
+    slope 1 outside the table)."""
+    points = list(zip(COMPONENTS[name], (threshold for threshold, _ in POLICY)))
+    if value <= points[0][0]:
+        return value - points[0][0] + points[0][1]
+    for (x0, y0), (x1, y1) in zip(points, points[1:]):
+        if value <= x1:
+            return y0 + (value - x0) * (y1 - y0) / (x1 - x0)
+    return value - points[-1][0] + points[-1][1]
+
+
+def demand_temp(sample):
+    """Temperature that picks the fan step: the hottest SoC/GPU zone, or a component's
+    equivalent if that is higher."""
+    demand = sample['hottest_c']
+    for name, value in sample.get('components_c', {}).items():
+        if value is not None:
+            demand = max(demand, equivalent_temp(name, value))
+    return demand
 
 
 class GpuTelemetryError(RuntimeError):
@@ -400,7 +458,7 @@ def sample_tolerating_gpu(paths, gpu_failures):
 
 def service_target(curve, driver_status, sample, now):
     """One service decision: curve target, forced to maximum on bad fan feedback."""
-    target = curve.target(sample['hottest_c'], now)
+    target = curve.target(demand_temp(sample), now)
     if driver_status.get('tach_error'):
         target = max(1010, target, math.ceil(sample['hottest_c'] * 10))
     return target
@@ -432,6 +490,7 @@ def service(interval=2.0):
     if driver is None:
         raise RuntimeError('GPL fan driver not bound (is spark-chill-module.service running?)')
     paths = thermal_paths()
+    extra = component_paths()
     stopped = False
 
     def stop(signum, frame):
@@ -444,12 +503,14 @@ def service(interval=2.0):
     last = None
     gpu_failures = 0
     STATUS_PATH.parent.mkdir(parents=True, exist_ok=True)
-    print(f'spark-chill fan control started; policy {POLICY}', flush=True)
+    print(f'spark-chill fan control started; policy {POLICY}; extra sensors '
+          f"nvme={len(extra['nvme'])} nic={len(extra['mlx5'])}", flush=True)
     sd_notify('READY=1')
     try:
         while not stopped:
             tick = time.monotonic()
             sample, gpu_failures = sample_tolerating_gpu(paths, gpu_failures)
+            sample['components_c'] = read_components(extra)
             before = driver.status()
             if before['last_error'] or before['restore_error']:
                 raise RuntimeError(f"driver error last={before['last_error']} restore={before['restore_error']}")
@@ -459,12 +520,17 @@ def service(interval=2.0):
             if status['policy_deci_c'] != target:
                 raise RuntimeError('policy acknowledgement mismatch')
             if target != last:
-                print(f"hottest={sample['hottest_c']:.1f}C policy={target / 10:.1f}C "
+                comp = sample['components_c']
+                print(f"hottest={sample['hottest_c']:.1f}C nvme={comp['nvme']} nic={comp['mlx5']} "
+                      f"demand={demand_temp(sample):.1f}C policy={target / 10:.1f}C "
                       f"duty={status.get('duty_percent')} rpm={status.get('rpm')}", flush=True)
                 last = target
             tmp = STATUS_PATH.with_suffix('.tmp')
             tmp.write_text(json.dumps({'epoch': time.time(), 'hottest_c': sample['hottest_c'],
-                                       'gpu_c': sample['gpu_c'], 'policy_deci_c': target,
+                                       'gpu_c': sample['gpu_c'],
+                                       'nvme_c': sample['components_c']['nvme'],
+                                       'nic_c': sample['components_c']['mlx5'],
+                                       'demand_c': round(demand_temp(sample), 1), 'policy_deci_c': target,
                                        'duty_percent': status.get('duty_percent'), 'rpm': status.get('rpm')}))
             tmp.replace(STATUS_PATH)
             sd_notify('WATCHDOG=1')

@@ -69,6 +69,18 @@ Rules:
 
 - **Never cooler than reality.** The value fed to the EC is never below the real hottest
   temperature.
+- **The drive and network card count too.** The NVMe drive and the ConnectX-7 network
+  card aren't in the ACPI zones, so they're read separately. Each has its own thresholds
+  for the same four steps, and whichever of the SoC, drive and network card asks for the
+  most airflow wins:
+
+  | Step (fans) | 40% | 54% | 75% | 100% |
+  |---|---|---|---|---|
+  | NVMe drive (warns at 82.85 °C) | 60 °C | 65 °C | 70 °C | 75 °C |
+  | ConnectX-7 (critical at 105 °C) | 70 °C | 80 °C | 87 °C | 95 °C |
+
+  They rarely matter: a full-speed disk read for 2.5 minutes took the drive to only 51 °C at
+  30% fans. An unreadable drive or network card sensor is skipped, not treated as a fault.
 - **Fast up, slow down.** It steps up immediately. It steps down only after the
   temperature has dropped 3 °C and stayed there for 60 seconds, so the fans don't cycle.
 - **Fails safe.** If anything looks wrong (a sensor missing, a driver error, a fan reading
@@ -96,6 +108,10 @@ the second layer:
   faster the hotter it gets: emergency at 95 °C, full throttle at 98 °C.
 - Below **82 °C** it lifts the limits again.
 - It never touches the fans, and it restores full clocks when it stops.
+- It reports the NVMe drive and network card temperatures in `throttle.json` and logs a
+  warning when the drive reaches 80 °C or the network card 95 °C. They don't trigger the
+  throttle, because lower CPU/GPU clocks do little for either. Airflow does, which is why
+  the fan controller takes them into account.
 
 Settings are in `/etc/spark-chill/throttle.toml` ([defaults](../throttle/throttle.toml)).
 

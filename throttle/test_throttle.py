@@ -63,3 +63,27 @@ class ConfigTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class ComponentTests(unittest.TestCase):
+    def test_reads_nvme_and_nic_from_hwmon(self):
+        with tempfile.TemporaryDirectory() as root:
+            for name, (hw, milli) in {'nvme': ('hwmon3', 41850), 'mlx5': ('hwmon4', 49000),
+                                      'acpi_fan': ('hwmon0', None)}.items():
+                Path(root, hw).mkdir()
+                Path(root, hw, 'name').write_text(name + '\n')
+                if milli is not None:
+                    Path(root, hw, 'temp1_input').write_text(f'{milli}\n')
+            Path(root, 'hwmon5').mkdir()
+            Path(root, 'hwmon5', 'name').write_text('mlx5\n')
+            Path(root, 'hwmon5', 'temp1_input').write_text('57000\n')
+            self.assertEqual(t.Components(root).read(), {'nvme': 41.85, 'nic': 57.0})
+
+    def test_missing_components_read_as_none(self):
+        with tempfile.TemporaryDirectory() as root:
+            self.assertEqual(t.Components(root).read(), {'nvme': None, 'nic': None})
+
+    def test_warning_thresholds(self):
+        self.assertEqual(t.hot_components({'nvme': 79.9, 'nic': 94.9}, CFG), [])
+        self.assertEqual(t.hot_components({'nvme': 80.0, 'nic': None}, CFG), ['nvme'])
+        self.assertEqual(t.hot_components({'nvme': 85, 'nic': 96}, CFG), ['nic', 'nvme'])

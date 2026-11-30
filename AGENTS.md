@@ -95,8 +95,8 @@ If it fails, read the error and see [docs/troubleshooting.md](docs/troubleshooti
 
 ```sh
 systemctl is-active spark-chill-module spark-chill-fan spark-chill-throttle
-cat /run/spark-chill/status.json      # hottest_c, policy_deci_c (0 = stock), duty_percent, rpm
-cat /run/spark-chill/throttle.json    # throttle 0.0 = clocks untouched
+cat /run/spark-chill/status.json      # hottest_c, nvme_c, nic_c, demand_c, policy_deci_c (0 = stock), duty_percent, rpm
+cat /run/spark-chill/throttle.json    # throttle 0.0 = clocks untouched; nvme_c, nic_c, hot (warnings)
 journalctl -u spark-chill-fan -n 20
 ```
 

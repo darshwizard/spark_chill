@@ -7,6 +7,11 @@ ceilings (cpufreq scaling_max_freq) and the GPU clock range (NVML locked clocks)
 them again once the temperature falls below release_c (82 C). Below engage_c it does nothing.
 It never touches the fans. Clocks are restored on exit and on start-up.
 
+It also reports the NVMe drive and ConnectX-7 temperatures and logs a warning when one
+reaches warn_nvme_c / warn_nic_c. They don't trigger the throttle: lowering CPU/GPU clocks
+does little for a drive or network card. Airflow does, and on EC 3.13.7 the fan controller
+feeds them into the fan curve.
+
 GPL-2.0-only. Config: TOML at $SPARK_CHILL_THROTTLE_CONFIG (default
 /etc/spark-chill/throttle.toml), [throttle] table; unset keys use DEFAULTS.
 """
@@ -42,6 +47,8 @@ DEFAULTS = {
         "gpu_min_mhz": 600,
         "gpu_lock_floor_mhz": 300, # lower bound of the GPU lock range (lets it idle)
         "quantum_mhz": 100,
+        "warn_nvme_c": 80.0,       # drive's own warning is 82.85, critical 84.85
+        "warn_nic_c": 95.0,        # ConnectX-7 critical is 105
     },
 }
 
@@ -130,6 +137,41 @@ class Zones:
         return max(vals) if len(vals) == len(self.paths) else None
 
 
+class Components:
+    """NVMe and ConnectX-7 temperatures (hwmon), for reporting and warnings only."""
+    NAMES = {"nvme": "nvme", "mlx5": "nic"}
+
+    def __init__(self, root="/sys/class/hwmon"):
+        self.paths = {key: [] for key in self.NAMES.values()}
+        for h in sorted(os.listdir(root)) if os.path.isdir(root) else []:
+            try:
+                name = rd(f"{root}/{h}/name")
+            except OSError:
+                continue
+            if name in self.NAMES and os.path.exists(f"{root}/{h}/temp1_input"):
+                self.paths[self.NAMES[name]].append(f"{root}/{h}/temp1_input")
+
+    def read(self):
+        result = {}
+        for key, paths in self.paths.items():
+            vals = []
+            for p in paths:
+                try:
+                    v = int(rd(p)) / 1000.0
+                    if -20 < v < 150:
+                        vals.append(v)
+                except (OSError, ValueError):
+                    pass
+            result[key] = max(vals) if vals else None
+        return result
+
+
+def hot_components(temps, t):
+    """Names of components at or above their warning temperature."""
+    limits = {"nvme": t["warn_nvme_c"], "nic": t["warn_nic_c"]}
+    return sorted(k for k, v in temps.items() if v is not None and v >= limits[k])
+
+
 class Gpu:
     def __init__(self):
         self.lib = None
@@ -198,12 +240,15 @@ class Throttle:
     def __init__(self, cfg):
         self.cfg = cfg
         self.zones, self.cpu, self.gpu = Zones(), Cpu(), Gpu()
+        self.components = Components()
+        self.warned = []
         self.level = 0.0
         self.running = True
         self.cpu.restore()   # clear caps a previous instance may have left (e.g. after SIGKILL)
         self.gpu.reset()
         log(f"spark_chill throttle: zones={len(self.zones.paths)} cpu_policies={len(self.cpu.pol)} "
-            f"gpu_max={self.gpu.max_mhz}MHz engage={cfg['throttle']['engage_c']}C release={cfg['throttle']['release_c']}C")
+            f"gpu_max={self.gpu.max_mhz}MHz nvme={len(self.components.paths['nvme'])} "
+            f"nic={len(self.components.paths['nic'])} engage={cfg['throttle']['engage_c']}C release={cfg['throttle']['release_c']}C")
 
     def apply(self):
         t = self.cfg["throttle"]
@@ -232,6 +277,11 @@ class Throttle:
             effective = self.cfg["throttle"]["engage_c"] if temp is None else temp
             self.level = next_level(self.level, effective, dt, self.cfg["throttle"])
             caps = self.apply()
+            comps = self.components.read()
+            hot = hot_components(comps, self.cfg["throttle"])
+            if hot != self.warned:
+                log(f"WARN: hot {', '.join(hot)}: {comps}" if hot else f"components back below warning: {comps}")
+                self.warned = hot
             bucket = int(self.level * 10)
             if bucket != last_bucket:
                 log(f"throttle={self.level:.2f} hottest={temp}C caps={caps}")
@@ -239,7 +289,8 @@ class Throttle:
             try:
                 os.makedirs(os.path.dirname(STATUS_PATH), exist_ok=True)
                 with open(STATUS_PATH + ".tmp", "w") as f:
-                    json.dump({"time": time.time(), "hottest_c": temp, "throttle": round(self.level, 3), "caps": caps}, f)
+                    json.dump({"time": time.time(), "hottest_c": temp, "throttle": round(self.level, 3), "caps": caps,
+                               "nvme_c": comps["nvme"], "nic_c": comps["nic"], "hot": hot}, f)
                 os.replace(STATUS_PATH + ".tmp", STATUS_PATH)
             except OSError:
                 pass

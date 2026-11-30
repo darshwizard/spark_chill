@@ -153,7 +153,7 @@ Want an AI coding agent to walk you through it? Point it at [AGENTS.md](AGENTS.m
 
 ```sh
 systemctl status spark-chill-fan spark-chill-throttle
-cat /run/spark-chill/status.json     # temperature, fan speed request, measured RPM
+cat /run/spark-chill/status.json     # temperatures (SoC, drive, network card), fan request, RPM
 ```
 
 Under load you should hear the fans ramp up well before the machine gets hot. To watch

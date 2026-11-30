@@ -45,6 +45,10 @@ The same load, with spark_chill's throttle installed and the stock fan curve:
 The 87.2 °C peak is a brief overshoot while the throttle takes hold. In total the machine
 spent 21 s at 85 °C or above. Clocks came back as soon as the load stopped.
 
+The throttle also watches the NVMe drive and network card temperatures and logs a warning
+if either gets hot (80 °C and 95 °C). On this firmware nothing can raise the fan speed for
+them, so the warning is all it can do.
+
 The throttle is the same one used on EC 3.13.7 (starts at 85 °C, releases below 82 °C).
 See [how it works](how-it-works.md#the-thermal-throttle-throttlethrottlepy).
 

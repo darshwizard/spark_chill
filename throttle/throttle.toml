@@ -19,3 +19,5 @@ ecore_min_mhz = 1000
 gpu_min_mhz = 600
 gpu_lock_floor_mhz = 300
 quantum_mhz = 100
+warn_nvme_c = 80.0      # log a warning when the NVMe drive reaches this (its own warning: 82.85)
+warn_nic_c = 95.0       # same for the ConnectX-7 network card (critical: 105)

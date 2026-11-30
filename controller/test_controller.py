@@ -19,6 +19,42 @@ class ServiceTests(unittest.TestCase):
         self.assertEqual(c.service_target(curve, {'tach_error': 0}, {'hottest_c': 70.2}, 0), 970)
 
 
+class ComponentTests(unittest.TestCase):
+    def test_component_thresholds_line_up_with_policy_steps(self):
+        for name, starts in c.COMPONENTS.items():
+            for start, (threshold, _) in zip(starts, c.POLICY):
+                self.assertAlmostEqual(c.equivalent_temp(name, start), threshold)
+
+    def test_cool_components_do_not_raise_demand(self):
+        sample = {'hottest_c': 45.0, 'components_c': {'nvme': 42.0, 'mlx5': 49.0}}
+        self.assertEqual(c.demand_temp(sample), 45.0)
+        self.assertEqual(c.service_target(c.Curve(), {'tach_error': 0}, sample, 0), 0)
+
+    def test_hot_nvme_raises_fan_step(self):
+        sample = {'hottest_c': 45.0, 'components_c': {'nvme': 71.0, 'mlx5': None}}
+        self.assertEqual(c.service_target(c.Curve(), {'tach_error': 0}, sample, 0), 970)
+
+    def test_hot_nic_raises_fan_step(self):
+        sample = {'hottest_c': 45.0, 'components_c': {'nvme': None, 'mlx5': 96.0}}
+        self.assertEqual(c.service_target(c.Curve(), {'tach_error': 0}, sample, 0), 1010)
+
+    def test_missing_components_ignored(self):
+        self.assertEqual(c.demand_temp({'hottest_c': 52.0}), 52.0)
+        self.assertEqual(c.demand_temp({'hottest_c': 52.0, 'components_c': {'nvme': None}}), 52.0)
+
+    def test_sensor_discovery_and_bad_reading(self):
+        with tempfile.TemporaryDirectory() as root:
+            for hw, name, value in (('hwmon3', 'nvme', '41850'), ('hwmon4', 'mlx5', '49000'),
+                                    ('hwmon5', 'mlx5', 'garbage'), ('hwmon0', 'acpi_fan', None)):
+                Path(root, hw).mkdir()
+                Path(root, hw, 'name').write_text(name + '\n')
+                if value:
+                    Path(root, hw, 'temp1_input').write_text(value + '\n')
+            paths = c.component_paths(Path(root))
+            self.assertEqual((len(paths['nvme']), len(paths['mlx5'])), (1, 2))
+            self.assertEqual(c.read_components(paths), {'nvme': 41.85, 'mlx5': 49.0})
+
+
 class PolicyTests(unittest.TestCase):
     def test_idle_auto_and_immediate_ramp(self):
         curve = c.Curve()
