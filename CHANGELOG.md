@@ -26,7 +26,8 @@ Format based on [Keep a Changelog](https://keepachangelog.com/). Dates are UTC.
   cold boot. The two units differ in how often the throttle is needed. See
   [docs/results.md](docs/results.md#two-sparks-same-load-2026-12-01).
 - The failure-mode tests and the 3-hour inference soak on the second Spark. Both passed:
-  no errors, no throttling, about 1 °C cooler than the first Spark in the soak.
+  no errors and no throttling. Its GPU drew about 10 W less in the soak, probably because of
+  its newer GPU driver.
 - A measurement of what the lightest throttle level does: trimming the performance cores
   from 3.9 to 3.8 GHz lowers the hottest sensor about 3 °C within 2 s. Also found: at
   that level the throttle switches on and off every 6–8 s, and its GPU cap is effectively

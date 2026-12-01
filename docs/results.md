@@ -135,7 +135,10 @@ Raw data: [`results/soak-3h/`](../results/README.md).
 | Hottest, mean | 70.2 °C | 70.9 °C | 70.5 °C |
 | Hottest, max | 74.1 °C | 75.8 °C | 75.4 °C |
 
-- **No creep,** about 1 °C cooler than the first Spark.
+- **No creep.** It averaged about 1 °C cooler than the first Spark, but that isn't a
+  difference between the units: its GPU drew about 10 W less (57 vs 67 W) at a slightly
+  lower clock (2,406 vs 2,480 MHz) for the same throughput. The most likely cause is the GPU
+  driver (595.99.02 here, 580.178.04 on the first Spark). That isn't confirmed yet.
 - **Fans:** this machine stayed below 75 °C almost the whole time, so the fans mostly ran at
   the 75% step (76% of the run) and at 100% for 23%. The fan setting changed 10 times in
   3 hours.
