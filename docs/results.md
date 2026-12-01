@@ -133,24 +133,17 @@ On EC 3.5.8 spark_chill installs only the throttle. A 20-core CPU load that reac
 
 The second Spark was moved to EC 3.13.7 and given the same install. Both ran the same
 5-minute, 20-core CPU test ([`tools/cpu-load-test.py`](../tools/cpu-load-test.py) with
-`300 90`), one machine at a time. The two machines sat stacked with a fan between them,
-and we tested three arrangements. The fans really ran at 100% on both: about 4,300/4,400
+`300 90`), one machine at a time. The fans really ran at 100% on both: about 4,300/4,400
 RPM measured, against about 2,020 at idle.
 
 | | Idle | +10 s | +60 s | Max | Mean after 60 s | Throttle on after 60 s |
 |---|---|---|---|---|---|---|
-| Spark 1, arrangement 1 | 42.0 | 73.9 | 80.8 | 85.2 | 84.0 °C | 11% |
-| Spark 1, arrangement 2 | 43.8 | 75.6 | 83.3 | 85.6 | 83.6 °C | 56% |
-| Spark 1, arrangement 3 | 43.7 | 74.9 | 82.7 | 85.5 | 83.6 °C | 52% |
-| Spark 2, arrangement 1 | 44.8 | 81.4 | 82.8 | 86.9 | 84.1 °C | 100% |
-| Spark 2, arrangement 2 | 42.8 | 78.8 | 82.2 | 86.9 | 83.4 °C | 98% |
-| Spark 2, arrangement 3 | 41.7 | 78.2 | 86.2 | 86.6 | 84.0 °C | 99% |
+| Spark 1 | 42.0 | 73.9 | 80.8 | 85.2 | 84.0 °C | 11% |
+| Spark 2 | 44.8 | 81.4 | 82.8 | 86.9 | 84.1 °C | 100% |
 
-- **Placement matters.** Spark 1 needed the throttle about five times as often after it
-  was moved.
-- **So does the unit.** Spark 2 heated faster in the first 10 s and needed the throttle
-  almost all the time in every position. A few degrees between two units of the same
-  model is normal (chip, thermal paste, airflow); the fans weren't the difference.
+- **Units differ.** Spark 2 heated faster in the first 10 s and needed the throttle
+  almost all the time. A few degrees between two units of the same model is normal (chip,
+  thermal paste); the fans weren't the difference.
 - **Both stayed safe.** The throttle never went past level 0.05 on either machine.
 - On Spark 2 the fan speed read 0 RPM for single half-second samples twice while the fans
   were at full speed. Speeds before and after were normal and the temperature didn't move,

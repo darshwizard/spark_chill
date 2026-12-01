@@ -22,9 +22,8 @@ Format based on [Keep a Changelog](https://keepachangelog.com/). Dates are UTC.
   logs a warning at 80 °C (drive) or 95 °C (network card), on both firmware versions. They
   don't trigger the throttle, because lower clocks do little for them. New settings:
   `warn_nvme_c`, `warn_nic_c`.
-- Results from a second Spark on EC 3.13.7: the same CPU test on two machines in three
-  physical arrangements, and a cold boot. Placement and unit-to-unit differences both
-  change how often the throttle is needed. See
+- Results from a second Spark on EC 3.13.7: the same CPU test on both machines, and a
+  cold boot. The two units differ in how often the throttle is needed. See
   [docs/results.md](docs/results.md#two-sparks-same-load-2026-12-01).
 - A measurement of what the lightest throttle level does: trimming the performance cores
   from 3.9 to 3.8 GHz lowers the hottest sensor about 3 °C within 2 s. Also found: at
