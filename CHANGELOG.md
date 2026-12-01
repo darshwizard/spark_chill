@@ -36,6 +36,8 @@ Format based on [Keep a Changelog](https://keepachangelog.com/). Dates are UTC.
 - Warning in the README, AGENTS.md and troubleshooting: kernel 7.0.0-1025 breaks fan control
   on EC 3.13.7, because its built-in `nvidia-ffa-ec` driver holds the device spark_chill
   needs. 7.0.0-1019 and 6.17.0-1014 work.
+- A Credits section in the README for the projects spark_chill builds on, with their
+  licenses and what was used from each.
 
 ## [0.4.0] - 2026-11-30
 

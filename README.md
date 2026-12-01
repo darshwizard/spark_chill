@@ -191,7 +191,22 @@ load. This is experimental, community software and is not affiliated with NVIDIA
 spark_chill stops for any reason, the fans return to the firmware's own control within
 20 seconds. It does not disable or replace the firmware's own thermal protection.
 
+## Credits
+
+Thank you to the people whose work made this possible:
+
+- **pandamask2023**, [dgx-spark-fan-control-suite](https://github.com/pandamask2023/dgx-spark-fan-control-suite):
+  the `dgx_spark_fan` kernel driver in [`kernel/`](kernel/README.md) (GPL-2.0-only,
+  module 0.4.1 from the v0.3.0 release, included unmodified), and the method it uses:
+  feeding the EC's fan policy a temperature, the approach that works on EC 3.13.7.
+- **Z841973620**, [dgx-spark-fan-override](https://github.com/Z841973620/dgx-spark-fan-override)
+  (GPL-2.0): the first public fan control for the DGX Spark, and its documentation of the
+  EC's fan tables ("Profile A" and "Profile B") used in our docs.
+- **christopherowen**, [dgx-spark-fan-control](https://github.com/christopherowen/dgx-spark-fan-control)
+  (GPL-2.0): its `dgx_ec_fan_control` driver, used for the EC 3.5.8 full-speed tests in
+  [docs/ec-3.5.8.md](docs/ec-3.5.8.md).
+
 ## License
 
-GPL-2.0-only. The kernel driver in [`kernel/`](kernel/) is third-party GPL code, included
-unmodified. See [kernel/README.md](kernel/README.md).
+GPL-2.0-only. The kernel driver in [`kernel/`](kernel/) is third-party GPL-2.0-only code,
+included unmodified. See [kernel/README.md](kernel/README.md).
