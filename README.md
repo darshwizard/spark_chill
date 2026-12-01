@@ -140,9 +140,9 @@ sudo ./install.sh
 The installer builds a small kernel driver, then sets up three background services. It
 installs `dkms` and kernel headers if they're missing.
 
-**Kernel 7.0.0-1025 breaks fan control on EC 3.13.7.** A built-in NVIDIA driver in that
-kernel takes the firmware device spark_chill's driver needs. Stay on 7.0.0-1019 (or
-6.17.0-1014) and hold kernel upgrades for now.
+**Kernels 7.0.0-1024 and 7.0.0-1025 break fan control on EC 3.13.7.** A built-in NVIDIA
+driver in those kernels takes the firmware device spark_chill's driver needs. Stay on
+7.0.0-1019 (or a 6.17 kernel) and hold kernel upgrades for now.
 [Details and the commands](docs/troubleshooting.md).
 
 **If Secure Boot is on** (the default on DGX OS), the driver has to be signed with a key

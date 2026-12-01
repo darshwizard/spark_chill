@@ -33,9 +33,9 @@ Format based on [Keep a Changelog](https://keepachangelog.com/). Dates are UTC.
 - [docs/ec-3.5.8.md](docs/ec-3.5.8.md): full-fan-speed test results with christopherowen's
   `dgx_ec_fan_control` driver on EC 3.5.8 (not installed by spark_chill yet), and how to
   move the EC between firmware versions.
-- Warning in the README, AGENTS.md and troubleshooting: kernel 7.0.0-1025 breaks fan control
-  on EC 3.13.7, because its built-in `nvidia-ffa-ec` driver holds the device spark_chill
-  needs. 7.0.0-1019 and 6.17.0-1014 work.
+- Warning in the README, AGENTS.md and troubleshooting: kernels 7.0.0-1024 and 7.0.0-1025
+  break fan control on EC 3.13.7, because their built-in `nvidia-ffa-ec` driver holds the
+  device spark_chill needs. 7.0.0-1019 works; the 6.17 kernels don't claim the device.
 - A Credits section in the README for the projects spark_chill builds on, with their
   licenses and what was used from each.
 

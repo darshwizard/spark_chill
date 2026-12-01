@@ -32,9 +32,9 @@ mokutil --sb-state                                       # Secure Boot on/off
   curve stays in charge ([why](docs/ec-3.5.8.md)). There's no driver, so **skip step 3**
   (no Secure Boot key needed). In step 5 only `spark-chill-throttle` exists.
 - Any other version: **stop**. It's untested, and the installer will refuse.
-- On EC 3.13.7, check the kernel with `uname -r`. **7.0.0-1025 doesn't work**: its built-in
-  `nvidia-ffa-ec` driver holds the device spark_chill needs. 7.0.0-1019 and 6.17.0-1014
-  work. If the user is on 1025, explain this and point them to
+- On EC 3.13.7, check the kernel with `uname -r`. **7.0.0-1024 and 7.0.0-1025 don't work**: their
+  built-in `nvidia-ffa-ec` driver holds the device spark_chill needs. 7.0.0-1019 works, and
+  6.17 kernels should. If the user is on 1024 or 1025, explain this and point them to
   [docs/troubleshooting.md](docs/troubleshooting.md). Changing kernels needs a reboot, so
   ask first.
 - Check for other fan-control software: `systemctl list-units --all | grep -iE 'fan'` and
