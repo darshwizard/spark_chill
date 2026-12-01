@@ -11,6 +11,7 @@
 | `forum-reports.csv` | Other owners' published readings and power-off temperatures, with firmware and source links. |
 | `soak-inkling/` | 30-min real inference soak (Inkling-2-Mini, 4 x 131K clients), fans 100%; phase A inference only, phase B + all-core CPU. `samples.csv` here uses °C (not deci-°C) and per-zone columns. |
 | `soak-3h/` | 3-hour inference soak on the installed services (Inkling-2-Mini, 4 x 131K clients), 2026-11-29/30. Same columns as `throttle-soak.sh` writes: `hottest_c` in °C, `policy_deci_c` in deci-°C. |
+| `soak-3h-sparky2/` | The same 3-hour soak on the second Spark (EC 3.13.7, GPU driver 595.99.02), 2026-12-01. Same columns. |
 | `ec-3.5.8/` | A second Spark on EC 3.5.8, 20-core CPU load (`tools/cpu-load-test.py`, phase `cpu20`): `stock.jsonl` on NVIDIA's curve (stopped at 90 °C; an earlier version of the test with per-sensor temperatures), `acpi100.jsonl` with ACPI fan level 100, `throttle300.jsonl` 300 s with the spark_chill throttle. See [docs/ec-3.5.8.md](../docs/ec-3.5.8.md). |
 | `ec-3.5.8/floor12*.jsonl` | Same Spark and 20-core load with christopherowen's `dgx_ec_fan_control` driver at state 12 (full fan speed), 2026-12-01: `floor12` without the throttle (stopped at 90 °C), `floor12-throttle` with it. Fan speeds there are firmware targets, not tachometer readings. |
 | `ec-3.13.7/cpu300.jsonl`, `ec-3.13.7-sparky2/cpu300.jsonl` | Both Sparks on EC 3.13.7 with spark_chill 0.4.0, the same 5-minute 20-core test (`tools/cpu-load-test.py ... 300 90`), 2026-12-01. Phase `cpu`, `hottest` in °C, `rpm` measured. |

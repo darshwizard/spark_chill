@@ -80,6 +80,17 @@ After each run the fans returned to stock about 60–90 s after the load stopped
 | Unloaded the driver | The fan service stopped with it and the firmware took over. At 85.5 °C the **throttle engaged on its own**. Both recovered on start. | 85.5 °C |
 | `kill -9` on the controller | systemd restarted it within 3 s | — |
 
+**Second Spark (2026-12-01),** same tests (GPU driver 595.99.02). All passed:
+
+- **Frozen controller:** the driver dropped the fan input after 20.5 s, and the fans
+  started slowing under firmware control. The systemd watchdog replaced the controller at
+  30 s, and it was back in control 34 s after the freeze. Peak 78.3 °C.
+- **Stopped fan service:** handed over within 2 s, and the fans had fallen to 61% 40 s
+  later. Back to 100% on start. Peak 82.5 °C.
+- **Restarted fan service:** clean, no driver errors. Peak 80.6 °C.
+- **Unloaded driver:** the firmware took over and control came back on start. Peak 84.1 °C,
+  so the throttle didn't need to act.
+
 **Found and fixed:** at shutdown, `nvidia-smi` can fail just before systemd stops the
 controller, which counted as a fault. The controller now tolerates up to 30 s of failed
 GPU readings, using the ACPI zones (which include the GPU). A systemd watchdog now
@@ -116,6 +127,23 @@ about 100 MHz on the performance cores was enough to stop it.
 - **Faults:** no fan-service restarts, faults or driver errors.
 
 Raw data: [`results/soak-3h/`](../results/README.md).
+
+**Same soak on the second Spark (2026-12-01).** Same model, clients and length:
+
+| | Hour 1 | Hour 2 | Hour 3 |
+|---|---|---|---|
+| Hottest, mean | 70.2 °C | 70.9 °C | 70.5 °C |
+| Hottest, max | 74.1 °C | 75.8 °C | 75.4 °C |
+
+- **No creep,** about 1 °C cooler than the first Spark.
+- **Fans:** this machine stayed below 75 °C almost the whole time, so the fans mostly ran at
+  the 75% step (76% of the run) and at 100% for 23%. The fan setting changed 10 times in
+  3 hours.
+- **Throttle:** never engaged.
+- **Requests:** 169 completed, 0 errors. 2,063 prompt tokens/s and 5.0 generated tokens/s.
+- **Faults:** no fan-service restarts, faults or driver errors.
+
+Raw data: `results/soak-3h-sparky2/`.
 
 **Cold boot (2026-12-01).** A second Spark (EC 3.13.7, spark_chill 0.4.0) was powered off
 for 23 minutes and switched back on. The driver loaded, and fan control and the throttle

@@ -186,8 +186,8 @@ The fans go straight back to the firmware's own control.
 
 ## Status and safety
 
-Tested on one DGX Spark (Nov 2026), including crash recovery and a 30-minute real inference
-load. This is experimental, community software and is not affiliated with NVIDIA. If
+Tested on two DGX Sparks (Nov–Dec 2026), including crash recovery and a 3-hour real
+inference load on each. This is experimental, community software and is not affiliated with NVIDIA. If
 spark_chill stops for any reason, the fans return to the firmware's own control within
 20 seconds. It does not disable or replace the firmware's own thermal protection.
 
