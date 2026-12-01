@@ -117,7 +117,11 @@ about 100 MHz on the performance cores was enough to stop it.
 
 Raw data: [`results/soak-3h/`](../results/README.md).
 
-**Not yet tested:** cold boot (power off and on) and days of uptime.
+**Cold boot (2026-12-01).** A second Spark (EC 3.13.7, spark_chill 0.4.0) was powered off
+for 23 minutes and switched back on. The driver loaded, and fan control and the throttle
+were running within about 20 s of the first boot log line, with no restarts or errors.
+
+**Not yet tested:** days of uptime.
 
 ## EC 3.5.8 (a second Spark)
 
@@ -125,8 +129,73 @@ On EC 3.5.8 spark_chill installs only the throttle. A 20-core CPU load that reac
 90 °C in about 35 s on NVIDIA's fan curve held at about 84 °C with the throttle, peaking at
 87.2 °C. Details, and why the fans are left alone there: [EC 3.5.8](ec-3.5.8.md).
 
+## Two Sparks, same load (2026-12-01)
+
+The second Spark was moved to EC 3.13.7 and given the same install. Both ran the same
+5-minute, 20-core CPU test ([`tools/cpu-load-test.py`](../tools/cpu-load-test.py) with
+`300 90`), one machine at a time. The two machines sat stacked with a fan between them,
+and we tested three arrangements. The fans really ran at 100% on both: about 4,300/4,400
+RPM measured, against about 2,020 at idle.
+
+| | Idle | +10 s | +60 s | Max | Mean after 60 s | Throttle on after 60 s |
+|---|---|---|---|---|---|---|
+| Spark 1, arrangement 1 | 42.0 | 73.9 | 80.8 | 85.2 | 84.0 °C | 11% |
+| Spark 1, arrangement 2 | 43.8 | 75.6 | 83.3 | 85.6 | 83.6 °C | 56% |
+| Spark 1, arrangement 3 | 43.7 | 74.9 | 82.7 | 85.5 | 83.6 °C | 52% |
+| Spark 2, arrangement 1 | 44.8 | 81.4 | 82.8 | 86.9 | 84.1 °C | 100% |
+| Spark 2, arrangement 2 | 42.8 | 78.8 | 82.2 | 86.9 | 83.4 °C | 98% |
+| Spark 2, arrangement 3 | 41.7 | 78.2 | 86.2 | 86.6 | 84.0 °C | 99% |
+
+- **Placement matters.** Spark 1 needed the throttle about five times as often after it
+  was moved.
+- **So does the unit.** Spark 2 heated faster in the first 10 s and needed the throttle
+  almost all the time in every position. A few degrees between two units of the same
+  model is normal (chip, thermal paste, airflow); the fans weren't the difference.
+- **Both stayed safe.** The throttle never went past level 0.05 on either machine.
+- On Spark 2 the fan speed read 0 RPM for single half-second samples twice while the fans
+  were at full speed. Speeds before and after were normal and the temperature didn't move,
+  so these are bad sensor reads, not stops.
+
+Raw data: [`results/ec-3.13.7/`](../results/README.md) and `results/ec-3.13.7-sparky2/`.
+
+## What a light throttle does (2026-12-01)
+
+At its lightest level (0.02) the throttle only trims about 100 MHz: performance cores
+3.9 → 3.8 GHz, efficiency cores 2.81 → 2.78 GHz. We measured whether that matters by
+sampling the real core clocks (`cpuinfo_avg_freq`) every 2 s during the 20-core test
+on Spark 1:
+
+- **Without a cap,** all 20 cores really run at full speed under load: about 3.89 GHz
+  (performance) and 2.81 GHz (efficiency).
+- **Each time the cap engaged,** the hottest sensor dropped about **3 °C within 2 s**
+  (85.1 → 82.1 °C). This repeated more than ten times in the same run.
+- **The same trim held a machine that otherwise ran away.** On Spark 2 at full fan speed
+  (EC 3.5.8, [details](ec-3.5.8.md#full-fan-speed-with-christopherowens-driver)), the load
+  reached 88.2 °C at +120 s and the 90 °C cutoff at 200 s without the throttle. With it,
+  the machine held about 82.7 °C for 5 minutes at level 0.02.
+
+Why such a small trim works (our explanation; the Spark has no CPU power sensor to
+confirm it): the top 100 MHz needs the highest voltage, and power grows with the square
+of voltage, so it costs more power than its 3% share of the clock. At full fan speed the
+chip runs about 60 °C above room temperature, roughly in proportion to its power, so a
+cut of about 5% is worth about 3 °C. The hottest sensor sits at the cores, so it reacts
+within seconds.
+
+Two side findings:
+
+- **The throttle switches on and off.** Below 82 °C the lightest level is gone within
+  about a second, so the temperature climbs back to 85 °C and the cap returns, every 6–8
+  s. The machine stays between 82 and 85.5 °C, so this is harmless, but "throttle on X%
+  of the time" measures how often it switched on rather than how hard it worked.
+- **The GPU cap does nothing at light levels.** The GPU's maximum is 3,003 MHz, so caps of
+  2,900–3,000 MHz are effectively stock. In these CPU-only tests all of the effect came
+  from the CPU.
+
+Raw data: `results/ec-3.13.7/throttle-clocks.csv` and `throttle-clocks.jsonl`.
+
 ## Measurement notes
 
 On GB10, `nvidia-smi`'s GPU utilization stayed at 96% even when the GPU was idle after
 the run. Use power draw and clocks instead. `scaling_cur_freq` reports the CPU frequency
-ceiling, not the actual clock.
+ceiling, not the actual clock. `cpuinfo_avg_freq` reports the actual clock, but reads
+sometimes fail with "Resource temporarily unavailable"; retry or skip those.

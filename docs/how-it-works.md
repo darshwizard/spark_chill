@@ -108,6 +108,9 @@ the second layer:
   faster the hotter it gets: emergency at 95 °C, full throttle at 98 °C.
 - Below **82 °C** it lifts the limits again.
 - It never touches the fans, and it restores full clocks when it stops.
+- A light touch goes a long way: its lightest level only trims the performance cores from
+  3.9 to 3.8 GHz, but that lowers the hottest sensor by about 3 °C within seconds
+  ([measured](results.md#what-a-light-throttle-does-2026-12-01)).
 - It reports the NVMe drive and network card temperatures in `throttle.json` and logs a
   warning when the drive reaches 80 °C or the network card 95 °C. They don't trigger the
   throttle, because lower CPU/GPU clocks do little for either. Airflow does, which is why

@@ -1,0 +1,500 @@
+{"s": 0.0, "phase": "idle", "hottest": 43.8, "rpm": [2024, 2026], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 0.5, "phase": "idle", "hottest": 43.8, "rpm": [2024, 2026], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 1.0, "phase": "idle", "hottest": 43.8, "rpm": [2029, 2022], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 1.5, "phase": "idle", "hottest": 43.8, "rpm": [2029, 2022], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 2.0, "phase": "idle", "hottest": 43.8, "rpm": [2030, 2030], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 2.51, "phase": "idle", "hottest": 43.8, "rpm": [2030, 2030], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 3.01, "phase": "idle", "hottest": 43.8, "rpm": [2029, 2029], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 3.51, "phase": "idle", "hottest": 43.8, "rpm": [2029, 2029], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 4.01, "phase": "idle", "hottest": 43.8, "rpm": [2027, 2027], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 4.51, "phase": "idle", "hottest": 43.8, "rpm": [2027, 2027], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 5.01, "phase": "idle", "hottest": 43.8, "rpm": [2023, 2031], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 5.51, "phase": "idle", "hottest": 43.8, "rpm": [2023, 2031], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 6.02, "phase": "idle", "hottest": 43.8, "rpm": [2022, 2029], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 6.52, "phase": "idle", "hottest": 43.8, "rpm": [2022, 2029], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 7.02, "phase": "idle", "hottest": 43.8, "rpm": [2017, 2029], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 7.52, "phase": "idle", "hottest": 43.8, "rpm": [2017, 2029], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 8.02, "phase": "idle", "hottest": 43.8, "rpm": [2031, 2026], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 8.52, "phase": "idle", "hottest": 43.8, "rpm": [2031, 2026], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 9.02, "phase": "idle", "hottest": 43.8, "rpm": [2029, 2029], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 9.53, "phase": "idle", "hottest": 43.8, "rpm": [2029, 2029], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 10.03, "phase": "cpu", "hottest": 43.8, "rpm": [2022, 2024], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 10.53, "phase": "cpu", "hottest": 51.8, "rpm": [2022, 2024], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 11.04, "phase": "cpu", "hottest": 58.9, "rpm": [2019, 2026], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 11.54, "phase": "cpu", "hottest": 63.4, "rpm": [2019, 2026], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 12.04, "phase": "cpu", "hottest": 66.4, "rpm": [2027, 2025], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 12.54, "phase": "cpu", "hottest": 68.2, "rpm": [2027, 2025], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 13.04, "phase": "cpu", "hottest": 69.5, "rpm": [2220, 2228], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 13.54, "phase": "cpu", "hottest": 70.3, "rpm": [2220, 2228], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 14.04, "phase": "cpu", "hottest": 71.1, "rpm": [2411, 2426], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 14.54, "phase": "cpu", "hottest": 71.7, "rpm": [2411, 2426], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 15.05, "phase": "cpu", "hottest": 72.3, "rpm": [2653, 2682], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 15.55, "phase": "cpu", "hottest": 72.8, "rpm": [2653, 2682], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 16.05, "phase": "cpu", "hottest": 73.2, "rpm": [2973, 3016], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 16.55, "phase": "cpu", "hottest": 73.5, "rpm": [2973, 3016], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 17.05, "phase": "cpu", "hottest": 73.8, "rpm": [3172, 3208], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 17.55, "phase": "cpu", "hottest": 74.2, "rpm": [3172, 3208], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 18.05, "phase": "cpu", "hottest": 74.4, "rpm": [3337, 3393], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 18.56, "phase": "cpu", "hottest": 74.5, "rpm": [3337, 3393], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 19.06, "phase": "cpu", "hottest": 74.6, "rpm": [3539, 3594], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 19.56, "phase": "cpu", "hottest": 74.9, "rpm": [3539, 3594], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 20.06, "phase": "cpu", "hottest": 75.1, "rpm": [3669, 3740], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 20.56, "phase": "cpu", "hottest": 75.4, "rpm": [3669, 3740], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 21.06, "phase": "cpu", "hottest": 75.5, "rpm": [3699, 3775], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 21.57, "phase": "cpu", "hottest": 75.6, "rpm": [3699, 3775], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 22.07, "phase": "cpu", "hottest": 75.7, "rpm": [3699, 3766], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 22.57, "phase": "cpu", "hottest": 75.9, "rpm": [3699, 3766], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 23.07, "phase": "cpu", "hottest": 76.2, "rpm": [3676, 3733], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 23.57, "phase": "cpu", "hottest": 76.4, "rpm": [3676, 3733], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 24.08, "phase": "cpu", "hottest": 76.5, "rpm": [3792, 3848], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 24.58, "phase": "cpu", "hottest": 76.7, "rpm": [3792, 3848], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 25.08, "phase": "cpu", "hottest": 76.7, "rpm": [4013, 4095], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 25.58, "phase": "cpu", "hottest": 77.1, "rpm": [4013, 4095], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 26.08, "phase": "cpu", "hottest": 77.4, "rpm": [4158, 4231], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 26.58, "phase": "cpu", "hottest": 77.5, "rpm": [4158, 4231], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 27.08, "phase": "cpu", "hottest": 77.3, "rpm": [4249, 4338], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 27.59, "phase": "cpu", "hottest": 77.5, "rpm": [4249, 4338], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 28.09, "phase": "cpu", "hottest": 77.7, "rpm": [4335, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 28.59, "phase": "cpu", "hottest": 78.1, "rpm": [4335, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 29.09, "phase": "cpu", "hottest": 78.2, "rpm": [4313, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 29.59, "phase": "cpu", "hottest": 78.4, "rpm": [4313, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 30.09, "phase": "cpu", "hottest": 78.6, "rpm": [4332, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 30.6, "phase": "cpu", "hottest": 78.6, "rpm": [4332, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 31.1, "phase": "cpu", "hottest": 78.7, "rpm": [4325, 4434], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 31.6, "phase": "cpu", "hottest": 78.7, "rpm": [4325, 4434], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 32.1, "phase": "cpu", "hottest": 78.7, "rpm": [4310, 4405], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 32.6, "phase": "cpu", "hottest": 78.7, "rpm": [4310, 4405], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 33.11, "phase": "cpu", "hottest": 78.7, "rpm": [4332, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 33.61, "phase": "cpu", "hottest": 78.8, "rpm": [4332, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 34.11, "phase": "cpu", "hottest": 79.2, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 34.61, "phase": "cpu", "hottest": 79.4, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 35.11, "phase": "cpu", "hottest": 79.2, "rpm": [4301, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 35.61, "phase": "cpu", "hottest": 79.4, "rpm": [4301, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 36.11, "phase": "cpu", "hottest": 79.6, "rpm": [4319, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 36.62, "phase": "cpu", "hottest": 79.6, "rpm": [4319, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 37.12, "phase": "cpu", "hottest": 79.7, "rpm": [4325, 4418], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 37.62, "phase": "cpu", "hottest": 79.4, "rpm": [4325, 4418], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 38.12, "phase": "cpu", "hottest": 79.6, "rpm": [4304, 4395], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 38.62, "phase": "cpu", "hottest": 79.6, "rpm": [4304, 4395], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 39.12, "phase": "cpu", "hottest": 79.7, "rpm": [4332, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 39.62, "phase": "cpu", "hottest": 80.0, "rpm": [4332, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 40.13, "phase": "cpu", "hottest": 80.3, "rpm": [4332, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 40.63, "phase": "cpu", "hottest": 80.5, "rpm": [4332, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 41.13, "phase": "cpu", "hottest": 80.6, "rpm": [4304, 4395], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 41.63, "phase": "cpu", "hottest": 80.6, "rpm": [4304, 4395], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 42.13, "phase": "cpu", "hottest": 80.7, "rpm": [4325, 4418], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 42.63, "phase": "cpu", "hottest": 80.7, "rpm": [4325, 4418], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 43.13, "phase": "cpu", "hottest": 80.7, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 43.64, "phase": "cpu", "hottest": 80.7, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 44.14, "phase": "cpu", "hottest": 80.7, "rpm": [4304, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 44.64, "phase": "cpu", "hottest": 80.7, "rpm": [4304, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 45.14, "phase": "cpu", "hottest": 80.6, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 45.64, "phase": "cpu", "hottest": 80.6, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 46.14, "phase": "cpu", "hottest": 80.7, "rpm": [4329, 4434], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 46.65, "phase": "cpu", "hottest": 80.8, "rpm": [4329, 4434], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 47.15, "phase": "cpu", "hottest": 80.8, "rpm": [4304, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 47.65, "phase": "cpu", "hottest": 81.2, "rpm": [4304, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 48.15, "phase": "cpu", "hottest": 81.4, "rpm": [4329, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 48.65, "phase": "cpu", "hottest": 81.5, "rpm": [4329, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 49.15, "phase": "cpu", "hottest": 81.6, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 49.65, "phase": "cpu", "hottest": 81.6, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 50.16, "phase": "cpu", "hottest": 81.7, "rpm": [4301, 4405], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 50.66, "phase": "cpu", "hottest": 81.7, "rpm": [4301, 4405], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 51.16, "phase": "cpu", "hottest": 81.6, "rpm": [4322, 4418], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 51.66, "phase": "cpu", "hottest": 81.6, "rpm": [4322, 4418], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 52.16, "phase": "cpu", "hottest": 81.7, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 52.66, "phase": "cpu", "hottest": 81.7, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 53.16, "phase": "cpu", "hottest": 81.7, "rpm": [4301, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 53.67, "phase": "cpu", "hottest": 81.7, "rpm": [4301, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 54.17, "phase": "cpu", "hottest": 81.7, "rpm": [4322, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 54.67, "phase": "cpu", "hottest": 81.7, "rpm": [4322, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 55.17, "phase": "cpu", "hottest": 81.8, "rpm": [4319, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 55.67, "phase": "cpu", "hottest": 81.8, "rpm": [4319, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 56.17, "phase": "cpu", "hottest": 82.1, "rpm": [4301, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 56.67, "phase": "cpu", "hottest": 82.2, "rpm": [4301, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 57.17, "phase": "cpu", "hottest": 82.4, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 57.67, "phase": "cpu", "hottest": 82.5, "rpm": [4329, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 58.18, "phase": "cpu", "hottest": 82.6, "rpm": [4329, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 58.68, "phase": "cpu", "hottest": 82.7, "rpm": [4301, 4405], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 59.18, "phase": "cpu", "hottest": 82.7, "rpm": [4301, 4405], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 59.68, "phase": "cpu", "hottest": 82.7, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 60.18, "phase": "cpu", "hottest": 82.7, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 60.68, "phase": "cpu", "hottest": 82.7, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 61.18, "phase": "cpu", "hottest": 82.7, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 61.68, "phase": "cpu", "hottest": 82.7, "rpm": [4304, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 62.19, "phase": "cpu", "hottest": 82.7, "rpm": [4304, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 62.69, "phase": "cpu", "hottest": 82.7, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 63.19, "phase": "cpu", "hottest": 82.6, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 63.69, "phase": "cpu", "hottest": 82.6, "rpm": [4325, 4418], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 64.19, "phase": "cpu", "hottest": 82.7, "rpm": [4325, 4418], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 64.69, "phase": "cpu", "hottest": 82.7, "rpm": [4304, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 65.19, "phase": "cpu", "hottest": 82.7, "rpm": [4304, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 65.69, "phase": "cpu", "hottest": 82.8, "rpm": [4329, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 66.2, "phase": "cpu", "hottest": 82.6, "rpm": [4329, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 66.7, "phase": "cpu", "hottest": 82.7, "rpm": [4325, 4434], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 67.2, "phase": "cpu", "hottest": 82.9, "rpm": [4325, 4434], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 67.7, "phase": "cpu", "hottest": 82.9, "rpm": [4304, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 68.2, "phase": "cpu", "hottest": 83.0, "rpm": [4304, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 68.7, "phase": "cpu", "hottest": 83.2, "rpm": [4329, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 69.2, "phase": "cpu", "hottest": 83.2, "rpm": [4329, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 69.7, "phase": "cpu", "hottest": 83.3, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 70.2, "phase": "cpu", "hottest": 83.5, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 70.7, "phase": "cpu", "hottest": 83.6, "rpm": [4304, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 71.2, "phase": "cpu", "hottest": 83.6, "rpm": [4304, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 71.7, "phase": "cpu", "hottest": 83.7, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 72.21, "phase": "cpu", "hottest": 83.7, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 72.71, "phase": "cpu", "hottest": 83.7, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 73.21, "phase": "cpu", "hottest": 83.7, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 73.71, "phase": "cpu", "hottest": 83.7, "rpm": [4304, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 74.21, "phase": "cpu", "hottest": 83.7, "rpm": [4304, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 74.71, "phase": "cpu", "hottest": 83.7, "rpm": [4329, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 75.21, "phase": "cpu", "hottest": 83.7, "rpm": [4329, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 75.71, "phase": "cpu", "hottest": 83.7, "rpm": [4325, 4434], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 76.21, "phase": "cpu", "hottest": 83.7, "rpm": [4325, 4434], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 76.71, "phase": "cpu", "hottest": 83.7, "rpm": [4307, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 77.21, "phase": "cpu", "hottest": 83.7, "rpm": [4307, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 77.72, "phase": "cpu", "hottest": 83.7, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 78.22, "phase": "cpu", "hottest": 83.6, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 78.72, "phase": "cpu", "hottest": 83.7, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 79.22, "phase": "cpu", "hottest": 83.7, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 79.72, "phase": "cpu", "hottest": 83.7, "rpm": [4304, 4405], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 80.22, "phase": "cpu", "hottest": 83.6, "rpm": [4304, 4405], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 80.72, "phase": "cpu", "hottest": 83.5, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 81.22, "phase": "cpu", "hottest": 83.6, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 81.72, "phase": "cpu", "hottest": 83.6, "rpm": [4329, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 82.23, "phase": "cpu", "hottest": 83.6, "rpm": [4329, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 82.73, "phase": "cpu", "hottest": 83.7, "rpm": [4304, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 83.23, "phase": "cpu", "hottest": 84.0, "rpm": [4304, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 83.73, "phase": "cpu", "hottest": 84.1, "rpm": [0, 0], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 84.23, "phase": "cpu", "hottest": 84.2, "rpm": [4329, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 84.73, "phase": "cpu", "hottest": 84.3, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 85.23, "phase": "cpu", "hottest": 84.2, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 85.73, "phase": "cpu", "hottest": 84.3, "rpm": [4301, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 86.23, "phase": "cpu", "hottest": 83.8, "rpm": [0, 0], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 86.73, "phase": "cpu", "hottest": 84.1, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 87.23, "phase": "cpu", "hottest": 84.4, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 87.73, "phase": "cpu", "hottest": 84.4, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 88.24, "phase": "cpu", "hottest": 84.4, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 88.74, "phase": "cpu", "hottest": 84.0, "rpm": [4301, 4405], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 89.24, "phase": "cpu", "hottest": 84.2, "rpm": [4301, 4405], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 89.74, "phase": "cpu", "hottest": 84.2, "rpm": [4329, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 90.24, "phase": "cpu", "hottest": 84.2, "rpm": [4329, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 90.74, "phase": "cpu", "hottest": 83.8, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 91.24, "phase": "cpu", "hottest": 84.0, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 91.74, "phase": "cpu", "hottest": 84.2, "rpm": [4304, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 92.24, "phase": "cpu", "hottest": 84.2, "rpm": [4304, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 92.74, "phase": "cpu", "hottest": 84.4, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 93.25, "phase": "cpu", "hottest": 84.5, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 93.75, "phase": "cpu", "hottest": 84.6, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 94.25, "phase": "cpu", "hottest": 84.6, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 94.75, "phase": "cpu", "hottest": 84.5, "rpm": [4297, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 95.25, "phase": "cpu", "hottest": 84.6, "rpm": [4297, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 95.75, "phase": "cpu", "hottest": 84.6, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 96.25, "phase": "cpu", "hottest": 84.7, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 96.75, "phase": "cpu", "hottest": 84.4, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 97.25, "phase": "cpu", "hottest": 84.5, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 97.75, "phase": "cpu", "hottest": 84.6, "rpm": [4301, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 98.26, "phase": "cpu", "hottest": 84.5, "rpm": [4301, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 98.76, "phase": "cpu", "hottest": 84.2, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 99.26, "phase": "cpu", "hottest": 84.4, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 99.76, "phase": "cpu", "hottest": 84.4, "rpm": [4329, 4437], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 100.26, "phase": "cpu", "hottest": 84.6, "rpm": [4329, 4437], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 100.76, "phase": "cpu", "hottest": 84.6, "rpm": [4301, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 101.26, "phase": "cpu", "hottest": 84.7, "rpm": [4301, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 101.76, "phase": "cpu", "hottest": 84.7, "rpm": [4322, 4434], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 102.26, "phase": "cpu", "hottest": 84.7, "rpm": [4322, 4434], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 102.76, "phase": "cpu", "hottest": 84.7, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 103.26, "phase": "cpu", "hottest": 84.7, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 103.77, "phase": "cpu", "hottest": 84.7, "rpm": [4301, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 104.27, "phase": "cpu", "hottest": 84.7, "rpm": [4301, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 104.77, "phase": "cpu", "hottest": 84.7, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 105.27, "phase": "cpu", "hottest": 84.6, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 105.77, "phase": "cpu", "hottest": 84.7, "rpm": [4329, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 106.27, "phase": "cpu", "hottest": 84.7, "rpm": [4329, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 106.77, "phase": "cpu", "hottest": 84.4, "rpm": [4304, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 107.27, "phase": "cpu", "hottest": 84.5, "rpm": [4304, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 107.77, "phase": "cpu", "hottest": 84.6, "rpm": [4329, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 108.27, "phase": "cpu", "hottest": 84.7, "rpm": [4329, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 108.78, "phase": "cpu", "hottest": 84.7, "rpm": [4329, 4437], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 109.28, "phase": "cpu", "hottest": 84.7, "rpm": [4329, 4437], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 109.78, "phase": "cpu", "hottest": 84.7, "rpm": [4304, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 110.28, "phase": "cpu", "hottest": 84.7, "rpm": [4304, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 110.78, "phase": "cpu", "hottest": 84.7, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 111.28, "phase": "cpu", "hottest": 84.7, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 111.78, "phase": "cpu", "hottest": 84.7, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 112.28, "phase": "cpu", "hottest": 84.6, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 112.78, "phase": "cpu", "hottest": 84.6, "rpm": [4304, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 113.28, "phase": "cpu", "hottest": 84.6, "rpm": [4304, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 113.78, "phase": "cpu", "hottest": 84.7, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 114.28, "phase": "cpu", "hottest": 84.7, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 114.79, "phase": "cpu", "hottest": 84.7, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 115.29, "phase": "cpu", "hottest": 84.7, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 115.8, "phase": "cpu", "hottest": 84.7, "rpm": [4304, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 116.3, "phase": "cpu", "hottest": 84.7, "rpm": [4304, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 116.8, "phase": "cpu", "hottest": 84.3, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 117.3, "phase": "cpu", "hottest": 84.5, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 117.8, "phase": "cpu", "hottest": 84.6, "rpm": [4329, 4441], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 118.3, "phase": "cpu", "hottest": 84.6, "rpm": [4329, 4441], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 118.8, "phase": "cpu", "hottest": 84.7, "rpm": [4304, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 119.3, "phase": "cpu", "hottest": 84.7, "rpm": [4304, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 119.8, "phase": "cpu", "hottest": 84.7, "rpm": [4329, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 120.3, "phase": "cpu", "hottest": 84.7, "rpm": [4329, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 120.8, "phase": "cpu", "hottest": 84.7, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 121.31, "phase": "cpu", "hottest": 84.7, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 121.81, "phase": "cpu", "hottest": 84.7, "rpm": [4301, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 122.31, "phase": "cpu", "hottest": 84.7, "rpm": [4301, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 122.81, "phase": "cpu", "hottest": 84.9, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 123.31, "phase": "cpu", "hottest": 84.9, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 123.81, "phase": "cpu", "hottest": 84.9, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 124.31, "phase": "cpu", "hottest": 84.9, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 124.81, "phase": "cpu", "hottest": 84.8, "rpm": [4297, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 125.31, "phase": "cpu", "hottest": 84.9, "rpm": [4297, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 125.82, "phase": "cpu", "hottest": 85.0, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 126.32, "phase": "cpu", "hottest": 85.1, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 126.82, "phase": "cpu", "hottest": 84.8, "rpm": [4329, 4428], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 127.33, "phase": "cpu", "hottest": 83.5, "rpm": [4329, 4428], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 127.83, "phase": "cpu", "hottest": 82.8, "rpm": [4301, 4408], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 128.33, "phase": "cpu", "hottest": 82.4, "rpm": [4301, 4408], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 128.83, "phase": "cpu", "hottest": 82.2, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 129.33, "phase": "cpu", "hottest": 81.9, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 129.83, "phase": "cpu", "hottest": 81.7, "rpm": [4329, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 130.33, "phase": "cpu", "hottest": 82.9, "rpm": [4329, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 130.83, "phase": "cpu", "hottest": 83.2, "rpm": [4304, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 131.33, "phase": "cpu", "hottest": 83.9, "rpm": [4304, 4398], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 131.83, "phase": "cpu", "hottest": 84.2, "rpm": [4329, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 132.34, "phase": "cpu", "hottest": 84.4, "rpm": [4329, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 132.84, "phase": "cpu", "hottest": 84.6, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 133.34, "phase": "cpu", "hottest": 84.6, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 133.84, "phase": "cpu", "hottest": 84.7, "rpm": [4301, 4405], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 134.34, "phase": "cpu", "hottest": 84.7, "rpm": [4301, 4405], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 134.84, "phase": "cpu", "hottest": 84.7, "rpm": [4325, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 135.35, "phase": "cpu", "hottest": 84.9, "rpm": [4325, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 135.85, "phase": "cpu", "hottest": 85.0, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 136.35, "phase": "cpu", "hottest": 85.1, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 136.85, "phase": "cpu", "hottest": 84.9, "rpm": [4301, 4405], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 137.35, "phase": "cpu", "hottest": 83.6, "rpm": [4301, 4405], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 137.85, "phase": "cpu", "hottest": 82.8, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 138.35, "phase": "cpu", "hottest": 82.4, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 138.85, "phase": "cpu", "hottest": 82.1, "rpm": [4325, 4437], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 139.35, "phase": "cpu", "hottest": 81.9, "rpm": [4325, 4437], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 139.85, "phase": "cpu", "hottest": 82.3, "rpm": [4297, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 140.35, "phase": "cpu", "hottest": 83.3, "rpm": [4297, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 140.86, "phase": "cpu", "hottest": 83.8, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 141.36, "phase": "cpu", "hottest": 84.3, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 141.86, "phase": "cpu", "hottest": 84.5, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 142.36, "phase": "cpu", "hottest": 84.8, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 142.86, "phase": "cpu", "hottest": 85.0, "rpm": [4297, 4395], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 143.36, "phase": "cpu", "hottest": 85.2, "rpm": [4297, 4395], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 143.86, "phase": "cpu", "hottest": 85.3, "rpm": [4325, 4421], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 144.37, "phase": "cpu", "hottest": 85.3, "rpm": [4325, 4421], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 144.87, "phase": "cpu", "hottest": 84.8, "rpm": [4332, 4437], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 145.37, "phase": "cpu", "hottest": 83.6, "rpm": [4332, 4437], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 145.87, "phase": "cpu", "hottest": 82.8, "rpm": [4319, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 146.37, "phase": "cpu", "hottest": 82.4, "rpm": [4319, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 146.87, "phase": "cpu", "hottest": 82.1, "rpm": [4319, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 147.37, "phase": "cpu", "hottest": 82.0, "rpm": [4319, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 147.87, "phase": "cpu", "hottest": 82.3, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 148.37, "phase": "cpu", "hottest": 83.3, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 148.87, "phase": "cpu", "hottest": 83.8, "rpm": [4297, 4405], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 149.37, "phase": "cpu", "hottest": 84.3, "rpm": [4297, 4405], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 149.87, "phase": "cpu", "hottest": 84.5, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 150.37, "phase": "cpu", "hottest": 84.6, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 150.87, "phase": "cpu", "hottest": 84.7, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 151.38, "phase": "cpu", "hottest": 84.7, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 151.88, "phase": "cpu", "hottest": 84.7, "rpm": [4332, 4431], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 152.38, "phase": "cpu", "hottest": 84.9, "rpm": [4332, 4431], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 152.88, "phase": "cpu", "hottest": 85.2, "rpm": [4329, 4421], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 153.38, "phase": "cpu", "hottest": 85.3, "rpm": [4329, 4421], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 153.88, "phase": "cpu", "hottest": 85.0, "rpm": [4325, 4437], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 154.38, "phase": "cpu", "hottest": 83.7, "rpm": [4325, 4437], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 154.88, "phase": "cpu", "hottest": 82.8, "rpm": [4297, 4405], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 155.38, "phase": "cpu", "hottest": 82.4, "rpm": [4297, 4405], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 155.88, "phase": "cpu", "hottest": 82.1, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 156.38, "phase": "cpu", "hottest": 82.0, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 156.89, "phase": "cpu", "hottest": 82.3, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 157.39, "phase": "cpu", "hottest": 83.3, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 157.89, "phase": "cpu", "hottest": 83.9, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 158.39, "phase": "cpu", "hottest": 84.4, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 158.89, "phase": "cpu", "hottest": 84.7, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 159.39, "phase": "cpu", "hottest": 84.9, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 159.89, "phase": "cpu", "hottest": 85.2, "rpm": [4322, 4434], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 160.39, "phase": "cpu", "hottest": 85.4, "rpm": [4322, 4434], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 160.89, "phase": "cpu", "hottest": 84.7, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 161.39, "phase": "cpu", "hottest": 83.5, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 161.9, "phase": "cpu", "hottest": 82.8, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 162.4, "phase": "cpu", "hottest": 82.4, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 162.9, "phase": "cpu", "hottest": 82.1, "rpm": [4319, 4437], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 163.4, "phase": "cpu", "hottest": 82.0, "rpm": [4319, 4437], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 163.9, "phase": "cpu", "hottest": 82.4, "rpm": [4319, 4431], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 164.4, "phase": "cpu", "hottest": 83.4, "rpm": [4319, 4431], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 164.9, "phase": "cpu", "hottest": 84.2, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 165.4, "phase": "cpu", "hottest": 84.7, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 165.9, "phase": "cpu", "hottest": 85.0, "rpm": [4319, 4441], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 166.4, "phase": "cpu", "hottest": 85.2, "rpm": [4319, 4441], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 166.91, "phase": "cpu", "hottest": 85.3, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 167.41, "phase": "cpu", "hottest": 85.3, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 167.91, "phase": "cpu", "hottest": 84.8, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 168.41, "phase": "cpu", "hottest": 83.6, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 168.91, "phase": "cpu", "hottest": 82.9, "rpm": [4322, 4434], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 169.41, "phase": "cpu", "hottest": 82.4, "rpm": [4322, 4434], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 169.91, "phase": "cpu", "hottest": 82.1, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 170.41, "phase": "cpu", "hottest": 82.0, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 170.91, "phase": "cpu", "hottest": 82.4, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 171.41, "phase": "cpu", "hottest": 83.7, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 171.91, "phase": "cpu", "hottest": 84.5, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 172.42, "phase": "cpu", "hottest": 85.0, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 172.92, "phase": "cpu", "hottest": 85.3, "rpm": [4319, 4424], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 173.42, "phase": "cpu", "hottest": 85.5, "rpm": [4319, 4424], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 173.92, "phase": "cpu", "hottest": 84.9, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 174.42, "phase": "cpu", "hottest": 83.7, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 174.92, "phase": "cpu", "hottest": 83.0, "rpm": [4322, 4434], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 175.42, "phase": "cpu", "hottest": 82.6, "rpm": [4322, 4434], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 175.92, "phase": "cpu", "hottest": 82.4, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 176.42, "phase": "cpu", "hottest": 82.2, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 176.92, "phase": "cpu", "hottest": 82.0, "rpm": [4322, 4437], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 177.43, "phase": "cpu", "hottest": 81.9, "rpm": [4322, 4437], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 177.93, "phase": "cpu", "hottest": 82.4, "rpm": [4322, 4434], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 178.43, "phase": "cpu", "hottest": 83.7, "rpm": [4322, 4434], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 178.93, "phase": "cpu", "hottest": 84.5, "rpm": [4325, 4437], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 179.43, "phase": "cpu", "hottest": 85.0, "rpm": [4325, 4437], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 179.93, "phase": "cpu", "hottest": 85.3, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 180.43, "phase": "cpu", "hottest": 85.5, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 180.93, "phase": "cpu", "hottest": 85.0, "rpm": [4322, 4421], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 181.43, "phase": "cpu", "hottest": 84.0, "rpm": [4322, 4421], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 181.93, "phase": "cpu", "hottest": 83.2, "rpm": [4319, 4424], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 182.44, "phase": "cpu", "hottest": 82.6, "rpm": [4319, 4424], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 182.94, "phase": "cpu", "hottest": 82.3, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 183.44, "phase": "cpu", "hottest": 82.1, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 183.94, "phase": "cpu", "hottest": 82.6, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 184.44, "phase": "cpu", "hottest": 83.8, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 184.94, "phase": "cpu", "hottest": 84.5, "rpm": [4322, 4434], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 185.44, "phase": "cpu", "hottest": 85.0, "rpm": [4322, 4434], "state": [0, 0], "throttle": 0.0, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 185.94, "phase": "cpu", "hottest": 85.3, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 186.44, "phase": "cpu", "hottest": 85.4, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.01, "caps": {"pcore_mhz": 3900, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 186.94, "phase": "cpu", "hottest": 85.0, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 187.45, "phase": "cpu", "hottest": 84.0, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 187.95, "phase": "cpu", "hottest": 83.4, "rpm": [4325, 4421], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 188.45, "phase": "cpu", "hottest": 82.7, "rpm": [4325, 4421], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 188.95, "phase": "cpu", "hottest": 82.4, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 189.45, "phase": "cpu", "hottest": 82.1, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 189.95, "phase": "cpu", "hottest": 82.0, "rpm": [4325, 4437], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 190.45, "phase": "cool", "hottest": 81.7, "rpm": [4325, 4437], "state": [0, 0], "throttle": 0.02, "caps": {"pcore_mhz": 3800, "ecore_mhz": 2800, "gpu_mhz": 3000}}
+{"s": 190.95, "phase": "cool", "hottest": 71.4, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 191.45, "phase": "cool", "hottest": 64.7, "rpm": [4322, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 191.96, "phase": "cool", "hottest": 60.3, "rpm": [4329, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 192.46, "phase": "cool", "hottest": 58.3, "rpm": [4329, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 192.96, "phase": "cool", "hottest": 56.9, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 193.46, "phase": "cool", "hottest": 56.0, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 193.96, "phase": "cool", "hottest": 55.2, "rpm": [4325, 4434], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 194.46, "phase": "cool", "hottest": 55.0, "rpm": [4325, 4434], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 194.96, "phase": "cool", "hottest": 54.5, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 195.47, "phase": "cool", "hottest": 54.2, "rpm": [4322, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 195.97, "phase": "cool", "hottest": 54.0, "rpm": [4319, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 196.47, "phase": "cool", "hottest": 53.9, "rpm": [4319, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 196.97, "phase": "cool", "hottest": 53.4, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 197.47, "phase": "cool", "hottest": 53.2, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 197.97, "phase": "cool", "hottest": 53.0, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 198.47, "phase": "cool", "hottest": 52.9, "rpm": [4325, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 198.98, "phase": "cool", "hottest": 52.8, "rpm": [4329, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 199.48, "phase": "cool", "hottest": 52.4, "rpm": [4329, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 199.98, "phase": "cool", "hottest": 52.2, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 200.48, "phase": "cool", "hottest": 52.0, "rpm": [4325, 4431], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 200.98, "phase": "cool", "hottest": 51.9, "rpm": [4329, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 201.48, "phase": "cool", "hottest": 51.8, "rpm": [4329, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 201.98, "phase": "cool", "hottest": 51.7, "rpm": [4325, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 202.48, "phase": "cool", "hottest": 51.3, "rpm": [4325, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 202.99, "phase": "cool", "hottest": 51.1, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 203.49, "phase": "cool", "hottest": 51.0, "rpm": [4325, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 203.99, "phase": "cool", "hottest": 50.9, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 204.49, "phase": "cool", "hottest": 50.7, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 204.99, "phase": "cool", "hottest": 50.6, "rpm": [4325, 4434], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 205.49, "phase": "cool", "hottest": 50.2, "rpm": [4325, 4434], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 205.99, "phase": "cool", "hottest": 50.0, "rpm": [4319, 4418], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 206.49, "phase": "cool", "hottest": 49.9, "rpm": [4319, 4418], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 207.0, "phase": "cool", "hottest": 49.9, "rpm": [4319, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 207.5, "phase": "cool", "hottest": 49.8, "rpm": [4319, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 208.0, "phase": "cool", "hottest": 49.8, "rpm": [4319, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 208.5, "phase": "cool", "hottest": 49.8, "rpm": [4319, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 209.0, "phase": "cool", "hottest": 49.5, "rpm": [4319, 4415], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 209.5, "phase": "cool", "hottest": 49.2, "rpm": [4319, 4415], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 210.0, "phase": "cool", "hottest": 49.0, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 210.51, "phase": "cool", "hottest": 48.9, "rpm": [4322, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 211.01, "phase": "cool", "hottest": 48.9, "rpm": [4319, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 211.51, "phase": "cool", "hottest": 48.8, "rpm": [4319, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 212.01, "phase": "cool", "hottest": 48.8, "rpm": [4319, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 212.51, "phase": "cool", "hottest": 48.8, "rpm": [4319, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 213.01, "phase": "cool", "hottest": 48.8, "rpm": [4316, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 213.51, "phase": "cool", "hottest": 48.5, "rpm": [4316, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 214.02, "phase": "cool", "hottest": 48.3, "rpm": [4319, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 214.52, "phase": "cool", "hottest": 48.1, "rpm": [4319, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 215.02, "phase": "cool", "hottest": 47.9, "rpm": [4319, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 215.52, "phase": "cool", "hottest": 47.9, "rpm": [4319, 4428], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 216.02, "phase": "cool", "hottest": 47.8, "rpm": [4319, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 216.52, "phase": "cool", "hottest": 47.8, "rpm": [4319, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 217.02, "phase": "cool", "hottest": 47.8, "rpm": [4319, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 217.52, "phase": "cool", "hottest": 47.8, "rpm": [4319, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 218.02, "phase": "cool", "hottest": 47.8, "rpm": [4319, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 218.53, "phase": "cool", "hottest": 47.8, "rpm": [4319, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 219.03, "phase": "cool", "hottest": 47.7, "rpm": [4313, 4415], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 219.53, "phase": "cool", "hottest": 47.4, "rpm": [4313, 4415], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 220.03, "phase": "cool", "hottest": 47.2, "rpm": [4319, 4418], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 220.53, "phase": "cool", "hottest": 47.0, "rpm": [4319, 4418], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 221.03, "phase": "cool", "hottest": 46.9, "rpm": [4322, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 221.53, "phase": "cool", "hottest": 46.8, "rpm": [4322, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 222.03, "phase": "cool", "hottest": 46.8, "rpm": [4313, 4415], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 222.54, "phase": "cool", "hottest": 46.8, "rpm": [4313, 4415], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 223.04, "phase": "cool", "hottest": 46.8, "rpm": [4313, 4415], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 223.54, "phase": "cool", "hottest": 46.8, "rpm": [4313, 4415], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 224.04, "phase": "cool", "hottest": 46.8, "rpm": [4313, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 224.54, "phase": "cool", "hottest": 46.8, "rpm": [4313, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 225.04, "phase": "cool", "hottest": 46.8, "rpm": [4313, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 225.54, "phase": "cool", "hottest": 46.7, "rpm": [4313, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 226.05, "phase": "cool", "hottest": 46.7, "rpm": [4310, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 226.55, "phase": "cool", "hottest": 46.5, "rpm": [4310, 4421], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 227.05, "phase": "cool", "hottest": 46.3, "rpm": [4313, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 227.55, "phase": "cool", "hottest": 46.1, "rpm": [4313, 4424], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 228.05, "phase": "cool", "hottest": 46.0, "rpm": [4310, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 228.55, "phase": "cool", "hottest": 45.9, "rpm": [4310, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 229.05, "phase": "cool", "hottest": 45.8, "rpm": [4313, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 229.55, "phase": "cool", "hottest": 45.8, "rpm": [4313, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 230.06, "phase": "cool", "hottest": 45.8, "rpm": [4313, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 230.56, "phase": "cool", "hottest": 45.8, "rpm": [4313, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 231.06, "phase": "cool", "hottest": 45.8, "rpm": [4310, 4415], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 231.56, "phase": "cool", "hottest": 45.8, "rpm": [4310, 4415], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 232.06, "phase": "cool", "hottest": 45.8, "rpm": [4313, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 232.56, "phase": "cool", "hottest": 45.8, "rpm": [4313, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 233.06, "phase": "cool", "hottest": 45.8, "rpm": [4310, 4415], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 233.56, "phase": "cool", "hottest": 45.8, "rpm": [4310, 4415], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 234.07, "phase": "cool", "hottest": 45.8, "rpm": [4310, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 234.57, "phase": "cool", "hottest": 45.8, "rpm": [4310, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 235.07, "phase": "cool", "hottest": 45.7, "rpm": [4307, 4415], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 235.57, "phase": "cool", "hottest": 45.5, "rpm": [4307, 4415], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 236.07, "phase": "cool", "hottest": 45.5, "rpm": [4313, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 236.57, "phase": "cool", "hottest": 45.2, "rpm": [4313, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 237.07, "phase": "cool", "hottest": 45.0, "rpm": [4310, 4405], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 237.58, "phase": "cool", "hottest": 44.9, "rpm": [4310, 4405], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 238.08, "phase": "cool", "hottest": 44.8, "rpm": [4310, 4418], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 238.58, "phase": "cool", "hottest": 44.8, "rpm": [4310, 4418], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 239.08, "phase": "cool", "hottest": 44.8, "rpm": [4313, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 239.58, "phase": "cool", "hottest": 44.8, "rpm": [4313, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 240.08, "phase": "cool", "hottest": 44.8, "rpm": [4310, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 240.58, "phase": "cool", "hottest": 44.8, "rpm": [4310, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 241.08, "phase": "cool", "hottest": 44.8, "rpm": [4310, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 241.58, "phase": "cool", "hottest": 44.8, "rpm": [4310, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 242.09, "phase": "cool", "hottest": 44.8, "rpm": [4310, 4405], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 242.59, "phase": "cool", "hottest": 44.8, "rpm": [4310, 4405], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 243.09, "phase": "cool", "hottest": 44.8, "rpm": [4307, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 243.59, "phase": "cool", "hottest": 44.8, "rpm": [4307, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 244.09, "phase": "cool", "hottest": 44.8, "rpm": [4310, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 244.59, "phase": "cool", "hottest": 44.8, "rpm": [4310, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 245.09, "phase": "cool", "hottest": 44.8, "rpm": [4307, 4415], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 245.6, "phase": "cool", "hottest": 44.8, "rpm": [4307, 4415], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 246.1, "phase": "cool", "hottest": 44.8, "rpm": [4310, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 246.6, "phase": "cool", "hottest": 44.8, "rpm": [4310, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 247.1, "phase": "cool", "hottest": 44.8, "rpm": [4313, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 247.6, "phase": "cool", "hottest": 44.8, "rpm": [4313, 4408], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 248.1, "phase": "cool", "hottest": 44.8, "rpm": [4307, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 248.6, "phase": "cool", "hottest": 44.8, "rpm": [4307, 4411], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 249.11, "phase": "cool", "hottest": 44.8, "rpm": [4310, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 249.61, "phase": "cool", "hottest": 44.7, "rpm": [4310, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}
+{"s": 250.11, "phase": "cool", "hottest": 44.3, "rpm": [4307, 4402], "state": [0, 0], "throttle": 0.0, "caps": null}

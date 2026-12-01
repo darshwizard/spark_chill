@@ -22,6 +22,20 @@ Format based on [Keep a Changelog](https://keepachangelog.com/). Dates are UTC.
   logs a warning at 80 °C (drive) or 95 °C (network card), on both firmware versions. They
   don't trigger the throttle, because lower clocks do little for them. New settings:
   `warn_nvme_c`, `warn_nic_c`.
+- Results from a second Spark on EC 3.13.7: the same CPU test on two machines in three
+  physical arrangements, and a cold boot. Placement and unit-to-unit differences both
+  change how often the throttle is needed. See
+  [docs/results.md](docs/results.md#two-sparks-same-load-2026-12-01).
+- A measurement of what the lightest throttle level does: trimming the performance cores
+  from 3.9 to 3.8 GHz lowers the hottest sensor about 3 °C within 2 s. Also found: at
+  that level the throttle switches on and off every 6–8 s, and its GPU cap is effectively
+  stock. See [docs/results.md](docs/results.md#what-a-light-throttle-does-2026-12-01).
+- [docs/ec-3.5.8.md](docs/ec-3.5.8.md): full-fan-speed test results with christopherowen's
+  `dgx_ec_fan_control` driver on EC 3.5.8 (not installed by spark_chill yet), and how to
+  move the EC between firmware versions.
+- Warning in the README, AGENTS.md and troubleshooting: kernel 7.0.0-1025 breaks fan control
+  on EC 3.13.7, because its built-in `nvidia-ffa-ec` driver holds the device spark_chill
+  needs. 7.0.0-1019 and 6.17.0-1014 work.
 
 ## [0.4.0] - 2026-11-30
 

@@ -52,22 +52,51 @@ them, so the warning is all it can do.
 The throttle is the same one used on EC 3.13.7 (starts at 85 °C, releases below 82 °C).
 See [how it works](how-it-works.md#the-thermal-throttle-throttlethrottlepy).
 
-## Full fan speed on 3.5.8: possible later
+## Full fan speed with christopherowen's driver
 
 [christopherowen/dgx-spark-fan-control](https://github.com/christopherowen/dgx-spark-fan-control)
 is a GPL driver written for EC 3.5.8. It sets a *minimum* fan speed up to the firmware's
-9,000/13,500 RPM scale, so full duty, while the stock curve keeps running underneath. It
-would work like spark_chill's EC 3.13.7 path: a signed kernel driver plus our controller.
+9,000/13,500 RPM scale, so full duty, while the stock curve keeps running underneath. We
+tested version 0.1.4 (commit d121e06) by hand on 2026-12-01, signed with an enrolled
+Secure Boot key, at its highest setting (state 12), with the same 20-core load:
 
-We haven't added it yet, because:
+| | +10 s | +30 s | +60 s | +120 s | +180 s | Result |
+|---|---|---|---|---|---|---|
+| Stock fan curve | 82.7 | 89.4 | | | | stopped at 90 °C after ~35 s |
+| Full speed, no throttle | 74.5 | 81.1 | 85.7 | 88.2 | 89.7 | stopped at 90 °C after 200 s |
+| Full speed + throttle | 78.4 | 84.6 | 82.2 | 82.7 | 82.7 | held ~83 °C for 5 min, peak 86.8 |
+| Stock curve + throttle | | | | | | held ~84 °C, peak 87.2 |
 
-- it needs a Secure Boot key enrolled at the console, like the 3.13.7 install
-- we haven't yet confirmed with temperatures that its full-speed setting cools better than
-  level 100
+- **It really does give full cooling.** The same machine later moved to EC 3.13.7 with
+  spark_chill's fans at a measured 100%, and ran the same test about the same (mean 84.1 °C
+  after 60 s; see [results](results.md#two-sparks-same-load-2026-12-01)).
+- **Full fans mostly spare the clocks.** With them the throttle stayed at its lightest level
+  (performance cores 3.8 GHz). On the stock curve it needed levels 0.06–0.14 (3.5–3.7 GHz).
+- **After a warm reboot the driver can refuse to load** with status 5 in the kernel log
+  (the firmware's fan mailbox failed). A full power-off fixed it.
+- It loads on kernel 7.0.0-1025, unlike spark_chill's EC 3.13.7 driver (see
+  [troubleshooting](troubleshooting.md)).
+
+spark_chill doesn't install it yet. Support is written but hasn't been through a full
+install on an EC 3.5.8 machine.
+
+## Changing EC firmware
+
+The EC can be moved between versions with `fwupdmgr`. LVFS offers NVIDIA's signed 3.13.7,
+3.5.8, 3.3.2 and 2.x packages, and the firmware accepts either direction. Our second
+Spark went 3.13.7 → 3.5.8 (`fwupdmgr downgrade`) and later back to 3.13.7. Two things to
+know:
+
+- After a downgrade someone had added the EC to fwupd's `DisabledDevices` (in
+  `/var/etc/fwupd/fwupd.conf` on this system) so it wouldn't be upgraded again. While
+  it's there, fwupd doesn't list the EC at all.
+- After any firmware change, run `./install.sh` again. It picks the method for the new
+  firmware.
 
 ## Raw data
 
 [`results/ec-3.5.8/`](../results/README.md): `stock.jsonl`, `acpi100.jsonl` and
-`throttle300.jsonl`, recorded on 2026-11-29/30 with
+`throttle300.jsonl` (2026-11-29/30), `floor12.jsonl` and `floor12-throttle.jsonl`
+(2026-12-01), recorded with
 [`tools/cpu-load-test.py`](../tools/cpu-load-test.py) (the stock run used an earlier
 version of the same test).
