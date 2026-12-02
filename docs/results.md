@@ -135,10 +135,11 @@ Raw data: [`results/soak-3h/`](../results/README.md).
 | Hottest, mean | 70.2 °C | 70.9 °C | 70.5 °C |
 | Hottest, max | 74.1 °C | 75.8 °C | 75.4 °C |
 
-- **No creep.** It averaged about 1 °C cooler than the first Spark, but that isn't a
-  difference between the units: its GPU drew about 10 W less (57 vs 67 W) at a slightly
-  lower clock (2,406 vs 2,480 MHz) for the same throughput. The most likely cause is the GPU
-  driver (595.99.02 here, 580.178.04 on the first Spark). That isn't confirmed yet.
+- **No creep.** It averaged about 1 °C cooler than the first Spark because its GPU drew
+  about 10 W less (57 vs 67 W) at a slightly lower clock (2,406 vs 2,480 MHz) for the same
+  throughput. This run used GPU driver 595.99.02 and the first Spark used 580.178.04, but
+  a repeat on 580.178.04 drew the same power, so the gap is between the units, not the
+  drivers. See [GPU driver 580 vs 595](#gpu-driver-580-vs-595-2026-12-02).
 - **Fans:** this machine stayed below 75 °C almost the whole time, so the fans mostly ran at
   the 75% step (76% of the run) and at 100% for 23%. The fan setting changed 10 times in
   3 hours.
@@ -181,6 +182,68 @@ RPM measured, against about 2,020 at idle.
   so these are bad sensor reads, not stops.
 
 Raw data: [`results/ec-3.13.7/`](../results/README.md) and `results/ec-3.13.7-sparky2/`.
+
+## GPU driver 580 vs 595 (2026-12-02)
+
+The second Spark first ran Ubuntu's 595.99.02 driver, and its GPU drew about 10 W less
+than the first Spark's on 580.178.04. We moved it to 580.178.04 and repeated the same tests
+to see whether the driver was the cause.
+
+**What NVIDIA documents** (checked 2026-12-02):
+
+- The [DGX Spark release notes](https://docs.nvidia.com/dgx/dgx-spark/release-notes.html)
+  (updated 2026-11-25) list the current Founders Edition software as DGX OS 7.6.0, GPU
+  driver **580.178.04**, kernel **7.0.0-1019**, EC 3.13.7 and SoC 2.158.15. Partner GB10
+  systems may get updates later.
+- The [DGX OS 7 user guide](https://docs.nvidia.com/dgx/dgx-os-7-user-guide/additional_software.html)
+  says DGX Spark requires the 580 driver family, and that DGX OS 8 is the validated stack
+  for 595 and later. DGX OS 8 isn't released for DGX Spark yet, so 595 isn't a validated
+  driver on a Spark.
+- NVIDIA lists 580 as a long-term support branch (end of life June 2028) and 595 as a
+  production branch (end of life March 2027)
+  ([supported drivers](https://docs.nvidia.com/datacenter/tesla/drivers/supported-drivers-and-cuda-toolkit-versions.html)).
+- Neither driver's notes mention GB10, power or clocks. NVIDIA's
+  [580.178.04 notes](https://docs.nvidia.com/datacenter/tesla/tesla-release-notes-580-178-04/index.html)
+  and 595 data-center notes cover server GPUs only. They point to the `NVIDIA_Changelog`
+  file inside the `.run` installer for other changes. Ubuntu's package changelogs only say
+  "New upstream version". GB10-specific fixes are listed per month in the DGX Spark release
+  notes instead, not per driver.
+
+**Same Spark, both drivers** (EC 3.13.7, kernel 7.0.0-1019, spark_chill 0.4.0 installed):
+
+| | 595.99.02 | 580.178.04 |
+|---|---|---|
+| **3-hour inference soak** | | |
+| Hottest, mean / max | 70.6 / 75.8 °C | 70.6 / 74.8 °C |
+| GPU power, clock | 56.7 W, 2,406 MHz | 55.9 W, 2,395 MHz |
+| Fans, mean duty | 81% (mostly the 75% step, sometimes 100%) | 75% (never reached 100%) |
+| Prompt throughput | 2,063 tokens/s | 2,027 tokens/s |
+| Requests | 169, 0 errors | 166, 0 errors |
+| **Inference + 20-core CPU, 40 min** | | |
+| Hottest, mean / max | 84.4 / 85.4 °C | 83.0 / 86.4 °C |
+| GPU power, clock | 50.5 W, 2,298 MHz | 55.3 W, 2,343 MHz |
+| Throttle on | 15% of the time | 88% of the time |
+| Prompt throughput | 1,967 tokens/s | 2,022 tokens/s |
+| **Then inference only, 10 min** | 68.1 °C mean, 56.0 W | 68.4 °C mean, 55.7 W |
+
+Means skip the first 60 s of each phase. The combined test is
+[`tools/throttle-soak.sh`](../tools/throttle-soak.sh) with `2400 600`. The soak sets
+phase 1 to 0.
+
+- **The driver isn't the 10 W gap.** On the same Spark, inference used the same power on
+  both drivers. The first Spark draws 67 W at 2,480 MHz on 580.178.04 with the same clock
+  limits (3,003 MHz maximum, 2,418 MHz default), GPU firmware (9A.0B.34.00.00) and BIOS
+  (5.36_0ACUM028). So its GPU runs about 80 MHz faster and uses about 11 W more for the
+  same throughput. That's a difference between the units.
+- **Inference + CPU differed once.** On 580 the GPU drew about 5 W more at a higher clock
+  for 3% more throughput, and the throttle was on most of the time instead of now and
+  then. It stayed at its lightest level (0.02), and the peak was 86.4 °C. This is one
+  40-minute run each, at different times of day, with room temperature not measured, so it
+  isn't a confirmed driver difference.
+- **No GPU errors on either driver**, and no service restarts.
+
+Raw data: `results/soak-3h-sparky2/` (595), `results/soak-3h-sparky2-580/` and
+`results/combined-sparky2/`.
 
 ## What a light throttle does (2026-12-01)
 

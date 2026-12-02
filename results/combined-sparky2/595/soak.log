@@ -1,0 +1,8 @@
+18:59:25 starting Inkling server
+19:03:44 phase 1: inference + all-core CPU load for 2400s
+19:43:45 phase 2: inference only for 600s
+19:53:45 load complete
+19:53:45 requests: 44 done, errors 0
+19:53:46 cooldown 180 s
+19:56:46 services: active active active 
+19:56:46 cpu max after: 2808000 3900000 
